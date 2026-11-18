@@ -84,12 +84,16 @@
 }
 
 .email {
+  display: inline-block;
+  padding-block: space(2);
   font-weight: 600;
   color: color(brand);
   overflow-wrap: anywhere;
 }
 
 .link {
+  display: inline-block;
+  padding-block: space(2);
   font-weight: 600;
   color: color(brand);
   text-decoration: underline;

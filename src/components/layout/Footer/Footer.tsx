@@ -12,6 +12,7 @@ import s from "./Footer.module.scss";
 export async function Footer({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "footer" });
   const nav = await getTranslations({ locale, namespace: "nav" });
+  const util = await getTranslations({ locale, namespace: "util" });
   const schoolLinks = [
     { href: "/ecole", label: nav("school") },
     { href: "/programmes", label: nav("programsOverview") },
@@ -60,7 +61,7 @@ export async function Footer({ locale }: { locale: Locale }) {
           <div>
             <h2 className={s.heading}>{t("contact")}</h2>
             <ul className={s.links}>
-              <li>{site.address}</li>
+              <li>{util("city")}</li>
               <li>
                 <a href={site.phoneHref}>{site.phone}</a>
               </li>

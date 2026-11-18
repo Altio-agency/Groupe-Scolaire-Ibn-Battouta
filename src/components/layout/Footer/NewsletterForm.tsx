@@ -26,8 +26,10 @@ export function NewsletterForm() {
       <label htmlFor={id} className="sr-only">
         {t("newsPlaceholder")}
       </label>
-      <input id={id} name="email" type="email" autoComplete="email" placeholder={t("newsPlaceholder")} aria-invalid={state === "error"} aria-describedby={`${id}-msg`} />
+      <div className={s.newsRow}>
+        <input id={id} name="email" type="email" autoComplete="email" placeholder={t("newsPlaceholder")} aria-invalid={state === "error"} aria-describedby={`${id}-msg`} />
       <button type="submit">{t("subscribe")}</button>
+      </div>
       <p id={`${id}-msg`} className={s.newsMsg} role="status">
         {state === "error" ? t("newsError") : state === "done" ? t("newsDone") : ""}
       </p>

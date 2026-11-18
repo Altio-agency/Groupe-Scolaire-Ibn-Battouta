@@ -46,7 +46,10 @@
   }
 }
 
+
 .utilPhone {
+  display: inline-block;
+  padding-block: space(2);
   @include on-hover {
     text-decoration: underline;
   }

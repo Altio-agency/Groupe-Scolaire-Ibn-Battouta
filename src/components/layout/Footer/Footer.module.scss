@@ -15,8 +15,10 @@
   border-bottom: 3px solid color(accent);
 }
 
+
 .grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: space(10);
   padding-block: space(12) space(10);
   @include mq(md) {
@@ -75,8 +77,11 @@
 }
 
 .news {
+  display: block;
+}
+
+.newsRow {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   gap: space(2);
   padding: space(1.5);
@@ -90,7 +95,7 @@
   }
 
   input {
-    flex: 1 1 rem(140);
+    flex: 1 1 0;
     min-width: 0;
     min-height: rem(46);
     padding-inline: space(4);
@@ -105,6 +110,7 @@
     }
   }
   button {
+    flex: none;
     min-height: rem(46);
     padding-inline: space(5);
     background: color(accent);

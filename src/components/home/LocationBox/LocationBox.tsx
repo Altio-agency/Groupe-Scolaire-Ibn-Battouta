@@ -20,7 +20,7 @@ export async function LocationBox({ locale }: { locale: Locale }) {
           <dl>
             <div>
               <dt>{t("address")}</dt>
-              <dd>{site.address}, {t("country")}</dd>
+              <dd>{util("city")}, {t("country")}</dd>
             </div>
             <div>
               <dt>{t("hours")}</dt>
