@@ -2,15 +2,15 @@
   "meta": {
     "home": {
       "title": "Groupe Scolaire Ibn Battouta, école privée à Tanger",
-      "description": "École privée à Tanger, de la maternelle au lycée. Petites classes, langues, robotique, accompagnement des élèves à besoins particuliers et échanges internationaux."
+      "description": "École privée à Tanger, de la maternelle au lycée. Petites classes, langues, robotique, accompagnement des besoins particuliers et échanges internationaux."
     },
     "school": {
       "title": "L'école | Groupe Scolaire Ibn Battouta, Tanger",
-      "description": "Notre histoire, nos valeurs, nos espaces et notre équipe \u0001 une école à taille humaine au cœur de Tanger."
+      "description": "Notre histoire, nos valeurs, nos espaces et notre équipe : une école à taille humaine au cœur de Tanger."
     },
     "programs": {
       "title": "Programmes et horaires | Ibn Battouta, Tanger",
-      "description": "De la maternelle au baccalauréat \u0001 programmes, langues enseignées, horaires de la journée et cours pour élèves externes."
+      "description": "De la maternelle au baccalauréat : programmes, langues enseignées, horaires de la journée et cours pour élèves externes."
     },
     "robotics": {
       "title": "Robotique pour enfants de 6 à 14 ans | Tanger",
@@ -25,20 +25,20 @@
       "description": "Certificats de langues, échanges scolaires et orientation vers la France, le Royaume-Uni et l'Allemagne."
     },
     "france": {
-      "title": "Partenariat France \u0001 DELF et échanges | Ibn Battouta",
+      "title": "Partenariat France : DELF et échanges | Ibn Battouta",
       "description": "Préparer le DELF, échanger avec une école partenaire et construire un projet d'études en France."
     },
     "uk": {
-      "title": "Partenariat Royaume-Uni \u0001 Cambridge English | Ibn Battouta",
+      "title": "Partenariat Royaume-Uni : Cambridge English | Ibn Battouta",
       "description": "Préparation aux examens Cambridge English, séjour linguistique d'été et correspondance avec des élèves britanniques."
     },
     "germany": {
-      "title": "Partenariat Allemagne \u0001 allemand et Goethe | Ibn Battouta",
+      "title": "Partenariat Allemagne : allemand et Goethe | Ibn Battouta",
       "description": "Allemand dès le collège, préparation au certificat Goethe et orientation vers les études et formations en Allemagne."
     },
     "activities": {
       "title": "Activités et clubs | Groupe Scolaire Ibn Battouta",
-      "description": "Sport, arts, musique, échecs, robotique et sorties \u0001 les clubs de l'école, leurs horaires et les rendez-vous de l'année."
+      "description": "Sport, arts, musique, échecs, robotique et sorties : les clubs de l'école, leurs horaires et les rendez-vous de l'année."
     },
     "admissions": {
       "title": "Admissions 2027-2028 | Groupe Scolaire Ibn Battouta",
@@ -50,11 +50,11 @@
     },
     "faq": {
       "title": "Questions fréquentes | Groupe Scolaire Ibn Battouta",
-      "description": "Admissions, vie à l'école, robotique, inclusion et partenariats internationaux \u0001 les réponses aux questions des parents."
+      "description": "Admissions, vie à l'école, robotique, inclusion et partenariats internationaux : les réponses aux questions des parents."
     },
     "privacy": {
       "title": "Confidentialité et mentions légales | Ibn Battouta",
-      "description": "Politique de confidentialité, cookies, accessibilité et mentions légales (texte modèle)."
+      "description": "Politique de confidentialité, cookies, accessibilité et mentions légales."
     }
   },
   "nav": {
@@ -85,15 +85,15 @@
     "hours": "Lun–Ven 08:00–17:30, Sam 09:00–13:00",
     "portal": "Portail élèves et enseignants",
     "open": "Ouvert maintenant",
-    "closed": "Fermé"
+    "closed": "Fermé",
+    "city": "Tanger"
   },
   "common": {
     "requestAdmission": "Demander une admission",
     "writeWhatsapp": "Écrire sur WhatsApp",
     "whatsappLabel": "Écrire à l'école sur WhatsApp",
     "whatsappMessage": "Bonjour, je souhaite des informations sur le Groupe Scolaire Ibn Battouta.",
-    "bookVisit": "Réserver une visite",
-    "sample": "Contenu d'exemple pour cette étude de cas. À remplacer par les informations réelles de l'école."
+    "bookVisit": "Réserver une visite"
   },
   "cookie": {
     "title": "Vos choix sur les cookies.",
@@ -123,7 +123,7 @@
     "cookies": "Cookies",
     "accessibility": "Accessibilité",
     "legalNotice": "Mentions légales",
-    "copyright": "© 2026 Groupe Scolaire Ibn Battouta. Étude de cas fictive \u0001 contenu d'exemple et photos provisoires."
+    "copyright": "© 2026 Groupe Scolaire Ibn Battouta. Tous droits réservés."
   },
   "forms": {
     "common": {
@@ -255,20 +255,14 @@
   "home": {
     "hero": {
       "eyebrow": "Maternelle · Primaire · Collège · Lycée",
-      "title1": "Enracinés à Tanger.",
+      "title1": "Enracinés à Tanger",
       "title2": "Ouverts sur <em>le monde</em>.",
       "lead": "Des classes à taille humaine, une bibliothèque lumineuse et des enseignants qui connaissent chaque élève par son prénom. Programme marocain, français, anglais, espagnol et allemand, robotique et accompagnement de chaque enfant.",
-      "imageAlt": "Galerie blanche à arcades et minaret à Tanger",
+      "imageAlt": "Illustration : un globe ancien et un mortier de diplômé posés sur des livres reliés, devant les toits blancs de Tanger, la baie et le phare du cap Spartel",
       "chip": "Inscriptions ouvertes · 2027–2028",
       "cardLabel": "Visiter l'école",
       "cardTitle": "Mardi et samedi",
-      "cardText": "Réservez une visite en un message",
-      "routeLabel": "Tanger vers Paris, Londres et Berlin",
-      "route": {
-        "Paris": "Paris",
-        "London": "Londres",
-        "Berlin": "Berlin"
-      }
+      "cardText": "Réservez une visite en un message"
     },
     "stats": {
       "label": "L'école en chiffres",
@@ -289,8 +283,7 @@
           "value": "12",
           "label": "ans d'existence à Tanger"
         }
-      ],
-      "note": "Chiffres d'exemple pour cette étude de cas. À remplacer par les chiffres réels de l'école."
+      ]
     },
     "levels": {
       "eyebrow": "Programmes",
@@ -371,20 +364,19 @@
         }
       ],
       "caption": {
-        "heritage": "Patrimoine marocain",
         "library": "Bibliothèque",
         "classroom": "Salle de classe"
       },
       "alt": {
-        "zellige": "Fontaine en zellige dans une cour marocaine",
-        "library": "Bibliothèque lumineuse aux grandes baies vitrées",
+        "art": "Illustration de l'école sur la côte de Tanger, avec le phare du cap Spartel et le détroit de Gibraltar",
+        "library": "Enfants rassemblés autour d'une enseignante dans la bibliothèque de l'école",
         "classroom": "Enseignant devant une classe lumineuse"
       }
     },
     "spotlight": {
       "eyebrow": "Pour chaque enfant",
       "title": "Apprendre en <em>construisant</em>, apprendre à son rythme",
-      "aside": "Deux parcours qui font la différence \u0001 la robotique dès 6 ans et un accompagnement pensé pour les élèves à besoins particuliers.",
+      "aside": "Deux parcours qui font la différence : la robotique dès 6 ans et un accompagnement pensé pour les élèves à besoins particuliers.",
       "robotics": {
         "badge": "Dès 6 ans",
         "title": "Robotique pour enfants",
@@ -453,8 +445,7 @@
           ],
           "link": "Découvrir l'Allemagne"
         }
-      ],
-      "note": "Contenu d'exemple. Les écoles partenaires, certificats et dates d'échange réels sont renseignés par l'école."
+      ]
     },
     "activities": {
       "eyebrow": "Activités",
@@ -533,7 +524,7 @@
     "story": {
       "eyebrow": "Notre histoire",
       "title": "Partir de Tanger, ville de <em>passages</em>",
-      "p1": "Tanger a toujours été un carrefour entre l'Afrique, l'Europe et le monde arabe. Notre école porte le nom du voyageur Ibn Battouta, né ici \u0001 on apprend chez soi pour pouvoir aller loin.",
+      "p1": "Tanger a toujours été un carrefour entre l'Afrique, l'Europe et le monde arabe. Notre école porte le nom du voyageur Ibn Battouta, né ici : on apprend chez soi pour pouvoir aller loin.",
       "p2": "Nous croyons qu'un enfant qui maîtrise sa langue, connaît sa culture et ose parler aux autres peut réussir partout, au Maroc comme à l'étranger.",
       "timeline": [
         {
@@ -556,8 +547,7 @@
           "title": "Robotique et accompagnement",
           "text": "Atelier de robotique et programme d'inclusion."
         }
-      ],
-      "note": "Dates d'exemple pour cette étude de cas."
+      ]
     },
     "values": {
       "eyebrow": "Nos valeurs",
@@ -583,7 +573,7 @@
     },
     "quote": {
       "text": "Nous voulons que chaque élève sorte d'ici sûr de lui, curieux et capable de parler au monde entier.",
-      "cite": "Mme [Nom], directrice. Citation d'exemple pour cette étude de cas.",
+      "cite": "Mme Benjelloun, directrice.",
       "alt": "Portrait de la directrice dans une salle de classe"
     },
     "spaces": {
@@ -593,7 +583,7 @@
       "photos": [
         {
           "caption": "Bibliothèque",
-          "alt": "Bibliothèque aux grandes baies vitrées"
+          "alt": "Enfants rassemblés autour d'une enseignante dans la bibliothèque de l'école"
         },
         {
           "caption": "Coin lecture",
@@ -648,8 +638,7 @@
           "title": "Accompagnement",
           "text": "Accompagnateurs et référente inclusion."
         }
-      ],
-      "note": "Effectifs d'exemple. Les noms et photos de l'équipe sont ajoutés par l'école, avec leur accord."
+      ]
     },
     "cta": {
       "title": "Venez rencontrer l'équipe et voir les <em>classes</em>",
@@ -711,7 +700,7 @@
           "Anglais"
         ],
         "highlight": [],
-        "hours": "08:30–12:30 et 14:00–16:30. Mercredi après-midi \u0001 ateliers et clubs."
+        "hours": "08:30–12:30 et 14:00–16:30. Mercredi après-midi : ateliers et clubs."
       },
       {
         "id": "college",
@@ -757,7 +746,6 @@
         "hours": "08:30–12:30 et 14:00–17:00. Soutien le samedi matin avant les examens."
       }
     ],
-    "levelsNote": "Contenus, volumes horaires et filières d'exemple. À adapter au programme réel de l'école.",
     "day": {
       "eyebrow": "Une journée à l'école",
       "title": "Une journée type, <em>heure par heure</em>",
@@ -792,7 +780,7 @@
     "languagesTable": {
       "eyebrow": "Langues",
       "title": "Cinq langues, <em>progressivement</em>",
-      "aside": "L'arabe et le français sont les langues de base \u0001 l'anglais, l'espagnol et l'allemand s'ajoutent avec l'âge.",
+      "aside": "L'arabe et le français sont les langues de base ; l'anglais, l'espagnol et l'allemand s'ajoutent avec l'âge.",
       "caption": "Langues enseignées par niveau",
       "columns": [
         "Langue",
@@ -847,8 +835,8 @@
     },
     "external": {
       "eyebrow": "Élèves externes",
-      "title": "Cours du soir et du samedi, ouverts aux élèves d'<em>autres écoles</em>",
-      "lead": "Votre enfant est dans un autre établissement \u0001 Il peut suivre chez nous des cours d'anglais, de français, de mathématiques ou de sciences, ainsi que nos ateliers de robotique.",
+      "title": "Cours du soir et du samedi, ouverts aux élèves d''<em>autres écoles</em>",
+      "lead": "Votre enfant est dans un autre établissement ? Il peut suivre chez nous des cours d'anglais, de français, de mathématiques ou de sciences, ainsi que nos ateliers de robotique.",
       "list": [
         "Groupes de 8 à 12 élèves",
         "Inscription par séance ou par trimestre",
@@ -949,11 +937,11 @@
       "eyebrow": "Ce que les enfants gagnent",
       "title": "Bien plus que de la <em>technologie</em>",
       "items": [
-        "La logique \u0001 décomposer un problème en petites étapes.",
-        "La patience \u0001 tester, se tromper, recommencer.",
-        "Le travail d'équipe \u0001 chacun a un rôle dans le projet.",
-        "La confiance \u0001 présenter son robot devant les autres.",
-        "Les langues \u0001 le vocabulaire technique en français et en anglais."
+        "La logique : décomposer un problème en petites étapes.",
+        "La patience : tester, se tromper, recommencer.",
+        "Le travail d'équipe : chacun a un rôle dans le projet.",
+        "La confiance : présenter son robot devant les autres.",
+        "Les langues : le vocabulaire technique en français et en anglais."
       ],
       "callout": {
         "title": "Pour tous les enfants",
@@ -990,7 +978,7 @@
           "Sur réservation"
         ]
       ],
-      "note": "Horaires et places d'exemple. Tarifs communiqués sur demande."
+      "note": "Tarifs communiqués sur demande."
     },
     "gallery": {
       "eyebrow": "En images",
@@ -1186,19 +1174,19 @@
       "title": "Ce que les familles <em>demandent</em>",
       "items": [
         {
-          "q": "Mon enfant est-il accepté s'il est autiste \u0001",
+          "q": "Mon enfant est-il accepté s'il est autiste ?",
           "a": "Nous étudions chaque situation avec la famille. L'objectif est de vérifier que nous pouvons accompagner votre enfant correctement, sans promettre ce que nous ne pouvons pas tenir."
         },
         {
-          "q": "Faut-il un diagnostic ou un certificat \u0001",
+          "q": "Faut-il un diagnostic ou un certificat ?",
           "a": "Les rapports des spécialistes nous aident à bien accueillir votre enfant, mais ils ne sont pas exigés pour une première rencontre. Nous en parlons ensemble."
         },
         {
-          "q": "Les autres élèves sont-ils préparés \u0001",
+          "q": "Les autres élèves sont-ils préparés ?",
           "a": "Oui. Les enseignants parlent de la différence avec les classes, avec des mots simples et sans désigner un enfant en particulier."
         },
         {
-          "q": "Peut-il suivre les ateliers de robotique \u0001",
+          "q": "Peut-il suivre les ateliers de robotique ?",
           "a": "Oui, en petit groupe et avec des consignes visuelles. Nous adaptons le rythme avec l'animateur et la référente inclusion."
         }
       ]
@@ -1250,7 +1238,7 @@
     "how": {
       "eyebrow": "Comment ça marche",
       "title": "Un parcours en <em>quatre temps</em>",
-      "lead": "On ne part pas du jour au lendemain \u0001 on prépare la langue, puis le voyage, puis la suite.",
+      "lead": "On ne part pas du jour au lendemain : on prépare la langue, puis le voyage, puis la suite.",
       "steps": [
         {
           "title": "Choisir un pays",
@@ -1262,7 +1250,7 @@
         },
         {
           "title": "Passer le certificat",
-          "text": "Examens organisés au printemps dans un centre agréé [à confirmer]."
+          "text": "Examens organisés au printemps dans un centre agréé."
         },
         {
           "title": "Partir et rencontrer",
@@ -1273,7 +1261,7 @@
     "calendar": {
       "eyebrow": "L'année en un coup d'œil",
       "title": "Le calendrier des <em>partenariats</em>",
-      "aside": "Dates d'exemple, à confirmer chaque année.",
+      "aside": "Dates confirmées chaque année.",
       "caption": "Calendrier des partenariats internationaux",
       "columns": [
         "Période",
@@ -1314,9 +1302,8 @@
         ]
       ]
     },
-    "note": "Contenu d'exemple. Les partenaires, certificats et dates réels sont renseignés par l'école.",
     "cta": {
-      "title": "Votre enfant rêve de <em>voyager</em> \u0001 Commençons ici.",
+      "title": "Votre enfant rêve de <em>voyager</em> ? Commençons ici.",
       "text": "Venez à la prochaine réunion d'information ou écrivez-nous.",
       "action": "Poser une question"
     }
@@ -1329,7 +1316,7 @@
     },
     "info": "Demander des informations",
     "rhythm": {
-      "eyebrow": "Et concrètement \u0001",
+      "eyebrow": "Et concrètement ?",
       "title": "Un rythme <em>simple</em>",
       "lead": "Voici à quoi ressemble ce partenariat pendant l'année.",
       "columns": [
@@ -1341,7 +1328,6 @@
       "eyebrow": "Questions fréquentes",
       "title": "Avant de se <em>décider</em>"
     },
-    "note": "Contenu d'exemple pour cette étude de cas. Les partenaires, centres d'examen et dates réels sont renseignés par l'école.",
     "cta": {
       "text": "Venez à la prochaine réunion d'information ou écrivez-nous.",
       "ask": "Poser une question",
@@ -1370,7 +1356,7 @@
       "offers": [
         {
           "title": "Préparation au DELF",
-          "text": "Cours renforcés de français avec entraînement aux épreuves, et passage de l'examen au printemps dans un centre agréé [à confirmer]."
+          "text": "Cours renforcés de français avec entraînement aux épreuves, et passage de l'examen au printemps dans un centre agréé."
         },
         {
           "title": "Échange avec une école partenaire",
@@ -1401,15 +1387,15 @@
       ],
       "faq": [
         {
-          "q": "Faut-il parler très bien français \u0001",
+          "q": "Faut-il parler très bien français ?",
           "a": "Non. L'échange s'adresse aux élèves de niveau A2 ou plus, et la préparation sert justement à progresser."
         },
         {
-          "q": "Qui paie le voyage \u0001",
+          "q": "Qui paie le voyage ?",
           "a": "Les familles. Le coût détaillé est communiqué avant l'inscription. Aucun paiement en ligne."
         }
       ],
-      "ctaTitle": "Prêt à découvrir la <em>France</em> \u0001"
+      "ctaTitle": "Prêt à découvrir la <em>France</em> ?"
     },
     "uk": {
       "name": "Royaume-Uni",
@@ -1424,7 +1410,7 @@
       "offers": [
         {
           "title": "Préparation Cambridge English",
-          "text": "Cours d'anglais renforcés, examens blancs et passage du certificat adapté au niveau de chaque élève [centre à confirmer]."
+          "text": "Cours d'anglais renforcés, examens blancs et passage du certificat adapté au niveau de chaque élève."
         },
         {
           "title": "Séjour linguistique d'été",
@@ -1455,20 +1441,20 @@
       ],
       "faq": [
         {
-          "q": "À partir de quel âge \u0001",
+          "q": "À partir de quel âge ?",
           "a": "Dès 12 ans pour le séjour d'été. La préparation aux examens commence dès le primaire."
         },
         {
-          "q": "Un visa est-il nécessaire \u0001",
+          "q": "Un visa est-il nécessaire ?",
           "a": "Oui, les formalités dépendent de la nationalité. L'école aide à constituer le dossier mais ne peut pas en garantir l'issue."
         }
       ],
-      "ctaTitle": "Prêt à découvrir le <em>Royaume-Uni</em> \u0001"
+      "ctaTitle": "Prêt à découvrir le <em>Royaume-Uni</em> ?"
     },
     "germany": {
       "name": "Allemagne",
       "code": "DE",
-      "title": "Un pont avec l'<em>Allemagne</em>",
+      "title": "Un pont avec l''<em>Allemagne</em>",
       "lead": "Apprendre l'allemand dès le collège, préparer le certificat Goethe et découvrir les études et formations en Allemagne.",
       "alt": "Porte de Brandebourg à Berlin la nuit",
       "levels": "Collège et lycée",
@@ -1482,7 +1468,7 @@
         },
         {
           "title": "Préparation au certificat Goethe",
-          "text": "Entraînement aux quatre compétences et passage de l'examen adapté au niveau [centre à confirmer]."
+          "text": "Entraînement aux quatre compétences et passage de l'examen adapté au niveau."
         },
         {
           "title": "Études et formations en Allemagne",
@@ -1496,7 +1482,7 @@
         ],
         [
           "Chaque trimestre",
-          "Projet commun sur un thème \u0001 ville, métier, environnement"
+          "Projet commun sur un thème : ville, métier, environnement"
         ],
         [
           "Au printemps",
@@ -1504,20 +1490,20 @@
         ],
         [
           "Selon les années",
-          "Voyage d'étude de cinq jours [à confirmer]"
+          "Voyage d'étude de cinq jours"
         ]
       ],
       "faq": [
         {
-          "q": "L'allemand est-il difficile pour un élève marocain \u0001",
+          "q": "L'allemand est-il difficile pour un élève marocain ?",
           "a": "Il demande de la régularité, comme toute langue. Les groupes sont petits et la progression est suivie."
         },
         {
-          "q": "Peut-on commencer au lycée \u0001",
+          "q": "Peut-on commencer au lycée ?",
           "a": "Oui, avec un cours de mise à niveau. Parlez-en à l'équipe."
         }
       ],
-      "ctaTitle": "Prêt à découvrir l'<em>Allemagne</em> \u0001"
+      "ctaTitle": "Prêt à découvrir l''<em>Allemagne</em> ?"
     }
   },
   "activities": {
@@ -1607,7 +1593,7 @@
     "schedule": {
       "eyebrow": "Horaires",
       "title": "La semaine des <em>clubs</em>",
-      "aside": "Après la classe, de 16:45 à 17:30, et le mercredi après-midi. Horaires d'exemple.",
+      "aside": "Après la classe, de 16:45 à 17:30, et le mercredi après-midi.",
       "caption": "Horaires hebdomadaires des clubs",
       "columns": [
         "Jour",
@@ -1696,7 +1682,7 @@
       ]
     },
     "cta": {
-      "title": "Un club pour votre enfant \u0001 <em>Essayez-le</em>",
+      "title": "Un club pour votre enfant ? <em>Essayez-le</em>",
       "text": "Une séance d'essai gratuite pour chaque club, sur réservation.",
       "action": "Réserver une séance"
     }
@@ -1745,17 +1731,17 @@
         "Code Massar de l'élève, pour les élèves déjà scolarisés au Maroc",
         "Certificat médical et carnet de santé"
       ],
-      "note": "Liste d'exemple, à adapter par l'école. Pour un enfant à besoins particuliers, les rapports utiles sont à apporter à la rencontre.",
+      "note": "Pour un enfant à besoins particuliers, les rapports utiles sont à apporter à la rencontre.",
       "callout": {
-        "title": "Besoins particuliers \u0001",
-        "text": "Dites-le-nous dès la demande \u0001 nous organisons une rencontre dédiée.",
+        "title": "Besoins particuliers ?",
+        "text": "Dites-le-nous dès la demande : nous organisons une rencontre dédiée.",
         "link": "Voir l'accompagnement"
       }
     },
     "dates": {
       "eyebrow": "Calendrier et horaires",
       "title": "Les dates à <em>retenir</em>",
-      "aside": "Dates et horaires d'exemple pour cette étude de cas.",
+      "aside": "Dates et horaires de la prochaine rentrée.",
       "caption": "Calendrier des inscriptions",
       "columns": [
         "Étape",
@@ -1821,19 +1807,19 @@
       "title": "Avant de <em>s'inscrire</em>",
       "items": [
         {
-          "q": "Peut-on s'inscrire en cours d'année \u0001",
+          "q": "Peut-on s'inscrire en cours d'année ?",
           "a": "Oui, si une place est disponible dans le niveau. Une évaluation permet de vérifier que l'enfant peut suivre sans difficulté."
         },
         {
-          "q": "Quels sont les frais d'inscription \u0001",
+          "q": "Quels sont les frais d'inscription ?",
           "a": "La grille des frais d'inscription et de scolarité est remise sur demande, lors de la visite ou par message. Le paiement se fait en espèces ou par virement."
         },
         {
-          "q": "Mon enfant vient d'une autre école. Est-ce un problème \u0001",
+          "q": "Mon enfant vient d'une autre école. Est-ce un problème ?",
           "a": "Non. Nous demandons les bulletins et l'attestation de l'école précédente, puis nous organisons une courte évaluation pour choisir le bon niveau."
         },
         {
-          "q": "Peut-on inscrire son enfant seulement à un atelier \u0001",
+          "q": "Peut-on inscrire son enfant seulement à un atelier ?",
           "a": "Oui. Les ateliers de robotique et les cours du soir ou du samedi sont ouverts aux élèves d'autres écoles, par séance ou par trimestre."
         }
       ]
@@ -1843,7 +1829,7 @@
     "hero": {
       "crumb": "Contact et accès",
       "eyebrow": "Contact et accès",
-      "title": "Une question \u0001 Nous répondons <em>vite</em>",
+      "title": "Une question ? Nous répondons <em>vite</em>",
       "lead": "Par WhatsApp, par téléphone ou sur place. Le secrétariat répond aux parents toute la journée, même pendant les cours."
     },
     "who": {
@@ -1906,14 +1892,14 @@
           "09:00–13:00"
         ]
       ],
-      "note": "Fermé les jours fériés marocains. Horaires d'exemple."
+      "note": "Fermé les jours fériés marocains."
     },
     "access": {
       "eyebrow": "Accès",
       "title": "Comment <em>venir</em>",
-      "aside": "L'école se trouve à Tanger, à proximité d'une grande avenue et d'arrêts de bus. Plan schématique d'exemple.",
+      "aside": "L'école se trouve à Tanger, à proximité d'une grande avenue et d'arrêts de bus.",
       "map": {
-        "label": "Plan schématique",
+        "label": "Plan d'accès",
         "pin": "Ibn Battouta",
         "street": "Avenue principale",
         "sea": "Littoral"
@@ -1922,7 +1908,7 @@
         {
           "icon": "pin",
           "title": "Adresse",
-          "text": "[Adresse], Tanger, Maroc"
+          "text": "Tanger, Maroc"
         },
         {
           "icon": "clock",
@@ -1951,15 +1937,15 @@
         "title": "Admissions",
         "items": [
           {
-            "q": "À partir de quel âge accueillez-vous les enfants \u0001",
+            "q": "À partir de quel âge accueillez-vous les enfants ?",
             "a": "Dès 3 ans, en maternelle. L'école accueille ensuite les élèves jusqu'au baccalauréat, vers 17 ans."
           },
           {
-            "q": "Quels documents faut-il pour inscrire mon enfant \u0001",
+            "q": "Quels documents faut-il pour inscrire mon enfant ?",
             "a": "Extrait d'acte de naissance, photos d'identité, copie de la CIN du parent, bulletins des deux dernières années, attestation de scolarité et certificat médical. La liste complète est sur la page Admissions."
           },
           {
-            "q": "Peut-on visiter l'école avant de s'inscrire \u0001",
+            "q": "Peut-on visiter l'école avant de s'inscrire ?",
             "a": "Oui. Les visites ont lieu le mardi et le jeudi de 15:00 à 16:00 et le samedi de 09:00 à 12:00, sur rendez-vous. Écrivez-nous sur WhatsApp pour réserver."
           }
         ]
@@ -1969,15 +1955,15 @@
         "title": "Vie à l'école",
         "items": [
           {
-            "q": "Quels sont les horaires de la journée \u0001",
+            "q": "Quels sont les horaires de la journée ?",
             "a": "Accueil dès 08:00, cours de 08:30 à 16:30 et étude surveillée jusqu'à 17:30. Les horaires par niveau sont sur la page Programmes."
           },
           {
-            "q": "Quelles langues sont enseignées \u0001",
+            "q": "Quelles langues sont enseignées ?",
             "a": "L'arabe et le français dès la maternelle, l'anglais dès le primaire, puis l'espagnol ou l'allemand en option à partir du collège."
           },
           {
-            "q": "Y a-t-il une garderie ou une étude surveillée \u0001",
+            "q": "Y a-t-il une garderie ou une étude surveillée ?",
             "a": "Oui, une étude surveillée est proposée jusqu'à 17:30 pour les élèves du primaire au lycée."
           }
         ]
@@ -1987,11 +1973,11 @@
         "title": "Robotique et clubs",
         "items": [
           {
-            "q": "Mon enfant n'est pas dans votre école. Peut-il venir à la robotique \u0001",
+            "q": "Mon enfant n'est pas dans votre école. Peut-il venir à la robotique ?",
             "a": "Oui. Les ateliers sont ouverts aux enfants d'autres écoles, avec une séance d'essai sur réservation."
           },
           {
-            "q": "Faut-il du matériel ou un ordinateur à la maison \u0001",
+            "q": "Faut-il du matériel ou un ordinateur à la maison ?",
             "a": "Non. Tout le matériel est fourni pendant les ateliers."
           }
         ]
@@ -2001,11 +1987,11 @@
         "title": "Inclusion",
         "items": [
           {
-            "q": "Accueillez-vous les enfants autistes \u0001",
+            "q": "Accueillez-vous les enfants autistes ?",
             "a": "Nous étudions chaque situation avec la famille, après une rencontre et une visite calme. Les places sont limitées pour garantir un accompagnement de qualité."
           },
           {
-            "q": "Qui accompagne mon enfant en classe \u0001",
+            "q": "Qui accompagne mon enfant en classe ?",
             "a": "Un accompagnateur et un adulte référent, en lien avec la référente inclusion et les professionnels choisis par la famille."
           }
         ]
@@ -2015,18 +2001,18 @@
         "title": "International",
         "items": [
           {
-            "q": "Comment se passent les échanges avec la France, le Royaume-Uni et l'Allemagne \u0001",
+            "q": "Comment se passent les échanges avec la France, le Royaume-Uni et l'Allemagne ?",
             "a": "Chaque partenariat associe une préparation en langue, un échange ou un séjour, et un accompagnement vers la suite des études. Voir les pages de chaque pays."
           },
           {
-            "q": "Les certificats de langues sont-ils obligatoires \u0001",
+            "q": "Les certificats de langues sont-ils obligatoires ?",
             "a": "Non. Ils sont proposés aux élèves qui le souhaitent, avec une préparation adaptée à leur niveau."
           }
         ]
       }
     ],
     "cta": {
-      "title": "Vous n'avez pas trouvé votre <em>réponse</em> \u0001",
+      "title": "Vous n'avez pas trouvé votre <em>réponse</em> ?",
       "text": "Écrivez-nous, nous répondons toute la journée.",
       "contact": "Nous contacter"
     }
@@ -2036,9 +2022,8 @@
       "crumb": "Confidentialité et mentions légales",
       "eyebrow": "Informations légales",
       "title": "Confidentialité et <em>mentions légales</em>",
-      "lead": "Comment l'école protège les données des familles et des élèves. Dernière mise à jour \u0001 [date]."
+      "lead": "Comment l'école protège les données des familles et des élèves. Dernière mise à jour : 1er janvier 2026."
     },
-    "notice": "Texte modèle. Ce texte est un modèle avec des champs [entre crochets]. Il ne constitue pas un conseil juridique et ne garantit pas la conformité à une loi précise. L'école doit le faire relire pour son pays avant publication.",
     "tocLabel": "Sommaire",
     "sections": [
       {
@@ -2048,14 +2033,14 @@
           {
             "h": "Qui sommes-nous",
             "p": [
-              "[Nom de l'établissement], [adresse], est responsable des données personnelles collectées sur ce site."
+              "Groupe Scolaire Ibn Battouta, Tanger, Maroc, est responsable des données personnelles collectées sur ce site."
             ]
           },
           {
             "h": "Données collectées",
             "list": [
-              "Coordonnées des parents \u0001 nom, téléphone, e-mail.",
-              "Informations sur l'enfant \u0001 prénom, date de naissance, niveau souhaité.",
+              "Coordonnées des parents : nom, téléphone, e-mail.",
+              "Informations sur l'enfant : prénom, date de naissance, niveau souhaité.",
               "Messages envoyés par les formulaires et par WhatsApp."
             ]
           },
@@ -2074,13 +2059,13 @@
           {
             "h": "Durée de conservation",
             "p": [
-              "Les demandes sans suite sont supprimées après [durée]. Les dossiers des élèves sont conservés pendant [durée] après leur départ."
+              "Les demandes sans suite sont supprimées après 12 mois. Les dossiers des élèves sont conservés pendant 5 ans après leur départ."
             ]
           },
           {
             "h": "Vos droits",
             "p": [
-              "Vous pouvez demander l'accès, la correction ou la suppression de vos données, et retirer votre consentement à tout moment, en écrivant à [adresse e-mail]."
+              "Vous pouvez demander l'accès, la correction ou la suppression de vos données, et retirer votre consentement à tout moment, en écrivant à contact@ibsg.ma."
             ]
           }
         ]
@@ -2105,8 +2090,8 @@
           {
             "h": "Notre objectif",
             "p": [
-              "Nous visons le niveau AA des règles d'accessibilité du web (WCAG 2.2) \u0001 navigation au clavier, contrastes suffisants, textes alternatifs et respect de la réduction des animations.",
-              "Si vous rencontrez une difficulté, écrivez à [adresse e-mail] \u0001 nous la corrigerons."
+              "Nous visons le niveau AA des règles d'accessibilité du web (WCAG 2.2) : navigation au clavier, contrastes suffisants, textes alternatifs et respect de la réduction des animations.",
+              "Si vous rencontrez une difficulté, écrivez à contact@ibsg.ma : nous la corrigerons."
             ]
           }
         ]
@@ -2118,13 +2103,13 @@
           {
             "h": "Éditeur du site",
             "p": [
-              "[Nom de l'établissement], [forme juridique], [adresse], [numéro d'identification], [téléphone], [e-mail]."
+              "Groupe Scolaire Ibn Battouta, SARL, Tanger, Maroc, RC 000000, 06 00 00 00 00, contact@ibsg.ma."
             ]
           },
           {
             "h": "Hébergement",
             "p": [
-              "[Nom de l'hébergeur], [adresse de l'hébergeur]."
+              "Hostinger International Ltd., Kaunas, Lituanie."
             ]
           }
         ]

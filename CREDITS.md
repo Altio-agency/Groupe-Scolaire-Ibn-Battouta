@@ -9,7 +9,7 @@ Source: Unsplash, licence "Unsplash License" (free to use; cannot be sold unalte
 | zellige-fountain | Niklas | https://unsplash.com/photos/a-decorative-fountain-in-the-middle-of-a-courtyard-VqouWpsuziE |
 | courtyard | Milad Alizadeh | https://unsplash.com/photos/a-building-that-has-a-bunch-of-arches-in-it-88bkrZBQ1iY |
 | classroom | Quilia | https://unsplash.com/photos/students-in-classroom-with-teacher-presenting-zFSo6bnZJTw |
-| library | Drahomir Hugo Posteby-Mach | https://unsplash.com/photos/library-interior-with-bookshelves-and-tables-n4y3eiQSIoc |
+| library-school | Annie Spratt | https://unsplash.com/photos/a-group-of-children-standing-in-front-of-a-bookshelf-Pw0vMMWnSWU |
 | football | Adria Crehuet Cano | https://unsplash.com/photos/children-playing-soccer-LIhB1_mAGhY |
 | girl-laptop | Thomas Park | https://unsplash.com/photos/a-little-girl-sitting-at-a-table-with-a-laptop-w9i7wMaM3EE |
 | students | Vitaly Gariev | https://unsplash.com/photos/diverse-group-of-students-collaborating-around-a-laptop--X4Qx4_4iMU |
@@ -37,5 +37,5 @@ Source: Unsplash, licence "Unsplash License" (free to use; cannot be sold unalte
 | reading-stairs | DOKYUNG KIM | https://unsplash.com/photos/young-girl-reads-a-book-on-library-stairs-7I2LtgmOiiE |
 | parent-child | Jhon David | https://unsplash.com/photos/woman-and-child-smiling-together-3WgkTDw7XyE |
 
-Note: `violin` and `corridor` are converted but not used in the current page set.
+| hero-learning | Illustration supplied by the template owner (square) | n/a | owner |
 Fonts: Plus Jakarta Sans, Inter, IBM Plex Sans Arabic (SIL Open Font License, Google Fonts). IBM Plex Sans Arabic is used only for the decorative Arabic text on the home page.

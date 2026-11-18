@@ -69,7 +69,6 @@ export default async function ProgramsPage({ params }: Props) {
         {levels.map((l) => (
           <LevelDetail key={l.id} level={l} />
         ))}
-        <p className={s.note}>{t("levelsNote")}</p>
       </Section>
 
       <Section tone="white">

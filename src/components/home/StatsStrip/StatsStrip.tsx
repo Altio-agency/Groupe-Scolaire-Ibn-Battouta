@@ -5,7 +5,7 @@ import s from "./StatsStrip.module.scss";
 
 type Stat = { value: string; label: string };
 
-// Numbers are SAMPLE figures (see the note). The strip hides itself if the school removes all of them.
+// The strip hides itself if the school removes all the figures.
 export async function StatsStrip({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "home.stats" });
   const items = t.raw("items") as Stat[];
@@ -21,7 +21,6 @@ export async function StatsStrip({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
-        <p className={s.note}>{t("note")}</p>
       </Container>
     </section>
   );

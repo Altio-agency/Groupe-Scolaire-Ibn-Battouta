@@ -9,7 +9,7 @@ import { NewsletterForm } from "./NewsletterForm";
 import s from "./Footer.module.scss";
 
 // The same footer on every page: contact, hours, social, newsletter with consent, legal links, language, portal.
-export async function Footer({ arabic, locale }: { arabic?: boolean; locale: Locale }) {
+export async function Footer({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "footer" });
   const nav = await getTranslations({ locale, namespace: "nav" });
   const schoolLinks = [
@@ -35,7 +35,7 @@ export async function Footer({ arabic, locale }: { arabic?: boolean; locale: Loc
       <Container>
         <div className={s.grid}>
           <div className={s.brand}>
-            <Logo arabic={arabic} inverse label={site.name} />
+            <Logo inverse expanded label={site.name} />
             <p className={s.about}>{t("about")}</p>
             <ul className={s.social} aria-label={t("social")}>
               {site.social.map((n) => (

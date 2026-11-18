@@ -64,7 +64,6 @@ export default async function InternationalPage({ params }: Props) {
             </PhotoCard>
           ))}
         </Grid>
-        <p className={s.note}>{t("note")}</p>
       </Section>
 
       <Section tone="white">

@@ -102,7 +102,6 @@ export default async function CountryPage({ params }: Props) {
             </div>
           }
         />
-        <p className={s.note}>{p("note")}</p>
       </Section>
 
       <Section tone="white">

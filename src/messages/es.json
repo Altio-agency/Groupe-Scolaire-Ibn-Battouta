@@ -1,19 +1,61 @@
 {
   "meta": {
-    "home": { "title": "Groupe Scolaire Ibn Battouta, colegio privado en Tánger", "description": "Colegio privado en Tánger, de infantil a bachillerato. Clases reducidas, idiomas, robótica, apoyo a alumnos con necesidades especiales e intercambios internacionales." },
-    "school": { "title": "El colegio | Groupe Scolaire Ibn Battouta, Tánger", "description": "Nuestra historia, valores, espacios y equipo: un colegio a escala humana en el corazón de Tánger." },
-    "programs": { "title": "Programas y horarios | Ibn Battouta, Tánger", "description": "De infantil al bachillerato: programas, idiomas, la jornada hora por hora y clases para alumnos externos." },
-    "robotics": { "title": "Robótica para niños de 6 a 14 años | Tánger", "description": "Talleres de robótica los miércoles y sábados, en grupos reducidos, abiertos a niños de otros colegios. Sesión de prueba con reserva." },
-    "inclusion": { "title": "Apoyo e inclusión, autismo | Ibn Battouta", "description": "Un entorno tranquilo y un plan individual para niños autistas y con necesidades educativas especiales. Reunión con la familia y visita tranquila." },
-    "international": { "title": "Alianzas internacionales | Ibn Battouta, Tánger", "description": "Certificados de idiomas, intercambios escolares y orientación hacia Francia, Reino Unido y Alemania." },
-    "france": { "title": "Alianza con Francia: DELF e intercambios | Ibn Battouta", "description": "Preparar el DELF, intercambiar con un colegio asociado y construir un proyecto de estudios en Francia." },
-    "uk": { "title": "Alianza con Reino Unido: Cambridge English | Ibn Battouta", "description": "Preparación de los exámenes Cambridge English, estancia lingüística de verano y correspondencia con alumnos británicos." },
-    "germany": { "title": "Alianza con Alemania: alemán y Goethe | Ibn Battouta", "description": "Alemán desde el collège, preparación del certificado Goethe y orientación hacia estudios y formación en Alemania." },
-    "activities": { "title": "Actividades y clubes | Groupe Scolaire Ibn Battouta", "description": "Deporte, arte, música, ajedrez, robótica y salidas: los clubes del colegio, sus horarios y los eventos del año." },
-    "admissions": { "title": "Admisiones 2027-2028 | Groupe Scolaire Ibn Battouta", "description": "Pasos de la matrícula, documentos, fechas y horarios de visita. Solicitud de admisión en línea." },
-    "contact": { "title": "Contacto y cómo llegar | Groupe Scolaire Ibn Battouta", "description": "Escribir por WhatsApp, llamar o visitar el colegio. Horarios, interlocutores y plano de acceso en Tánger." },
-    "faq": { "title": "Preguntas frecuentes | Groupe Scolaire Ibn Battouta", "description": "Admisiones, vida escolar, robótica, inclusión y alianzas internacionales: respuestas a las preguntas de las familias." },
-    "privacy": { "title": "Privacidad y aviso legal | Ibn Battouta", "description": "Política de privacidad, cookies, accesibilidad y aviso legal (texto modelo)." }
+    "home": {
+      "title": "Groupe Scolaire Ibn Battouta, colegio privado en Tánger",
+      "description": "Colegio privado en Tánger, de infantil a bachillerato. Clases reducidas, idiomas, robótica, apoyo a necesidades especiales e intercambios internacionales."
+    },
+    "school": {
+      "title": "El colegio | Groupe Scolaire Ibn Battouta, Tánger",
+      "description": "Nuestra historia, valores, espacios y equipo: un colegio a escala humana en el corazón de Tánger."
+    },
+    "programs": {
+      "title": "Programas y horarios | Ibn Battouta, Tánger",
+      "description": "De infantil al bachillerato: programas, idiomas, la jornada hora por hora y clases para alumnos externos."
+    },
+    "robotics": {
+      "title": "Robótica para niños de 6 a 14 años | Tánger",
+      "description": "Talleres de robótica los miércoles y sábados, en grupos reducidos, abiertos a niños de otros colegios. Sesión de prueba con reserva."
+    },
+    "inclusion": {
+      "title": "Apoyo e inclusión, autismo | Ibn Battouta",
+      "description": "Un entorno tranquilo y un plan individual para niños autistas y con necesidades educativas especiales. Reunión con la familia y visita tranquila."
+    },
+    "international": {
+      "title": "Alianzas internacionales | Ibn Battouta, Tánger",
+      "description": "Certificados de idiomas, intercambios escolares y orientación hacia Francia, Reino Unido y Alemania."
+    },
+    "france": {
+      "title": "Alianza con Francia: DELF e intercambios | Ibn Battouta",
+      "description": "Preparar el DELF, intercambiar con un colegio asociado y construir un proyecto de estudios en Francia."
+    },
+    "uk": {
+      "title": "Alianza con Reino Unido: Cambridge English | Ibn Battouta",
+      "description": "Preparación de los exámenes Cambridge English, estancia lingüística de verano y correspondencia con alumnos británicos."
+    },
+    "germany": {
+      "title": "Alianza con Alemania: alemán y Goethe | Ibn Battouta",
+      "description": "Alemán desde el collège, preparación del certificado Goethe y orientación hacia estudios y formación en Alemania."
+    },
+    "activities": {
+      "title": "Actividades y clubes | Groupe Scolaire Ibn Battouta",
+      "description": "Deporte, arte, música, ajedrez, robótica y salidas: los clubes del colegio, sus horarios y los eventos del año."
+    },
+    "admissions": {
+      "title": "Admisiones 2027-2028 | Groupe Scolaire Ibn Battouta",
+      "description": "Pasos de la matrícula, documentos, fechas y horarios de visita. Solicitud de admisión en línea."
+    },
+    "contact": {
+      "title": "Contacto y cómo llegar | Groupe Scolaire Ibn Battouta",
+      "description": "Escribir por WhatsApp, llamar o visitar el colegio. Horarios, interlocutores y plano de acceso en Tánger."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes | Groupe Scolaire Ibn Battouta",
+      "description": "Admisiones, vida escolar, robótica, inclusión y alianzas internacionales: respuestas a las preguntas de las familias."
+    },
+    "privacy": {
+      "title": "Privacidad y aviso legal | Ibn Battouta",
+      "description": "Política de privacidad, cookies, accesibilidad y aviso legal del Groupe Scolaire Ibn Battouta, Tánger, Marruecos."
+    }
   },
   "nav": {
     "skip": "Ir al contenido",
@@ -43,15 +85,15 @@
     "hours": "Lun–Vie 08:00–17:30, Sáb 09:00–13:00",
     "portal": "Portal de alumnos y profesores",
     "open": "Abierto ahora",
-    "closed": "Cerrado"
+    "closed": "Cerrado",
+    "city": "Tánger"
   },
   "common": {
     "requestAdmission": "Solicitar admisión",
     "writeWhatsapp": "Escribir por WhatsApp",
     "whatsappLabel": "Escribir al colegio por WhatsApp",
     "whatsappMessage": "Hola, quisiera información sobre el Groupe Scolaire Ibn Battouta.",
-    "bookVisit": "Reservar una visita",
-    "sample": "Contenido de ejemplo para este caso de estudio. Sustituir por la información real del colegio."
+    "bookVisit": "Reservar una visita"
   },
   "cookie": {
     "title": "Sus opciones sobre cookies.",
@@ -81,7 +123,7 @@
     "cookies": "Cookies",
     "accessibility": "Accesibilidad",
     "legalNotice": "Aviso legal",
-    "copyright": "© 2026 Groupe Scolaire Ibn Battouta. Caso de estudio ficticio: contenido de ejemplo y fotos provisionales."
+    "copyright": "© 2026 Groupe Scolaire Ibn Battouta. Todos los derechos reservados."
   },
   "forms": {
     "common": {
@@ -96,27 +138,86 @@
       "choose": "Elegir"
     },
     "fields": {
-      "parent": { "label": "Nombre del padre o la madre", "placeholder": "Nombre y apellidos" },
-      "phone": { "label": "Teléfono", "placeholder": "+212 6 …" },
-      "level": { "label": "Nivel" },
-      "language": { "label": "Idioma preferido" },
-      "child": { "label": "Nombre del niño o la niña", "placeholder": "Nombre" },
-      "birth": { "label": "Fecha de nacimiento" },
-      "kind": { "label": "Tipo de matrícula" },
-      "email": { "label": "Correo electrónico", "placeholder": "nombre@ejemplo.com", "hint": "(opcional)" },
-      "special": { "label": "Mi hijo o hija tiene necesidades especiales que el equipo debe conocer (opcional)" },
-      "message": { "label": "Mensaje", "placeholder": "Cuéntenos qué es importante para su hijo o hija" },
-      "age": { "label": "Edad" },
-      "school": { "label": "Colegio actual", "placeholder": "Nombre del colegio", "hint": "(opcional)" },
-      "name": { "label": "Su nombre", "placeholder": "Nombre y apellidos" },
-      "subject": { "label": "Asunto" }
+      "parent": {
+        "label": "Nombre del padre o la madre",
+        "placeholder": "Nombre y apellidos"
+      },
+      "phone": {
+        "label": "Teléfono",
+        "placeholder": "+212 6 …"
+      },
+      "level": {
+        "label": "Nivel"
+      },
+      "language": {
+        "label": "Idioma preferido"
+      },
+      "child": {
+        "label": "Nombre del niño o la niña",
+        "placeholder": "Nombre"
+      },
+      "birth": {
+        "label": "Fecha de nacimiento"
+      },
+      "kind": {
+        "label": "Tipo de matrícula"
+      },
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "nombre@ejemplo.com",
+        "hint": "(opcional)"
+      },
+      "special": {
+        "label": "Mi hijo o hija tiene necesidades especiales que el equipo debe conocer (opcional)"
+      },
+      "message": {
+        "label": "Mensaje",
+        "placeholder": "Cuéntenos qué es importante para su hijo o hija"
+      },
+      "age": {
+        "label": "Edad"
+      },
+      "school": {
+        "label": "Colegio actual",
+        "placeholder": "Nombre del colegio",
+        "hint": "(opcional)"
+      },
+      "name": {
+        "label": "Su nombre",
+        "placeholder": "Nombre y apellidos"
+      },
+      "subject": {
+        "label": "Asunto"
+      }
     },
     "options": {
-      "levels": ["Maternelle (3–5 años)", "Primaria (6–11 años)", "Collège (12–14 años)", "Lycée (15–17 años)"],
-      "languages": ["Français", "English", "Español"],
-      "types": ["Alumno del colegio", "Alumno externo (clases o talleres)"],
-      "ages": ["6–8 años", "9–11 años", "12–14 años"],
-      "subjects": ["Admisiones", "Robótica y clubes", "Apoyo e inclusión", "Internacional", "Otro"]
+      "levels": [
+        "Maternelle (3–5 años)",
+        "Primaria (6–11 años)",
+        "Collège (12–14 años)",
+        "Lycée (15–17 años)"
+      ],
+      "languages": [
+        "Français",
+        "English",
+        "Español"
+      ],
+      "types": [
+        "Alumno del colegio",
+        "Alumno externo (clases o talleres)"
+      ],
+      "ages": [
+        "6–8 años",
+        "9–11 años",
+        "12–14 años"
+      ],
+      "subjects": [
+        "Admisiones",
+        "Robótica y clubes",
+        "Apoyo e inclusión",
+        "Internacional",
+        "Otro"
+      ]
     },
     "callback": {
       "title": "Solicitar una llamada",
@@ -154,26 +255,35 @@
   "home": {
     "hero": {
       "eyebrow": "Maternelle · Primaria · Collège · Lycée",
-      "title1": "Con raíces en Tánger.",
+      "title1": "Con raíces en Tánger",
       "title2": "Abiertos al <em>mundo</em>.",
       "lead": "Clases a escala humana, una biblioteca luminosa y profesores que conocen a cada alumno por su nombre. Programa marroquí, francés, inglés, español y alemán, robótica y apoyo a cada niño.",
-      "imageAlt": "Galería blanca con arcos y minarete en Tánger",
+      "imageAlt": "Ilustración: un globo antiguo y un birrete sobre libros encuadernados, frente a los tejados blancos de Tánger, la bahía y el faro del cabo Espartel",
       "chip": "Admisiones abiertas · 2027–2028",
       "cardLabel": "Visitar el colegio",
       "cardTitle": "Martes y sábado",
-      "cardText": "Reserve una visita con un mensaje",
-      "routeLabel": "De Tánger a París, Londres y Berlín",
-      "route": { "Paris": "París", "London": "Londres", "Berlin": "Berlín" }
+      "cardText": "Reserve una visita con un mensaje"
     },
     "stats": {
       "label": "El colegio en cifras",
       "items": [
-        { "value": "3–17", "label": "años, de infantil a bachillerato" },
-        { "value": "1:18", "label": "profesor por 18 alumnos" },
-        { "value": "5", "label": "idiomas enseñados" },
-        { "value": "12", "label": "años en Tánger" }
-      ],
-      "note": "Cifras de ejemplo para este caso de estudio. Sustituir por las cifras reales del colegio."
+        {
+          "value": "3–17",
+          "label": "años, de infantil a bachillerato"
+        },
+        {
+          "value": "1:18",
+          "label": "profesor por 18 alumnos"
+        },
+        {
+          "value": "5",
+          "label": "idiomas enseñados"
+        },
+        {
+          "value": "12",
+          "label": "años en Tánger"
+        }
+      ]
     },
     "levels": {
       "eyebrow": "Programas",
@@ -181,10 +291,50 @@
       "aside": "Cada nivel continúa el anterior, con el mismo equipo acompañando todo el recorrido.",
       "seeLevel": "Ver el nivel",
       "items": [
-        { "id": "maternelle", "age": "3–5 años", "name": "Maternelle", "text": "Juegos, canciones y primeras letras en árabe y francés.", "tags": ["Árabe", "Francés", "Arte"] },
-        { "id": "primaire", "age": "6–11 años", "name": "Primaria", "text": "Lectura y cálculo sólidos y primeras clases de inglés.", "tags": ["Mates", "Inglés", "Robótica"] },
-        { "id": "college", "age": "12–14 años", "name": "Collège", "text": "Ciencias, español o alemán opcional, certificados de idiomas.", "tags": ["Ciencias", "Español", "Deutsch"] },
-        { "id": "lycee", "age": "15–17 años", "name": "Lycée", "text": "Bachillerato y orientación hacia Marruecos y el extranjero.", "tags": ["Bac", "Orientación", "Prépa"] }
+        {
+          "id": "maternelle",
+          "age": "3–5 años",
+          "name": "Maternelle",
+          "text": "Juegos, canciones y primeras letras en árabe y francés.",
+          "tags": [
+            "Árabe",
+            "Francés",
+            "Arte"
+          ]
+        },
+        {
+          "id": "primaire",
+          "age": "6–11 años",
+          "name": "Primaria",
+          "text": "Lectura y cálculo sólidos y primeras clases de inglés.",
+          "tags": [
+            "Mates",
+            "Inglés",
+            "Robótica"
+          ]
+        },
+        {
+          "id": "college",
+          "age": "12–14 años",
+          "name": "Collège",
+          "text": "Ciencias, español o alemán opcional, certificados de idiomas.",
+          "tags": [
+            "Ciencias",
+            "Español",
+            "Deutsch"
+          ]
+        },
+        {
+          "id": "lycee",
+          "age": "15–17 años",
+          "name": "Lycée",
+          "text": "Bachillerato y orientación hacia Marruecos y el extranjero.",
+          "tags": [
+            "Bac",
+            "Orientación",
+            "Prépa"
+          ]
+        }
       ]
     },
     "facilities": {
@@ -192,20 +342,65 @@
       "title": "Aulas luminosas, clases reducidas, un colegio que <em>conoce</em> a su hijo.",
       "lead": "Un campus tranquilo en Tánger donde se aprende de forma cercana y personal.",
       "items": [
-        { "icon": "users", "title": "Clases reducidas", "text": "Unos 18 alumnos por clase, para que cada niño sea visto." },
-        { "icon": "book", "title": "Biblioteca y sala de ciencias", "text": "Abiertas cada día, con rincones tranquilos para leer." },
-        { "icon": "globe", "title": "Idiomas desde los tres años", "text": "Árabe, francés, inglés, y español o alemán en el collège." },
-        { "icon": "shield", "title": "Un campus seguro", "text": "Entrada controlada y vigilancia formada en cada recreo." }
+        {
+          "icon": "users",
+          "title": "Clases reducidas",
+          "text": "Unos 18 alumnos por clase, para que cada niño sea visto."
+        },
+        {
+          "icon": "book",
+          "title": "Biblioteca y sala de ciencias",
+          "text": "Abiertas cada día, con rincones tranquilos para leer."
+        },
+        {
+          "icon": "globe",
+          "title": "Idiomas desde los tres años",
+          "text": "Árabe, francés, inglés, y español o alemán en el collège."
+        },
+        {
+          "icon": "shield",
+          "title": "Un campus seguro",
+          "text": "Entrada controlada y vigilancia formada en cada recreo."
+        }
       ],
-      "caption": { "heritage": "Patrimonio marroquí", "library": "Biblioteca", "classroom": "Aula" },
-      "alt": { "zellige": "Fuente de zellige en un patio marroquí", "library": "Biblioteca luminosa con grandes ventanales", "classroom": "Profesor delante de un aula luminosa" }
+      "caption": {
+        "library": "Biblioteca",
+        "classroom": "Aula"
+      },
+      "alt": {
+        "art": "Ilustración del colegio en la costa de Tánger, con el faro del cabo Espartel y el estrecho de Gibraltar",
+        "library": "Niños reunidos alrededor de una profesora en la biblioteca del colegio",
+        "classroom": "Profesor delante de un aula luminosa"
+      }
     },
     "spotlight": {
       "eyebrow": "Para cada niño",
       "title": "Aprender <em>construyendo</em>, aprender a su ritmo",
       "aside": "Dos itinerarios que marcan la diferencia: la robótica desde los 6 años y un apoyo pensado para alumnos con necesidades especiales.",
-      "robotics": { "badge": "Desde los 6 años", "title": "Robótica para niños", "text": "Construir, programar, probar. Talleres los miércoles y sábados, abiertos también a niños de otros colegios.", "tags": ["Miércoles 14:00", "Sábado 10:00", "8 niños máx."], "cta": "Descubrir la robótica", "alt": "Niños alrededor de un robot humanoide" },
-      "inclusion": { "badge": "Autismo y necesidades especiales", "title": "Apoyo e inclusión", "text": "Un entorno tranquilo y previsible, un plan individual escrito con la familia y acompañamiento en clase.", "tags": ["Plan individual", "Rincón tranquilo", "Plazas limitadas"], "cta": "Saber más", "alt": "Adulto y niño leyendo juntos en una biblioteca tranquila" }
+      "robotics": {
+        "badge": "Desde los 6 años",
+        "title": "Robótica para niños",
+        "text": "Construir, programar, probar. Talleres los miércoles y sábados, abiertos también a niños de otros colegios.",
+        "tags": [
+          "Miércoles 14:00",
+          "Sábado 10:00",
+          "8 niños máx."
+        ],
+        "cta": "Descubrir la robótica",
+        "alt": "Niños alrededor de un robot humanoide"
+      },
+      "inclusion": {
+        "badge": "Autismo y necesidades especiales",
+        "title": "Apoyo e inclusión",
+        "text": "Un entorno tranquilo y previsible, un plan individual escrito con la familia y acompañamiento en clase.",
+        "tags": [
+          "Plan individual",
+          "Rincón tranquilo",
+          "Plazas limitadas"
+        ],
+        "cta": "Saber más",
+        "alt": "Adulto y niño leyendo juntos en una biblioteca tranquila"
+      }
     },
     "intl": {
       "eyebrow": "Alianzas internacionales",
@@ -213,31 +408,92 @@
       "lead": "Certificados de idiomas, proyectos de intercambio y orientación para los alumnos que quieren estudiar en Francia, Reino Unido o Alemania.",
       "cta": "Descubrir las alianzas",
       "mapLabel": "Tres rutas punteadas de Tánger a Londres, París y Berlín",
-      "map": { "tanger": "Tánger", "paris": "París", "london": "Londres", "berlin": "Berlín" },
+      "map": {
+        "tanger": "Tánger",
+        "paris": "París",
+        "london": "Londres",
+        "berlin": "Berlín"
+      },
       "countries": [
-        { "code": "FR", "name": "Francia", "items": ["Preparación del DELF", "Intercambios con colegios asociados", "Orientación hacia estudios en Francia"], "link": "Descubrir Francia" },
-        { "code": "UK", "name": "Reino Unido", "items": ["Preparación de exámenes Cambridge English", "Estancias lingüísticas de verano", "Correspondencia y proyectos en línea"], "link": "Descubrir Reino Unido" },
-        { "code": "DE", "name": "Alemania", "items": ["Alemán desde el collège", "Preparación del certificado Goethe", "Orientación a estudios y formación"], "link": "Descubrir Alemania" }
-      ],
-      "note": "Contenido de ejemplo. Los colegios asociados, certificados y fechas reales los aporta el colegio."
+        {
+          "code": "FR",
+          "name": "Francia",
+          "items": [
+            "Preparación del DELF",
+            "Intercambios con colegios asociados",
+            "Orientación hacia estudios en Francia"
+          ],
+          "link": "Descubrir Francia"
+        },
+        {
+          "code": "UK",
+          "name": "Reino Unido",
+          "items": [
+            "Preparación de exámenes Cambridge English",
+            "Estancias lingüísticas de verano",
+            "Correspondencia y proyectos en línea"
+          ],
+          "link": "Descubrir Reino Unido"
+        },
+        {
+          "code": "DE",
+          "name": "Alemania",
+          "items": [
+            "Alemán desde el collège",
+            "Preparación del certificado Goethe",
+            "Orientación a estudios y formación"
+          ],
+          "link": "Descubrir Alemania"
+        }
+      ]
     },
     "activities": {
       "eyebrow": "Actividades",
       "title": "Más allá del <em>aula</em>",
       "aside": "Clubes, deporte y proyectos que construyen confianza, amistades y curiosidad.",
       "cta": "Ver todos los clubes",
-      "caption": { "sport": "Fútbol y deporte", "digital": "Digital", "projects": "Proyectos" },
-      "alt": { "sport": "Equipo de niños reunido en un campo de fútbol", "digital": "Niña con auriculares delante de un ordenador", "projects": "Alumnos reunidos alrededor de un ordenador" },
-      "chips": ["Robótica", "Fútbol", "Teatro", "Caligrafía", "Debate", "Ajedrez", "Pintura", "Salidas", "Música"]
+      "caption": {
+        "sport": "Fútbol y deporte",
+        "digital": "Digital",
+        "projects": "Proyectos"
+      },
+      "alt": {
+        "sport": "Equipo de niños reunido en un campo de fútbol",
+        "digital": "Niña con auriculares delante de un ordenador",
+        "projects": "Alumnos reunidos alrededor de un ordenador"
+      },
+      "chips": [
+        "Robótica",
+        "Fútbol",
+        "Teatro",
+        "Caligrafía",
+        "Debate",
+        "Ajedrez",
+        "Pintura",
+        "Salidas",
+        "Música"
+      ]
     },
     "admissions": {
       "eyebrow": "Admisiones",
       "title": "Únase a nosotros en <em>cuatro</em> pasos",
       "steps": [
-        { "title": "Enviar una solicitud", "text": "Rellene el breve formulario o escríbanos por WhatsApp." },
-        { "title": "Visitar el colegio", "text": "Conozca a la dirección y las aulas. Martes y sábado." },
-        { "title": "Conocernos", "text": "Una conversación amable para situar a su hijo en el nivel adecuado." },
-        { "title": "Matricularse", "text": "Traiga los documentos indicados y confirme la plaza." }
+        {
+          "title": "Enviar una solicitud",
+          "text": "Rellene el breve formulario o escríbanos por WhatsApp."
+        },
+        {
+          "title": "Visitar el colegio",
+          "text": "Conozca a la dirección y las aulas. Martes y sábado."
+        },
+        {
+          "title": "Conocernos",
+          "text": "Una conversación amable para situar a su hijo en el nivel adecuado."
+        },
+        {
+          "title": "Matricularse",
+          "text": "Traiga los documentos indicados y confirme la plaza."
+        }
       ]
     },
     "location": {
@@ -258,45 +514,103 @@
     }
   },
   "school": {
-    "hero": { "crumb": "El colegio", "eyebrow": "Quiénes somos", "title": "Un colegio a escala humana, en el corazón de <em>Tánger</em>", "lead": "Fundado hace doce años por docentes, el colegio acoge a unos 450 alumnos de 3 a 17 años en un entorno tranquilo y afectuoso.", "alt": "Galería de arcos del patio de una medersa marroquí" },
+    "hero": {
+      "crumb": "El colegio",
+      "eyebrow": "Quiénes somos",
+      "title": "Un colegio a escala humana, en el corazón de <em>Tánger</em>",
+      "lead": "Fundado hace doce años por docentes, el colegio acoge a unos 450 alumnos de 3 a 17 años en un entorno tranquilo y afectuoso.",
+      "alt": "Galería de arcos del patio de una medersa marroquí"
+    },
     "story": {
       "eyebrow": "Nuestra historia",
       "title": "Partir de Tánger, ciudad de <em>pasos</em>",
       "p1": "Tánger siempre ha sido una encrucijada entre África, Europa y el mundo árabe. Nuestro colegio lleva el nombre del viajero Ibn Battouta, nacido aquí: se aprende en casa para poder llegar lejos.",
       "p2": "Creemos que un niño que domina su lengua, conoce su cultura y se atreve a hablar con los demás puede triunfar en cualquier lugar, en Marruecos o en el extranjero.",
       "timeline": [
-        { "when": "2014", "title": "Apertura del colegio", "text": "Una veintena de alumnos en infantil y primaria." },
-        { "when": "2018", "title": "Apertura del collège", "text": "Primeras clases de inglés reforzado y ciencias." },
-        { "when": "2021", "title": "Apertura del lycée", "text": "Primera promoción de bachillerato." },
-        { "when": "2025", "title": "Robótica y apoyo", "text": "Taller de robótica y programa de inclusión." }
-      ],
-      "note": "Fechas de ejemplo para este caso de estudio."
+        {
+          "when": "2014",
+          "title": "Apertura del colegio",
+          "text": "Una veintena de alumnos en infantil y primaria."
+        },
+        {
+          "when": "2018",
+          "title": "Apertura del collège",
+          "text": "Primeras clases de inglés reforzado y ciencias."
+        },
+        {
+          "when": "2021",
+          "title": "Apertura del lycée",
+          "text": "Primera promoción de bachillerato."
+        },
+        {
+          "when": "2025",
+          "title": "Robótica y apoyo",
+          "text": "Taller de robótica y programa de inclusión."
+        }
+      ]
     },
     "values": {
       "eyebrow": "Nuestros valores",
       "title": "Lo que guía cada <em>día</em>",
       "aside": "Tres principios sencillos que las familias encuentran en las aulas.",
       "items": [
-        { "icon": "heart", "title": "Cariño", "text": "Cada niño es conocido, escuchado y animado. Los errores forman parte del aprendizaje." },
-        { "icon": "book", "title": "Exigencia", "text": "Un programa sólido, hábitos de trabajo claros y un seguimiento regular con las familias." },
-        { "icon": "globe", "title": "Apertura", "text": "Lenguas vivas, intercambios internacionales y respeto por nuestra identidad marroquí." }
+        {
+          "icon": "heart",
+          "title": "Cariño",
+          "text": "Cada niño es conocido, escuchado y animado. Los errores forman parte del aprendizaje."
+        },
+        {
+          "icon": "book",
+          "title": "Exigencia",
+          "text": "Un programa sólido, hábitos de trabajo claros y un seguimiento regular con las familias."
+        },
+        {
+          "icon": "globe",
+          "title": "Apertura",
+          "text": "Lenguas vivas, intercambios internacionales y respeto por nuestra identidad marroquí."
+        }
       ]
     },
-    "quote": { "text": "Queremos que cada alumno salga de aquí seguro de sí mismo, curioso y capaz de hablar con el mundo entero.", "cite": "Sra. [Nombre], directora. Cita de ejemplo para este caso de estudio.", "alt": "Retrato de la directora en un aula" },
+    "quote": {
+      "text": "Queremos que cada alumno salga de aquí seguro de sí mismo, curioso y capaz de hablar con el mundo entero.",
+      "cite": "Sra. Benjelloun, directora.",
+      "alt": "Retrato de la directora en un aula"
+    },
     "spaces": {
       "eyebrow": "Nuestros espacios",
       "title": "Un campus pensado para <em>aprender</em>",
       "aside": "Lugares sencillos, luminosos y tranquilos, adaptados a cada edad.",
       "photos": [
-        { "caption": "Biblioteca", "alt": "Biblioteca con grandes ventanales" },
-        { "caption": "Rincón de lectura", "alt": "Niña leyendo en las escaleras de la biblioteca" },
-        { "caption": "Aulas", "alt": "Aula con un mural de colores" }
+        {
+          "caption": "Biblioteca",
+          "alt": "Niños reunidos alrededor de una profesora en la biblioteca del colegio"
+        },
+        {
+          "caption": "Rincón de lectura",
+          "alt": "Niña leyendo en las escaleras de la biblioteca"
+        },
+        {
+          "caption": "Aulas",
+          "alt": "Aula con un mural de colores"
+        }
       ],
       "items": [
-        { "title": "Sala de ciencias", "text": "Experimentos en grupos reducidos desde primaria." },
-        { "title": "Taller de robótica", "text": "Bancos de trabajo, ordenadores y material de construcción." },
-        { "title": "Sala tranquila", "text": "Un espacio relajante para respirar y reorganizarse." },
-        { "title": "Patio y campo", "text": "Fútbol, baloncesto y juegos, con vigilancia." }
+        {
+          "title": "Sala de ciencias",
+          "text": "Experimentos en grupos reducidos desde primaria."
+        },
+        {
+          "title": "Taller de robótica",
+          "text": "Bancos de trabajo, ordenadores y material de construcción."
+        },
+        {
+          "title": "Sala tranquila",
+          "text": "Un espacio relajante para respirar y reorganizarse."
+        },
+        {
+          "title": "Patio y campo",
+          "text": "Fútbol, baloncesto y juegos, con vigilancia."
+        }
       ]
     },
     "team": {
@@ -304,14 +618,32 @@
       "title": "Adultos que conocen a cada <em>alumno</em>",
       "aside": "Un equipo estable, formado y presente durante toda la jornada.",
       "items": [
-        { "initial": "D", "title": "Dirección", "text": "Gestión del colegio y relación con las familias." },
-        { "initial": "E", "title": "Jefatura de estudios", "text": "Programas, horarios y seguimiento de resultados." },
-        { "initial": "P", "title": "Profesores", "text": "Unos 35 profesores, de infantil al lycée." },
-        { "initial": "A", "title": "Acompañamiento", "text": "Acompañantes y coordinadora de inclusión." }
-      ],
-      "note": "Cifras de ejemplo. Los nombres y fotos del equipo los añade el colegio, con su consentimiento."
+        {
+          "initial": "D",
+          "title": "Dirección",
+          "text": "Gestión del colegio y relación con las familias."
+        },
+        {
+          "initial": "E",
+          "title": "Jefatura de estudios",
+          "text": "Programas, horarios y seguimiento de resultados."
+        },
+        {
+          "initial": "P",
+          "title": "Profesores",
+          "text": "Unos 35 profesores, de infantil al lycée."
+        },
+        {
+          "initial": "A",
+          "title": "Acompañamiento",
+          "text": "Acompañantes y coordinadora de inclusión."
+        }
+      ]
     },
-    "cta": { "title": "Venga a conocer al equipo y las <em>aulas</em>", "text": "Visitas los martes y sábados, con cita previa." }
+    "cta": {
+      "title": "Venga a conocer al equipo y las <em>aulas</em>",
+      "text": "Visitas los martes y sábados, con cita previa."
+    }
   },
   "programs": {
     "hero": {
@@ -320,27 +652,129 @@
       "title": "De infantil al <em>baccalauréat</em>",
       "lead": "Programa marroquí, reforzado en idiomas, con horarios claros para las familias.",
       "externalLink": "Clases para alumnos externos",
-      "callout": { "title": "Horario del colegio", "text": "Acogida desde las 08:00. Clases de 08:30 a 16:30. Estudio vigilado hasta las 17:30." }
+      "callout": {
+        "title": "Horario del colegio",
+        "text": "Acogida desde las 08:00. Clases de 08:30 a 16:30. Estudio vigilado hasta las 17:30."
+      }
     },
-    "labels": { "learnChild": "Lo que aprende el niño", "learnStudent": "Lo que aprende el alumno", "languages": "Idiomas", "hours": "Horarios" },
+    "labels": {
+      "learnChild": "Lo que aprende el niño",
+      "learnStudent": "Lo que aprende el alumno",
+      "languages": "Idiomas",
+      "hours": "Horarios"
+    },
     "levels": [
-      { "id": "maternelle", "number": 1, "name": "Maternelle", "meta": "3 a 5 años · 24 h por semana", "learn": ["Lenguaje oral en árabe y francés", "Primeras letras, números y formas", "Arte, música y motricidad", "Autonomía y vida en grupo"], "languages": ["Árabe", "Francés", "Inglés (iniciación)"], "highlight": [], "hours": "08:30–11:45 por la mañana, 14:00–15:30 por la tarde. Siesta para los más pequeños." },
-      { "id": "primaire", "number": 2, "name": "Primaria", "meta": "6 a 11 años · 28 h por semana", "learn": ["Lectura, escritura y cálculo sólidos", "Ciencias y descubrimiento del mundo", "Inglés desde el primer curso", "Taller de robótica, desde los 6 años"], "languages": ["Árabe", "Francés", "Inglés"], "highlight": [], "hours": "08:30–12:30 y 14:00–16:30. Miércoles por la tarde: talleres y clubes." },
-      { "id": "college", "number": 3, "name": "Collège", "meta": "12 a 14 años · 31 h por semana", "learn": ["Matemáticas, ciencias y tecnología", "Preparación de certificados de idiomas", "Proyectos en equipo y exposiciones", "Primeros consejos de orientación"], "languages": ["Árabe", "Francés", "Inglés", "Español o alemán"], "highlight": ["Español o alemán"], "hours": "08:30–12:30 y 14:00–16:30. Estudio vigilado hasta las 17:30." },
-      { "id": "lycee", "number": 4, "name": "Lycée", "meta": "15 a 17 años · 33 h por semana", "learn": ["Itinerarios de bachillerato, ciencias y letras", "Métodos de trabajo y preparación de exámenes", "Orientación hacia Marruecos y el extranjero", "Certificados de idiomas reconocidos"], "languages": ["Árabe", "Francés", "Inglés", "Español", "Alemán"], "highlight": [], "hours": "08:30–12:30 y 14:00–17:00. Refuerzo el sábado por la mañana antes de los exámenes." }
+      {
+        "id": "maternelle",
+        "number": 1,
+        "name": "Maternelle",
+        "meta": "3 a 5 años · 24 h por semana",
+        "learn": [
+          "Lenguaje oral en árabe y francés",
+          "Primeras letras, números y formas",
+          "Arte, música y motricidad",
+          "Autonomía y vida en grupo"
+        ],
+        "languages": [
+          "Árabe",
+          "Francés",
+          "Inglés (iniciación)"
+        ],
+        "highlight": [],
+        "hours": "08:30–11:45 por la mañana, 14:00–15:30 por la tarde. Siesta para los más pequeños."
+      },
+      {
+        "id": "primaire",
+        "number": 2,
+        "name": "Primaria",
+        "meta": "6 a 11 años · 28 h por semana",
+        "learn": [
+          "Lectura, escritura y cálculo sólidos",
+          "Ciencias y descubrimiento del mundo",
+          "Inglés desde el primer curso",
+          "Taller de robótica, desde los 6 años"
+        ],
+        "languages": [
+          "Árabe",
+          "Francés",
+          "Inglés"
+        ],
+        "highlight": [],
+        "hours": "08:30–12:30 y 14:00–16:30. Miércoles por la tarde: talleres y clubes."
+      },
+      {
+        "id": "college",
+        "number": 3,
+        "name": "Collège",
+        "meta": "12 a 14 años · 31 h por semana",
+        "learn": [
+          "Matemáticas, ciencias y tecnología",
+          "Preparación de certificados de idiomas",
+          "Proyectos en equipo y exposiciones",
+          "Primeros consejos de orientación"
+        ],
+        "languages": [
+          "Árabe",
+          "Francés",
+          "Inglés",
+          "Español o alemán"
+        ],
+        "highlight": [
+          "Español o alemán"
+        ],
+        "hours": "08:30–12:30 y 14:00–16:30. Estudio vigilado hasta las 17:30."
+      },
+      {
+        "id": "lycee",
+        "number": 4,
+        "name": "Lycée",
+        "meta": "15 a 17 años · 33 h por semana",
+        "learn": [
+          "Itinerarios de bachillerato, ciencias y letras",
+          "Métodos de trabajo y preparación de exámenes",
+          "Orientación hacia Marruecos y el extranjero",
+          "Certificados de idiomas reconocidos"
+        ],
+        "languages": [
+          "Árabe",
+          "Francés",
+          "Inglés",
+          "Español",
+          "Alemán"
+        ],
+        "highlight": [],
+        "hours": "08:30–12:30 y 14:00–17:00. Refuerzo el sábado por la mañana antes de los exámenes."
+      }
     ],
-    "levelsNote": "Contenidos, cargas horarias e itinerarios de ejemplo. Adaptar al programa real del colegio.",
     "day": {
       "eyebrow": "Una jornada en el colegio",
       "title": "Una jornada tipo, <em>hora por hora</em>",
       "aside": "Un marco regular y previsible que los niños encuentran cada día.",
       "slots": [
-        { "time": "08:00", "text": "Acogida de los alumnos, zona de entrega delante del colegio" },
-        { "time": "08:30", "text": "Primer bloque de clases (dos sesiones de 55 minutos)" },
-        { "time": "10:30", "text": "Recreo de 20 minutos, merienda" },
-        { "time": "12:30", "text": "Comida y tiempo libre vigilado" },
-        { "time": "14:00", "text": "Clases, talleres y clubes según el nivel" },
-        { "time": "16:30", "text": "Fin de las clases. Estudio vigilado hasta las 17:30" }
+        {
+          "time": "08:00",
+          "text": "Acogida de los alumnos, zona de entrega delante del colegio"
+        },
+        {
+          "time": "08:30",
+          "text": "Primer bloque de clases (dos sesiones de 55 minutos)"
+        },
+        {
+          "time": "10:30",
+          "text": "Recreo de 20 minutos, merienda"
+        },
+        {
+          "time": "12:30",
+          "text": "Comida y tiempo libre vigilado"
+        },
+        {
+          "time": "14:00",
+          "text": "Clases, talleres y clubes según el nivel"
+        },
+        {
+          "time": "16:30",
+          "text": "Fin de las clases. Estudio vigilado hasta las 17:30"
+        }
       ]
     },
     "languagesTable": {
@@ -348,93 +782,283 @@
       "title": "Cinco idiomas, <em>poco a poco</em>",
       "aside": "El árabe y el francés son las lenguas de base; el inglés, el español y el alemán se añaden con la edad.",
       "caption": "Idiomas enseñados por nivel",
-      "columns": ["Idioma", "Maternelle", "Primaria", "Collège", "Lycée", "Certificado preparado"],
+      "columns": [
+        "Idioma",
+        "Maternelle",
+        "Primaria",
+        "Collège",
+        "Lycée",
+        "Certificado preparado"
+      ],
       "rows": [
-        ["Árabe", "Sí", "Sí", "Sí", "Sí", "—"],
-        ["Francés", "Sí", "Sí", "Sí", "Sí", "DELF"],
-        ["Inglés", "Iniciación", "Sí", "Sí", "Sí", "Cambridge English"],
-        ["Español", "—", "—", "Opción", "Opción", "DELE"],
-        ["Alemán", "—", "—", "Opción", "Opción", "Goethe-Zertifikat"]
+        [
+          "Árabe",
+          "Sí",
+          "Sí",
+          "Sí",
+          "Sí",
+          "—"
+        ],
+        [
+          "Francés",
+          "Sí",
+          "Sí",
+          "Sí",
+          "Sí",
+          "DELF"
+        ],
+        [
+          "Inglés",
+          "Iniciación",
+          "Sí",
+          "Sí",
+          "Sí",
+          "Cambridge English"
+        ],
+        [
+          "Español",
+          "—",
+          "—",
+          "Opción",
+          "Opción",
+          "DELE"
+        ],
+        [
+          "Alemán",
+          "—",
+          "—",
+          "Opción",
+          "Opción",
+          "Goethe-Zertifikat"
+        ]
       ]
     },
     "external": {
       "eyebrow": "Alumnos externos",
       "title": "Clases de tarde y de sábado, abiertas a alumnos de <em>otros colegios</em>",
       "lead": "¿Su hijo estudia en otro centro? Puede seguir con nosotros clases de inglés, francés, matemáticas o ciencias, así como nuestros talleres de robótica.",
-      "list": ["Grupos de 8 a 12 alumnos", "Matrícula por sesión o por trimestre", "El mismo espacio en línea que los alumnos del colegio"],
+      "list": [
+        "Grupos de 8 a 12 alumnos",
+        "Matrícula por sesión o por trimestre",
+        "El mismo espacio en línea que los alumnos del colegio"
+      ],
       "caption": "Clases para alumnos externos",
-      "columns": ["Día", "Hora", "Clase"],
+      "columns": [
+        "Día",
+        "Hora",
+        "Clase"
+      ],
       "rows": [
-        ["Lunes", "18:00–19:30", "Inglés, collège"],
-        ["Martes", "18:00–19:30", "Inglés, primaria"],
-        ["Miércoles", "14:00–15:30", "Robótica, 6–8 años"],
-        ["Jueves", "18:00–19:30", "Matemáticas, collège"],
-        ["Sábado", "10:00–12:00", "Robótica, 12–14 años"]
+        [
+          "Lunes",
+          "18:00–19:30",
+          "Inglés, collège"
+        ],
+        [
+          "Martes",
+          "18:00–19:30",
+          "Inglés, primaria"
+        ],
+        [
+          "Miércoles",
+          "14:00–15:30",
+          "Robótica, 6–8 años"
+        ],
+        [
+          "Jueves",
+          "18:00–19:30",
+          "Matemáticas, collège"
+        ],
+        [
+          "Sábado",
+          "10:00–12:00",
+          "Robótica, 12–14 años"
+        ]
       ]
     },
-    "cta": { "title": "Encontremos el nivel adecuado para su <em>hijo</em>", "text": "Una breve conversación basta para situarlo en la clase correcta." }
+    "cta": {
+      "title": "Encontremos el nivel adecuado para su <em>hijo</em>",
+      "text": "Una breve conversación basta para situarlo en la clase correcta."
+    }
   },
   "robotics": {
-    "hero": { "crumb": "Robótica", "eyebrow": "Robótica para niños · 6–14 años", "title": "Construir, programar, <em>inventar</em>", "lead": "Talleres donde los niños montan sus robots, los programan y los prueban, en grupos reducidos y con un monitor formado.", "cta": "Reservar una sesión de prueba", "chips": ["Miércoles 14:00 y 16:00", "Sábado 10:00", "8 niños como máximo"], "tag": "Abierto a niños de otros colegios", "alt": "Niños alrededor de un robot humanoide en un aula" },
+    "hero": {
+      "crumb": "Robótica",
+      "eyebrow": "Robótica para niños · 6–14 años",
+      "title": "Construir, programar, <em>inventar</em>",
+      "lead": "Talleres donde los niños montan sus robots, los programan y los prueban, en grupos reducidos y con un monitor formado.",
+      "cta": "Reservar una sesión de prueba",
+      "chips": [
+        "Miércoles 14:00 y 16:00",
+        "Sábado 10:00",
+        "8 niños como máximo"
+      ],
+      "tag": "Abierto a niños de otros colegios",
+      "alt": "Niños alrededor de un robot humanoide en un aula"
+    },
     "levels": {
       "eyebrow": "Tres niveles",
       "title": "Un recorrido que crece con el <em>niño</em>",
       "aside": "Empezamos construyendo y terminamos resolviendo problemas reales.",
       "items": [
-        { "tag": "Descubrimiento · 6–8 años", "title": "Construyo", "text": "Piezas, engranajes y primeros movimientos. El niño monta un robot paso a paso y entiende cómo se mueve.", "list": ["Miércoles 14:00–15:30", "10 sesiones por trimestre"], "alt": "Robots construidos con piezas de construcción" },
-        { "tag": "Exploradores · 9–11 años", "title": "Programo", "text": "Sensores, motores y programación por bloques. El robot sigue una línea, evita un obstáculo o responde a la luz.", "list": ["Miércoles 16:00–17:30", "10 sesiones por trimestre"], "alt": "Niña concentrada montando un robot" },
-        { "tag": "Inventores · 12–14 años", "title": "Invento", "text": "Placas programables, proyectos en equipo y concursos. Cada grupo diseña un robot que responde a un desafío.", "list": ["Sábado 10:00–12:00", "10 sesiones por trimestre"], "alt": "Niña con bata y gafas de protección" }
+        {
+          "tag": "Descubrimiento · 6–8 años",
+          "title": "Construyo",
+          "text": "Piezas, engranajes y primeros movimientos. El niño monta un robot paso a paso y entiende cómo se mueve.",
+          "list": [
+            "Miércoles 14:00–15:30",
+            "10 sesiones por trimestre"
+          ],
+          "alt": "Robots construidos con piezas de construcción"
+        },
+        {
+          "tag": "Exploradores · 9–11 años",
+          "title": "Programo",
+          "text": "Sensores, motores y programación por bloques. El robot sigue una línea, evita un obstáculo o responde a la luz.",
+          "list": [
+            "Miércoles 16:00–17:30",
+            "10 sesiones por trimestre"
+          ],
+          "alt": "Niña concentrada montando un robot"
+        },
+        {
+          "tag": "Inventores · 12–14 años",
+          "title": "Invento",
+          "text": "Placas programables, proyectos en equipo y concursos. Cada grupo diseña un robot que responde a un desafío.",
+          "list": [
+            "Sábado 10:00–12:00",
+            "10 sesiones por trimestre"
+          ],
+          "alt": "Niña con bata y gafas de protección"
+        }
       ]
     },
     "gains": {
       "eyebrow": "Lo que ganan los niños",
       "title": "Mucho más que <em>tecnología</em>",
-      "items": ["La lógica: dividir un problema en pequeños pasos.", "La paciencia: probar, equivocarse, volver a empezar.", "El trabajo en equipo: cada uno tiene un papel en el proyecto.", "La confianza: presentar su robot ante los demás.", "Los idiomas: el vocabulario técnico en francés e inglés."],
-      "callout": { "title": "Para todos los niños", "text": "Los grupos son tranquilos y las instrucciones visuales. Los niños con necesidades especiales son bienvenidos, con un apoyo adaptado.", "link": "Saber más sobre el apoyo" }
+      "items": [
+        "La lógica: dividir un problema en pequeños pasos.",
+        "La paciencia: probar, equivocarse, volver a empezar.",
+        "El trabajo en equipo: cada uno tiene un papel en el proyecto.",
+        "La confianza: presentar su robot ante los demás.",
+        "Los idiomas: el vocabulario técnico en francés e inglés."
+      ],
+      "callout": {
+        "title": "Para todos los niños",
+        "text": "Los grupos son tranquilos y las instrucciones visuales. Los niños con necesidades especiales son bienvenidos, con un apoyo adaptado.",
+        "link": "Saber más sobre el apoyo"
+      }
     },
     "table": {
       "caption": "Grupos de robótica, horarios y plazas",
-      "columns": ["Grupo", "Día y hora", "Plazas"],
-      "rows": [
-        ["Descubrimiento, 6–8 años", "Mié. 14:00–15:30", "3 libres"],
-        ["Exploradores, 9–11 años", "Mié. 16:00–17:30", "5 libres"],
-        ["Inventores, 12–14 años", "Sáb. 10:00–12:00", "2 libres"],
-        ["Sesión de prueba, todas las edades", "1.er sábado del mes, 10:00", "Con reserva"]
+      "columns": [
+        "Grupo",
+        "Día y hora",
+        "Plazas"
       ],
-      "note": "Horarios y plazas de ejemplo. Precios a petición."
+      "rows": [
+        [
+          "Descubrimiento, 6–8 años",
+          "Mié. 14:00–15:30",
+          "3 libres"
+        ],
+        [
+          "Exploradores, 9–11 años",
+          "Mié. 16:00–17:30",
+          "5 libres"
+        ],
+        [
+          "Inventores, 12–14 años",
+          "Sáb. 10:00–12:00",
+          "2 libres"
+        ],
+        [
+          "Sesión de prueba, todas las edades",
+          "1.er sábado del mes, 10:00",
+          "Con reserva"
+        ]
+      ],
+      "note": "Precios a petición."
     },
     "gallery": {
       "eyebrow": "En imágenes",
       "title": "Los talleres <em>de cerca</em>",
       "aside": "Material sencillo, niños concentrados y mucho orgullo al final.",
       "photos": [
-        { "caption": "Montaje", "alt": "Pequeños robots en el suelo de la sala de taller" },
-        { "caption": "Concentración", "alt": "Niña montando una pieza" },
-        { "caption": "Demostración", "alt": "Grupo de niños delante de un robot" }
+        {
+          "caption": "Montaje",
+          "alt": "Pequeños robots en el suelo de la sala de taller"
+        },
+        {
+          "caption": "Concentración",
+          "alt": "Niña montando una pieza"
+        },
+        {
+          "caption": "Demostración",
+          "alt": "Grupo de niños delante de un robot"
+        }
       ]
     },
     "enroll": {
       "eyebrow": "Cómo matricularse",
       "title": "Sencillo y sin <em>compromiso</em>",
       "steps": [
-        { "title": "Sesión de prueba", "text": "El niño participa en un taller para ver si le gusta." },
-        { "title": "Elección del grupo", "text": "Lo situamos según su edad y su soltura." },
-        { "title": "Matrícula trimestral", "text": "En el colegio o por WhatsApp. Pago en efectivo o por transferencia." }
+        {
+          "title": "Sesión de prueba",
+          "text": "El niño participa en un taller para ver si le gusta."
+        },
+        {
+          "title": "Elección del grupo",
+          "text": "Lo situamos según su edad y su soltura."
+        },
+        {
+          "title": "Matrícula trimestral",
+          "text": "En el colegio o por WhatsApp. Pago en efectivo o por transferencia."
+        }
       ]
     },
-    "cta": { "title": "Un robot, un proyecto, un niño <em>orgulloso</em>", "text": "Venga a probar un taller, es la mejor forma de decidirse.", "action": "Ver todos los horarios" }
+    "cta": {
+      "title": "Un robot, un proyecto, un niño <em>orgulloso</em>",
+      "text": "Venga a probar un taller, es la mejor forma de decidirse.",
+      "action": "Ver todos los horarios"
+    }
   },
   "inclusion": {
-    "hero": { "crumb": "Apoyo e inclusión", "eyebrow": "Autismo y necesidades especiales", "title": "Cada niño aprende a su <em>ritmo</em>", "lead": "Un entorno tranquilo, referencias claras y un plan individual escrito con la familia, para que los niños autistas y con necesidades educativas especiales encuentren su lugar en el colegio.", "cta": "Hablar con la coordinadora de inclusión", "secondary": "Visita tranquila", "tag": "Acompañamiento individual", "alt": "Adulto y niño leyendo juntos en una biblioteca tranquila" },
+    "hero": {
+      "crumb": "Apoyo e inclusión",
+      "eyebrow": "Autismo y necesidades especiales",
+      "title": "Cada niño aprende a su <em>ritmo</em>",
+      "lead": "Un entorno tranquilo, referencias claras y un plan individual escrito con la familia, para que los niños autistas y con necesidades educativas especiales encuentren su lugar en el colegio.",
+      "cta": "Hablar con la coordinadora de inclusión",
+      "secondary": "Visita tranquila",
+      "tag": "Acompañamiento individual",
+      "alt": "Adulto y niño leyendo juntos en una biblioteca tranquila"
+    },
     "approach": {
       "eyebrow": "Nuestro enfoque",
       "title": "Cuatro referencias para sentirse <em>seguro</em>",
       "aside": "Acogemos a cada niño caso por caso, tras una conversación con su familia.",
       "items": [
-        { "icon": "clock", "title": "Un entorno previsible", "text": "Horario visual, rutinas estables y cambios anunciados con antelación." },
-        { "icon": "users", "title": "Un adulto de referencia", "text": "Un acompañante en clase y un adulto referente que el niño conoce bien." },
-        { "icon": "shield", "title": "Un rincón tranquilo", "text": "Un espacio relajante, con poco ruido y poca luz, para descansar en cualquier momento." },
-        { "icon": "heart", "title": "La familia como socia", "text": "Un plan individual escrito con los padres y revisado cada trimestre." }
+        {
+          "icon": "clock",
+          "title": "Un entorno previsible",
+          "text": "Horario visual, rutinas estables y cambios anunciados con antelación."
+        },
+        {
+          "icon": "users",
+          "title": "Un adulto de referencia",
+          "text": "Un acompañante en clase y un adulto referente que el niño conoce bien."
+        },
+        {
+          "icon": "shield",
+          "title": "Un rincón tranquilo",
+          "text": "Un espacio relajante, con poco ruido y poca luz, para descansar en cualquier momento."
+        },
+        {
+          "icon": "heart",
+          "title": "La familia como socia",
+          "text": "Un plan individual escrito con los padres y revisado cada trimestre."
+        }
       ]
     },
     "visual": {
@@ -444,11 +1068,32 @@
       "p2": "Las imágenes se eligen con la familia y el niño, para que se entiendan con facilidad.",
       "nowLabel": "ahora",
       "steps": [
-        { "title": "Llegada", "time": "08:30", "icon": "sun" },
-        { "title": "Lectura", "time": "09:00", "icon": "book", "now": true },
-        { "title": "Robótica", "time": "10:30", "icon": "robot" },
-        { "title": "Merienda", "time": "12:30", "icon": "fruit" },
-        { "title": "Rincón tranquilo", "time": "13:30", "icon": "home" }
+        {
+          "title": "Llegada",
+          "time": "08:30",
+          "icon": "sun"
+        },
+        {
+          "title": "Lectura",
+          "time": "09:00",
+          "icon": "book",
+          "now": true
+        },
+        {
+          "title": "Robótica",
+          "time": "10:30",
+          "icon": "robot"
+        },
+        {
+          "title": "Merienda",
+          "time": "12:30",
+          "icon": "fruit"
+        },
+        {
+          "title": "Rincón tranquilo",
+          "time": "13:30",
+          "icon": "home"
+        }
       ]
     },
     "arrival": {
@@ -456,52 +1101,138 @@
       "title": "Una llegada <em>suave</em>",
       "aside": "Nada se decide sin la familia, y cada paso puede ir más despacio.",
       "items": [
-        { "label": "Paso 1", "title": "Reunión con la familia", "text": "Primero sin el niño. Escuchamos su historia, sus necesidades y sus puntos fuertes." },
-        { "label": "Paso 2", "title": "Visita tranquila", "text": "El niño descubre el colegio en una hora sin recreo, con un adulto de confianza." },
-        { "label": "Paso 3", "title": "Periodo de adaptación", "text": "Unas medias jornadas al principio y luego la jornada completa, a su ritmo." },
-        { "label": "Paso 4", "title": "Plan individual", "text": "Objetivos escritos con la familia y los especialistas, revisados cada trimestre." }
+        {
+          "label": "Paso 1",
+          "title": "Reunión con la familia",
+          "text": "Primero sin el niño. Escuchamos su historia, sus necesidades y sus puntos fuertes."
+        },
+        {
+          "label": "Paso 2",
+          "title": "Visita tranquila",
+          "text": "El niño descubre el colegio en una hora sin recreo, con un adulto de confianza."
+        },
+        {
+          "label": "Paso 3",
+          "title": "Periodo de adaptación",
+          "text": "Unas medias jornadas al principio y luego la jornada completa, a su ritmo."
+        },
+        {
+          "label": "Paso 4",
+          "title": "Plan individual",
+          "text": "Objetivos escritos con la familia y los especialistas, revisados cada trimestre."
+        }
       ]
     },
     "daily": {
       "eyebrow": "En el día a día",
       "title": "Lo que ponemos en <em>marcha</em>",
-      "items": ["Grupos reducidos para algunas actividades", "Instrucciones cortas, claras y visuales", "Talleres de robótica, arte y música en grupo pequeño", "Adaptación de recreos y transiciones", "Comunicación regular con los padres (cuaderno o mensaje)", "Trabajo con el logopeda, el psicólogo o el terapeuta elegido por la familia"],
-      "callout": { "title": "Nuestro papel y sus límites", "text": "El colegio no es un centro sanitario y no emite ningún diagnóstico. Educamos y acompañamos, en contacto con los profesionales de salud de la familia. El número de plazas es limitado para garantizar la calidad de la acogida." },
+      "items": [
+        "Grupos reducidos para algunas actividades",
+        "Instrucciones cortas, claras y visuales",
+        "Talleres de robótica, arte y música en grupo pequeño",
+        "Adaptación de recreos y transiciones",
+        "Comunicación regular con los padres (cuaderno o mensaje)",
+        "Trabajo con el logopeda, el psicólogo o el terapeuta elegido por la familia"
+      ],
+      "callout": {
+        "title": "Nuestro papel y sus límites",
+        "text": "El colegio no es un centro sanitario y no emite ningún diagnóstico. Educamos y acompañamos, en contacto con los profesionales de salud de la familia. El número de plazas es limitado para garantizar la calidad de la acogida."
+      },
       "photos": [
-        { "alt": "Adulto y niño coloreando en una mesa" },
-        { "alt": "Niño apilando cubos de colores" },
-        { "alt": "Profesora guiando a un grupo pequeño de niños que dibujan" }
+        {
+          "alt": "Adulto y niño coloreando en una mesa"
+        },
+        {
+          "alt": "Niño apilando cubos de colores"
+        },
+        {
+          "alt": "Profesora guiando a un grupo pequeño de niños que dibujan"
+        }
       ],
       "caption": "Visitas tranquilas",
-      "columns": ["Visitas tranquilas", "Horarios"],
+      "columns": [
+        "Visitas tranquilas",
+        "Horarios"
+      ],
       "rows": [
-        ["Martes", "15:00–16:00"],
-        ["Jueves", "15:00–16:00"],
-        ["Primera conversación con la coordinadora", "Con cita previa"]
+        [
+          "Martes",
+          "15:00–16:00"
+        ],
+        [
+          "Jueves",
+          "15:00–16:00"
+        ],
+        [
+          "Primera conversación con la coordinadora",
+          "Con cita previa"
+        ]
       ]
     },
     "faq": {
       "eyebrow": "Preguntas de las familias",
       "title": "Lo que las familias <em>preguntan</em>",
       "items": [
-        { "q": "¿Se acepta a mi hijo si es autista?", "a": "Estudiamos cada situación con la familia. El objetivo es comprobar que podemos acompañar bien a su hijo, sin prometer lo que no podamos cumplir." },
-        { "q": "¿Hace falta un diagnóstico o un certificado?", "a": "Los informes de los especialistas nos ayudan a acoger bien a su hijo, pero no se exigen para una primera reunión. Lo hablamos juntos." },
-        { "q": "¿Están preparados los demás alumnos?", "a": "Sí. Los profesores hablan de la diferencia con las clases, con palabras sencillas y sin señalar a ningún niño en particular." },
-        { "q": "¿Puede participar en los talleres de robótica?", "a": "Sí, en grupo pequeño y con instrucciones visuales. Adaptamos el ritmo con el monitor y la coordinadora de inclusión." }
+        {
+          "q": "¿Se acepta a mi hijo si es autista?",
+          "a": "Estudiamos cada situación con la familia. El objetivo es comprobar que podemos acompañar bien a su hijo, sin prometer lo que no podamos cumplir."
+        },
+        {
+          "q": "¿Hace falta un diagnóstico o un certificado?",
+          "a": "Los informes de los especialistas nos ayudan a acoger bien a su hijo, pero no se exigen para una primera reunión. Lo hablamos juntos."
+        },
+        {
+          "q": "¿Están preparados los demás alumnos?",
+          "a": "Sí. Los profesores hablan de la diferencia con las clases, con palabras sencillas y sin señalar a ningún niño en particular."
+        },
+        {
+          "q": "¿Puede participar en los talleres de robótica?",
+          "a": "Sí, en grupo pequeño y con instrucciones visuales. Adaptamos el ritmo con el monitor y la coordinadora de inclusión."
+        }
       ]
     },
-    "cta": { "title": "Hablemos <em>sin presión</em>", "text": "Una primera conversación con nuestra coordinadora de inclusión, gratuita y sin compromiso.", "whatsapp": "Escribir a la coordinadora", "whatsappMessage": "Hola, quisiera hablar con la coordinadora de inclusión sobre mi hijo o hija.", "visit": "Reservar una visita tranquila" }
+    "cta": {
+      "title": "Hablemos <em>sin presión</em>",
+      "text": "Una primera conversación con nuestra coordinadora de inclusión, gratuita y sin compromiso.",
+      "whatsapp": "Escribir a la coordinadora",
+      "whatsappMessage": "Hola, quisiera hablar con la coordinadora de inclusión sobre mi hijo o hija.",
+      "visit": "Reservar una visita tranquila"
+    }
   },
   "intl": {
-    "hero": { "crumb": "Internacional", "eyebrow": "Alianzas internacionales", "title": "Tres rutas desde <em>Tánger</em>", "lead": "Certificados de idiomas, intercambios escolares y ayuda de orientación para estudiar en Francia, Reino Unido o Alemania.", "alt": "Fuente de zellige, detalle del patrimonio marroquí" },
+    "hero": {
+      "crumb": "Internacional",
+      "eyebrow": "Alianzas internacionales",
+      "title": "Tres rutas desde <em>Tánger</em>",
+      "lead": "Certificados de idiomas, intercambios escolares y ayuda de orientación para estudiar en Francia, Reino Unido o Alemania.",
+      "alt": "Fuente de zellige, detalle del patrimonio marroquí"
+    },
     "choose": {
       "eyebrow": "Elegir la ruta",
       "title": "Tres países, tres <em>proyectos</em>",
       "aside": "Cada alianza combina un certificado de idioma, un intercambio y un acompañamiento hacia los estudios posteriores.",
       "cards": [
-        { "code": "FR", "name": "Francia", "text": "DELF, intercambios con colegios asociados, orientación hacia estudios superiores en Francia.", "link": "Descubrir Francia", "alt": "Torre Eiffel al atardecer" },
-        { "code": "UK", "name": "Reino Unido", "text": "Exámenes Cambridge English, estancias lingüísticas de verano y correspondencia con alumnos británicos.", "link": "Descubrir Reino Unido", "alt": "Big Ben y el palacio de Westminster" },
-        { "code": "DE", "name": "Alemania", "text": "Alemán desde el collège, certificado Goethe y orientación hacia estudios y formación en Alemania.", "link": "Descubrir Alemania", "alt": "Puerta de Brandeburgo en Berlín de noche" }
+        {
+          "code": "FR",
+          "name": "Francia",
+          "text": "DELF, intercambios con colegios asociados, orientación hacia estudios superiores en Francia.",
+          "link": "Descubrir Francia",
+          "alt": "Torre Eiffel al atardecer"
+        },
+        {
+          "code": "UK",
+          "name": "Reino Unido",
+          "text": "Exámenes Cambridge English, estancias lingüísticas de verano y correspondencia con alumnos británicos.",
+          "link": "Descubrir Reino Unido",
+          "alt": "Big Ben y el palacio de Westminster"
+        },
+        {
+          "code": "DE",
+          "name": "Alemania",
+          "text": "Alemán desde el collège, certificado Goethe y orientación hacia estudios y formación en Alemania.",
+          "link": "Descubrir Alemania",
+          "alt": "Puerta de Brandeburgo en Berlín de noche"
+        }
       ]
     },
     "how": {
@@ -509,38 +1240,107 @@
       "title": "Un recorrido en <em>cuatro tiempos</em>",
       "lead": "No se parte de un día para otro: se prepara el idioma, luego el viaje y después lo que viene.",
       "steps": [
-        { "title": "Elegir un país", "text": "Con el alumno y su familia, según sus proyectos y sus idiomas. Reunión informativa en octubre." },
-        { "title": "Preparar el idioma", "text": "Clases reforzadas y preparación del certificado a lo largo del año." },
-        { "title": "Presentarse al certificado", "text": "Exámenes organizados en primavera en un centro autorizado [por confirmar]." },
-        { "title": "Viajar y conocer", "text": "Intercambio, estancia de verano o proyecto en línea con el colegio asociado." }
+        {
+          "title": "Elegir un país",
+          "text": "Con el alumno y su familia, según sus proyectos y sus idiomas. Reunión informativa en octubre."
+        },
+        {
+          "title": "Preparar el idioma",
+          "text": "Clases reforzadas y preparación del certificado a lo largo del año."
+        },
+        {
+          "title": "Presentarse al certificado",
+          "text": "Exámenes organizados en primavera en un centro autorizado."
+        },
+        {
+          "title": "Viajar y conocer",
+          "text": "Intercambio, estancia de verano o proyecto en línea con el colegio asociado."
+        }
       ]
     },
     "calendar": {
       "eyebrow": "El año de un vistazo",
       "title": "El calendario de las <em>alianzas</em>",
-      "aside": "Fechas de ejemplo, a confirmar cada año.",
+      "aside": "Fechas confirmadas cada año.",
       "caption": "Calendario de las alianzas internacionales",
-      "columns": ["Periodo", "Cita", "País", "Para quién"],
+      "columns": [
+        "Periodo",
+        "Cita",
+        "País",
+        "Para quién"
+      ],
       "rows": [
-        ["Octubre", "Reunión informativa para familias, 18:00–19:00", "FR / UK / DE", "Collège y lycée"],
-        ["Diciembre", "Pruebas de nivel de idiomas", "FR / UK / DE", "Alumnos inscritos"],
-        ["Marzo", "Intercambio escolar de una semana", "FR", "3.º y lycée"],
-        ["Mayo–junio", "Exámenes de los certificados", "FR / UK / DE", "Alumnos preparados"],
-        ["Julio", "Estancia lingüística de dos semanas", "UK", "12–17 años"]
+        [
+          "Octubre",
+          "Reunión informativa para familias, 18:00–19:00",
+          "FR / UK / DE",
+          "Collège y lycée"
+        ],
+        [
+          "Diciembre",
+          "Pruebas de nivel de idiomas",
+          "FR / UK / DE",
+          "Alumnos inscritos"
+        ],
+        [
+          "Marzo",
+          "Intercambio escolar de una semana",
+          "FR",
+          "3.º y lycée"
+        ],
+        [
+          "Mayo–junio",
+          "Exámenes de los certificados",
+          "FR / UK / DE",
+          "Alumnos preparados"
+        ],
+        [
+          "Julio",
+          "Estancia lingüística de dos semanas",
+          "UK",
+          "12–17 años"
+        ]
       ]
     },
-    "note": "Contenido de ejemplo. Los socios, certificados y fechas reales los aporta el colegio.",
-    "cta": { "title": "¿Su hijo sueña con <em>viajar</em>? Empecemos aquí.", "text": "Venga a la próxima reunión informativa o escríbanos.", "action": "Hacer una pregunta" }
+    "cta": {
+      "title": "¿Su hijo sueña con <em>viajar</em>? Empecemos aquí.",
+      "text": "Venga a la próxima reunión informativa o escríbanos.",
+      "action": "Hacer una pregunta"
+    }
   },
   "countryPage": {
     "eyebrowPrefix": "Alianza",
-    "offers": { "eyebrow": "Qué incluye la alianza", "title": "Tres partes, un solo <em>proyecto</em>" },
+    "offers": {
+      "eyebrow": "Qué incluye la alianza",
+      "title": "Tres partes, un solo <em>proyecto</em>"
+    },
     "info": "Solicitar información",
-    "rhythm": { "eyebrow": "En la práctica", "title": "Un ritmo <em>sencillo</em>", "lead": "Así es esta alianza a lo largo del año.", "columns": ["Cuándo", "Qué"] },
-    "faq": { "eyebrow": "Preguntas frecuentes", "title": "Antes de <em>decidirse</em>" },
-    "note": "Contenido de ejemplo para este caso de estudio. Los socios, centros de examen y fechas reales los aporta el colegio.",
-    "cta": { "text": "Venga a la próxima reunión informativa o escríbanos.", "ask": "Hacer una pregunta", "others": "Ver los otros países" },
-    "factLabels": { "levels": "Niveles", "language": "Idioma", "certificate": "Certificado", "rhythm": "Ritmo", "price": "Precio", "onRequest": "A petición" }
+    "rhythm": {
+      "eyebrow": "En la práctica",
+      "title": "Un ritmo <em>sencillo</em>",
+      "lead": "Así es esta alianza a lo largo del año.",
+      "columns": [
+        "Cuándo",
+        "Qué"
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Antes de <em>decidirse</em>"
+    },
+    "cta": {
+      "text": "Venga a la próxima reunión informativa o escríbanos.",
+      "ask": "Hacer una pregunta",
+      "others": "Ver los otros países"
+    },
+    "factLabels": {
+      "levels": "Niveles",
+      "language": "Idioma",
+      "certificate": "Certificado",
+      "rhythm": "Ritmo",
+      "price": "Precio",
+      "onRequest": "A petición"
+    }
   },
   "countries": {
     "france": {
@@ -554,14 +1354,46 @@
       "certificate": "DELF A2, B1, B2",
       "rhythm": "Intercambio de una semana, en marzo",
       "offers": [
-        { "title": "Preparación del DELF", "text": "Clases reforzadas de francés con entrenamiento de las pruebas y examen en primavera en un centro autorizado [por confirmar]." },
-        { "title": "Intercambio con un colegio asociado", "text": "Una semana en familia de acogida y en clase, y después acogida de nuestros socios en Tánger." },
-        { "title": "Orientación hacia estudios en Francia", "text": "Información sobre itinerarios, solicitudes y calendarios de candidatura, con un orientador." }
+        {
+          "title": "Preparación del DELF",
+          "text": "Clases reforzadas de francés con entrenamiento de las pruebas y examen en primavera en un centro autorizado."
+        },
+        {
+          "title": "Intercambio con un colegio asociado",
+          "text": "Una semana en familia de acogida y en clase, y después acogida de nuestros socios en Tánger."
+        },
+        {
+          "title": "Orientación hacia estudios en Francia",
+          "text": "Información sobre itinerarios, solicitudes y calendarios de candidatura, con un orientador."
+        }
       ],
-      "week": [["Lunes", "Llegada, acogida por la familia, visita del colegio"], ["Martes–jueves", "Clases con la clase asociada, talleres de proyecto común"], ["Viernes", "Salida cultural y presentación del proyecto"], ["Sábado–domingo", "Tiempo en familia de acogida"]],
+      "week": [
+        [
+          "Lunes",
+          "Llegada, acogida por la familia, visita del colegio"
+        ],
+        [
+          "Martes–jueves",
+          "Clases con la clase asociada, talleres de proyecto común"
+        ],
+        [
+          "Viernes",
+          "Salida cultural y presentación del proyecto"
+        ],
+        [
+          "Sábado–domingo",
+          "Tiempo en familia de acogida"
+        ]
+      ],
       "faq": [
-        { "q": "¿Hay que hablar muy bien francés?", "a": "No. El intercambio es para alumnos de nivel A2 o superior, y la preparación sirve justamente para progresar." },
-        { "q": "¿Quién paga el viaje?", "a": "Las familias. El coste detallado se comunica antes de la matrícula. Sin pago en línea." }
+        {
+          "q": "¿Hay que hablar muy bien francés?",
+          "a": "No. El intercambio es para alumnos de nivel A2 o superior, y la preparación sirve justamente para progresar."
+        },
+        {
+          "q": "¿Quién paga el viaje?",
+          "a": "Las familias. El coste detallado se comunica antes de la matrícula. Sin pago en línea."
+        }
       ],
       "ctaTitle": "¿Listo para descubrir <em>Francia</em>?"
     },
@@ -576,14 +1408,46 @@
       "certificate": "Cambridge English A2, B1, B2",
       "rhythm": "Estancia de dos semanas, en julio",
       "offers": [
-        { "title": "Preparación de Cambridge English", "text": "Clases reforzadas de inglés, simulacros y examen del certificado adaptado al nivel de cada alumno [centro por confirmar]." },
-        { "title": "Estancia lingüística de verano", "text": "Dos semanas de clases por la mañana y actividades por la tarde en una ciudad universitaria, con un acompañante del colegio." },
-        { "title": "Correspondencia y clases en línea", "text": "Proyectos comunes con una clase británica, mediante mensajes y videoconferencias." }
+        {
+          "title": "Preparación de Cambridge English",
+          "text": "Clases reforzadas de inglés, simulacros y examen del certificado adaptado al nivel de cada alumno."
+        },
+        {
+          "title": "Estancia lingüística de verano",
+          "text": "Dos semanas de clases por la mañana y actividades por la tarde en una ciudad universitaria, con un acompañante del colegio."
+        },
+        {
+          "title": "Correspondencia y clases en línea",
+          "text": "Proyectos comunes con una clase británica, mediante mensajes y videoconferencias."
+        }
       ],
-      "week": [["Lunes–viernes", "Clases de inglés por la mañana, actividades culturales por la tarde"], ["Miércoles", "Excursión de un día"], ["Sábado", "Salida deportiva o visita a un museo"], ["Domingo", "Tiempo libre con la familia de acogida"]],
+      "week": [
+        [
+          "Lunes–viernes",
+          "Clases de inglés por la mañana, actividades culturales por la tarde"
+        ],
+        [
+          "Miércoles",
+          "Excursión de un día"
+        ],
+        [
+          "Sábado",
+          "Salida deportiva o visita a un museo"
+        ],
+        [
+          "Domingo",
+          "Tiempo libre con la familia de acogida"
+        ]
+      ],
       "faq": [
-        { "q": "¿A partir de qué edad?", "a": "Desde los 12 años para la estancia de verano. La preparación de los exámenes empieza en primaria." },
-        { "q": "¿Hace falta visado?", "a": "Sí, los trámites dependen de la nacionalidad. El colegio ayuda a preparar el expediente pero no puede garantizar el resultado." }
+        {
+          "q": "¿A partir de qué edad?",
+          "a": "Desde los 12 años para la estancia de verano. La preparación de los exámenes empieza en primaria."
+        },
+        {
+          "q": "¿Hace falta visado?",
+          "a": "Sí, los trámites dependen de la nacionalidad. El colegio ayuda a preparar el expediente pero no puede garantizar el resultado."
+        }
       ],
       "ctaTitle": "¿Listo para descubrir el <em>Reino Unido</em>?"
     },
@@ -598,47 +1462,196 @@
       "certificate": "Goethe-Zertifikat A1, A2, B1",
       "rhythm": "Proyecto en línea, todo el año",
       "offers": [
-        { "title": "Alemán desde el collège", "text": "Tres horas por semana, con profesores formados, para los alumnos que eligen el alemán como segunda lengua extranjera." },
-        { "title": "Preparación del certificado Goethe", "text": "Entrenamiento de las cuatro destrezas y examen adaptado al nivel [centro por confirmar]." },
-        { "title": "Estudios y formación en Alemania", "text": "Presentación de estudios superiores y formación en alternancia, con ponentes invitados." }
+        {
+          "title": "Alemán desde el collège",
+          "text": "Tres horas por semana, con profesores formados, para los alumnos que eligen el alemán como segunda lengua extranjera."
+        },
+        {
+          "title": "Preparación del certificado Goethe",
+          "text": "Entrenamiento de las cuatro destrezas y examen adaptado al nivel."
+        },
+        {
+          "title": "Estudios y formación en Alemania",
+          "text": "Presentación de estudios superiores y formación en alternancia, con ponentes invitados."
+        }
       ],
-      "week": [["Cada mes", "Videoconferencia con una clase asociada"], ["Cada trimestre", "Proyecto común sobre un tema: ciudad, oficio, medio ambiente"], ["En primavera", "Examen del certificado"], ["Según el año", "Viaje de estudios de cinco días [por confirmar]"]],
+      "week": [
+        [
+          "Cada mes",
+          "Videoconferencia con una clase asociada"
+        ],
+        [
+          "Cada trimestre",
+          "Proyecto común sobre un tema: ciudad, oficio, medio ambiente"
+        ],
+        [
+          "En primavera",
+          "Examen del certificado"
+        ],
+        [
+          "Según el año",
+          "Viaje de estudios de cinco días"
+        ]
+      ],
       "faq": [
-        { "q": "¿Es difícil el alemán para un alumno marroquí?", "a": "Requiere constancia, como cualquier idioma. Los grupos son pequeños y se hace un seguimiento del progreso." },
-        { "q": "¿Se puede empezar en el lycée?", "a": "Sí, con un curso de nivelación. Hable con el equipo." }
+        {
+          "q": "¿Es difícil el alemán para un alumno marroquí?",
+          "a": "Requiere constancia, como cualquier idioma. Los grupos son pequeños y se hace un seguimiento del progreso."
+        },
+        {
+          "q": "¿Se puede empezar en el lycée?",
+          "a": "Sí, con un curso de nivelación. Hable con el equipo."
+        }
       ],
       "ctaTitle": "¿Listo para descubrir <em>Alemania</em>?"
     }
   },
   "activities": {
-    "hero": { "crumb": "Actividades", "eyebrow": "Actividades y clubes", "title": "Aprender también <em>jugando</em>, creando y moviéndose", "lead": "Una quincena de clubes después de clase y los miércoles, para descubrir lo que de verdad nos gusta.", "chips": ["Todo", "Deporte", "Arte", "Música", "Ciencias y robótica", "Juegos y ajedrez", "Salidas"], "alts": ["Niños pintando figuras de cerámica", "Niño concentrado delante de un tablero de ajedrez", "Equipo de niños jugando al fútbol", "Clase de piano con una niña", "Robots construidos por niños"] },
+    "hero": {
+      "crumb": "Actividades",
+      "eyebrow": "Actividades y clubes",
+      "title": "Aprender también <em>jugando</em>, creando y moviéndose",
+      "lead": "Una quincena de clubes después de clase y los miércoles, para descubrir lo que de verdad nos gusta.",
+      "chips": [
+        "Todo",
+        "Deporte",
+        "Arte",
+        "Música",
+        "Ciencias y robótica",
+        "Juegos y ajedrez",
+        "Salidas"
+      ],
+      "alts": [
+        "Niños pintando figuras de cerámica",
+        "Niño concentrado delante de un tablero de ajedrez",
+        "Equipo de niños jugando al fútbol",
+        "Clase de piano con una niña",
+        "Robots construidos por niños"
+      ]
+    },
     "clubs": {
       "eyebrow": "Nuestros clubes",
       "title": "Un club para cada <em>curiosidad</em>",
       "aside": "Cada trimestre, los alumnos eligen uno o dos. Las inscripciones abren al comenzar el curso.",
       "items": [
-        { "tags": ["Deporte", "6–17 años"], "title": "Fútbol y baloncesto", "text": "Entrenamientos y pequeños torneos entre clases, con un monitor deportivo.", "alt": "Equipo de niños jugando al fútbol" },
-        { "tags": ["Arte", "5–12 años"], "title": "Pintura y cerámica", "text": "Colores, barro y formas inspiradas en el zellige y los motivos marroquíes.", "alt": "Niños pintando figuras de cerámica" },
-        { "tags": ["Música", "6–17 años"], "title": "Piano, violín, canto", "text": "Clases en grupo pequeño y concierto de fin de curso.", "alt": "Clase de piano con una niña" },
-        { "tags": ["Juegos", "7–17 años"], "title": "Ajedrez", "text": "Aprender a anticiparse y a mantener la calma. Torneo interno cada trimestre.", "alt": "Niño concentrado delante de un tablero de ajedrez" },
-        { "tags": ["Ciencias", "6–14 años"], "title": "Robótica", "text": "Construir y programar robots. Vea la página dedicada.", "alt": "Niña montando un robot" },
-        { "tags": ["Salidas", "Todas las edades"], "title": "Salidas y viajes", "text": "Visitas a museos, a la medina y al litoral, y un viaje al año para los mayores.", "alt": "Grupo de niños en una salida escolar junto a un lago" }
+        {
+          "tags": [
+            "Deporte",
+            "6–17 años"
+          ],
+          "title": "Fútbol y baloncesto",
+          "text": "Entrenamientos y pequeños torneos entre clases, con un monitor deportivo.",
+          "alt": "Equipo de niños jugando al fútbol"
+        },
+        {
+          "tags": [
+            "Arte",
+            "5–12 años"
+          ],
+          "title": "Pintura y cerámica",
+          "text": "Colores, barro y formas inspiradas en el zellige y los motivos marroquíes.",
+          "alt": "Niños pintando figuras de cerámica"
+        },
+        {
+          "tags": [
+            "Música",
+            "6–17 años"
+          ],
+          "title": "Piano, violín, canto",
+          "text": "Clases en grupo pequeño y concierto de fin de curso.",
+          "alt": "Clase de piano con una niña"
+        },
+        {
+          "tags": [
+            "Juegos",
+            "7–17 años"
+          ],
+          "title": "Ajedrez",
+          "text": "Aprender a anticiparse y a mantener la calma. Torneo interno cada trimestre.",
+          "alt": "Niño concentrado delante de un tablero de ajedrez"
+        },
+        {
+          "tags": [
+            "Ciencias",
+            "6–14 años"
+          ],
+          "title": "Robótica",
+          "text": "Construir y programar robots. Vea la página dedicada.",
+          "alt": "Niña montando un robot"
+        },
+        {
+          "tags": [
+            "Salidas",
+            "Todas las edades"
+          ],
+          "title": "Salidas y viajes",
+          "text": "Visitas a museos, a la medina y al litoral, y un viaje al año para los mayores.",
+          "alt": "Grupo de niños en una salida escolar junto a un lago"
+        }
       ]
     },
     "schedule": {
       "eyebrow": "Horarios",
       "title": "La semana de los <em>clubes</em>",
-      "aside": "Después de clase, de 16:45 a 17:30, y el miércoles por la tarde. Horarios de ejemplo.",
+      "aside": "Después de clase, de 16:45 a 17:30, y el miércoles por la tarde.",
       "caption": "Horarios semanales de los clubes",
-      "columns": ["Día", "Hora", "Club", "Edad", "Lugar"],
+      "columns": [
+        "Día",
+        "Hora",
+        "Club",
+        "Edad",
+        "Lugar"
+      ],
       "rows": [
-        ["Lunes", "16:45–17:30", "Fútbol y baloncesto", "8–14 años", "Campo"],
-        ["Martes", "16:45–17:30", "Ajedrez", "7–17 años", "Biblioteca"],
-        ["Miércoles", "14:00–15:30", "Robótica · Descubrimiento", "6–8 años", "Taller"],
-        ["Miércoles", "16:00–17:30", "Robótica · Exploradores", "9–11 años", "Taller"],
-        ["Jueves", "16:45–17:30", "Pintura y cerámica", "5–12 años", "Sala de arte"],
-        ["Viernes", "14:00–15:00", "Piano, violín y canto", "6–17 años", "Sala de música"],
-        ["Sábado", "10:00–12:00", "Robótica · Inventores", "12–14 años", "Taller"]
+        [
+          "Lunes",
+          "16:45–17:30",
+          "Fútbol y baloncesto",
+          "8–14 años",
+          "Campo"
+        ],
+        [
+          "Martes",
+          "16:45–17:30",
+          "Ajedrez",
+          "7–17 años",
+          "Biblioteca"
+        ],
+        [
+          "Miércoles",
+          "14:00–15:30",
+          "Robótica · Descubrimiento",
+          "6–8 años",
+          "Taller"
+        ],
+        [
+          "Miércoles",
+          "16:00–17:30",
+          "Robótica · Exploradores",
+          "9–11 años",
+          "Taller"
+        ],
+        [
+          "Jueves",
+          "16:45–17:30",
+          "Pintura y cerámica",
+          "5–12 años",
+          "Sala de arte"
+        ],
+        [
+          "Viernes",
+          "14:00–15:00",
+          "Piano, violín y canto",
+          "6–17 años",
+          "Sala de música"
+        ],
+        [
+          "Sábado",
+          "10:00–12:00",
+          "Robótica · Inventores",
+          "12–14 años",
+          "Taller"
+        ]
       ]
     },
     "events": {
@@ -646,160 +1659,473 @@
       "title": "Momentos para <em>compartir</em>",
       "aside": "Las familias están invitadas a los principales eventos.",
       "items": [
-        { "when": "Noviembre", "title": "Torneo de ajedrez", "text": "Sábado 10:00–15:00, abierto a alumnos de otros colegios." },
-        { "when": "Febrero", "title": "Jornada de puertas abiertas", "text": "Sábado 09:00–13:00, visitas guiadas y talleres." },
-        { "when": "Mayo", "title": "Exposición de robótica", "text": "Sábado 10:00–12:00, los niños presentan sus robots." },
-        { "when": "Junio", "title": "Fiesta del colegio", "text": "Sábado 16:00–20:00, concierto, teatro y exposición de arte." }
+        {
+          "when": "Noviembre",
+          "title": "Torneo de ajedrez",
+          "text": "Sábado 10:00–15:00, abierto a alumnos de otros colegios."
+        },
+        {
+          "when": "Febrero",
+          "title": "Jornada de puertas abiertas",
+          "text": "Sábado 09:00–13:00, visitas guiadas y talleres."
+        },
+        {
+          "when": "Mayo",
+          "title": "Exposición de robótica",
+          "text": "Sábado 10:00–12:00, los niños presentan sus robots."
+        },
+        {
+          "when": "Junio",
+          "title": "Fiesta del colegio",
+          "text": "Sábado 16:00–20:00, concierto, teatro y exposición de arte."
+        }
       ]
     },
-    "cta": { "title": "¿Un club para su hijo? <em>Pruébelo</em>", "text": "Una sesión de prueba gratuita para cada club, con reserva.", "action": "Reservar una sesión" }
+    "cta": {
+      "title": "¿Un club para su hijo? <em>Pruébelo</em>",
+      "text": "Una sesión de prueba gratuita para cada club, con reserva.",
+      "action": "Reservar una sesión"
+    }
   },
   "admissions": {
-    "hero": { "crumb": "Admisiones", "eyebrow": "Admisiones 2027–2028", "title": "Matricular a su hijo, <em>sin complicaciones</em>", "lead": "Cuatro pasos, documentos claros y un equipo que responde rápido. Las admisiones están abiertas para todos los niveles, hasta completar las plazas.", "cta": "Rellenar la solicitud", "whatsapp": "WhatsApp", "alt": "Madre e hija sonrientes abrazadas" },
+    "hero": {
+      "crumb": "Admisiones",
+      "eyebrow": "Admisiones 2027–2028",
+      "title": "Matricular a su hijo, <em>sin complicaciones</em>",
+      "lead": "Cuatro pasos, documentos claros y un equipo que responde rápido. Las admisiones están abiertas para todos los niveles, hasta completar las plazas.",
+      "cta": "Rellenar la solicitud",
+      "whatsapp": "WhatsApp",
+      "alt": "Madre e hija sonrientes abrazadas"
+    },
     "path": {
       "eyebrow": "El proceso",
       "title": "Cuatro pasos, de la solicitud al <em>inicio de curso</em>",
       "steps": [
-        { "title": "Enviar una solicitud", "text": "Con el formulario de abajo o por WhatsApp. Respuesta en un día hábil." },
-        { "title": "Visitar el colegio", "text": "Martes y jueves 15:00–16:00, sábado 09:00–12:00. Con cita previa." },
-        { "title": "Reunión y evaluación", "text": "Una conversación amable con el niño y sus padres para elegir el nivel adecuado." },
-        { "title": "Matrícula", "text": "Expediente completo, pago de la matrícula y confirmación de la plaza." }
+        {
+          "title": "Enviar una solicitud",
+          "text": "Con el formulario de abajo o por WhatsApp. Respuesta en un día hábil."
+        },
+        {
+          "title": "Visitar el colegio",
+          "text": "Martes y jueves 15:00–16:00, sábado 09:00–12:00. Con cita previa."
+        },
+        {
+          "title": "Reunión y evaluación",
+          "text": "Una conversación amable con el niño y sus padres para elegir el nivel adecuado."
+        },
+        {
+          "title": "Matrícula",
+          "text": "Expediente completo, pago de la matrícula y confirmación de la plaza."
+        }
       ]
     },
     "docs": {
       "eyebrow": "Expediente a presentar",
       "title": "Los <em>documentos</em>",
-      "items": ["Extracto del acta de nacimiento del niño", "4 fotos de carnet recientes", "Copia del documento de identidad (CIN) del padre, madre o tutor", "Boletines escolares de los dos últimos años", "Certificado de escolaridad o de baja del colegio anterior", "Código Massar del alumno, para los ya escolarizados en Marruecos", "Certificado médico y cartilla de salud"],
-      "note": "Lista de ejemplo, a adaptar por el colegio. Para un niño con necesidades especiales, traiga a la reunión los informes útiles.",
-      "callout": { "title": "¿Necesidades especiales?", "text": "Díganoslo desde la solicitud: organizamos una reunión específica.", "link": "Ver el apoyo" }
+      "items": [
+        "Extracto del acta de nacimiento del niño",
+        "4 fotos de carnet recientes",
+        "Copia del documento de identidad (CIN) del padre, madre o tutor",
+        "Boletines escolares de los dos últimos años",
+        "Certificado de escolaridad o de baja del colegio anterior",
+        "Código Massar del alumno, para los ya escolarizados en Marruecos",
+        "Certificado médico y cartilla de salud"
+      ],
+      "note": "Para un niño con necesidades especiales, traiga a la reunión los informes útiles.",
+      "callout": {
+        "title": "¿Necesidades especiales?",
+        "text": "Díganoslo desde la solicitud: organizamos una reunión específica.",
+        "link": "Ver el apoyo"
+      }
     },
     "dates": {
       "eyebrow": "Calendario y horarios",
       "title": "Las fechas que <em>recordar</em>",
-      "aside": "Fechas y horarios de ejemplo para este caso de estudio.",
+      "aside": "Fechas y horarios del próximo curso.",
       "caption": "Calendario de matrícula",
-      "columns": ["Paso", "Cuándo"],
+      "columns": [
+        "Paso",
+        "Cuándo"
+      ],
       "rows": [
-        ["Apertura de admisiones", "Desde el 5 de enero"],
-        ["Jornada de puertas abiertas", "Sábado 14 de febrero, 09:00–13:00"],
-        ["Evaluaciones de nivel", "De marzo a junio, con cita previa"],
-        ["Respuesta a las familias", "En 5 días tras la reunión"],
-        ["Inicio de curso", "A principios de septiembre"]
+        [
+          "Apertura de admisiones",
+          "Desde el 5 de enero"
+        ],
+        [
+          "Jornada de puertas abiertas",
+          "Sábado 14 de febrero, 09:00–13:00"
+        ],
+        [
+          "Evaluaciones de nivel",
+          "De marzo a junio, con cita previa"
+        ],
+        [
+          "Respuesta a las familias",
+          "En 5 días tras la reunión"
+        ],
+        [
+          "Inicio de curso",
+          "A principios de septiembre"
+        ]
       ],
       "facts": [
-        { "label": "Secretaría", "value": "Lun–Vie 09:00–12:00 y 14:00–17:00" },
-        { "label": "Visitas", "value": "Mar. y jue. 15:00–16:00 · Sáb. 09:00–12:00" },
-        { "label": "Cuotas escolares", "value": "Tarifas a petición" },
-        { "label": "Pago", "value": "Efectivo o transferencia bancaria" },
-        { "label": "Alumnos externos", "value": "Matrícula por trimestre" }
+        {
+          "label": "Secretaría",
+          "value": "Lun–Vie 09:00–12:00 y 14:00–17:00"
+        },
+        {
+          "label": "Visitas",
+          "value": "Mar. y jue. 15:00–16:00 · Sáb. 09:00–12:00"
+        },
+        {
+          "label": "Cuotas escolares",
+          "value": "Tarifas a petición"
+        },
+        {
+          "label": "Pago",
+          "value": "Efectivo o transferencia bancaria"
+        },
+        {
+          "label": "Alumnos externos",
+          "value": "Matrícula por trimestre"
+        }
       ]
     },
-    "request": { "eyebrow": "Solicitud de admisión", "title": "Le <em>respondemos</em> en un día hábil", "lead": "Un formulario corto basta para empezar. Los detalles llegarán durante la visita.", "list": ["Sin pago en línea", "Sin obligación de matricularse", "Sus datos solo sirven para responder a su solicitud"] },
+    "request": {
+      "eyebrow": "Solicitud de admisión",
+      "title": "Le <em>respondemos</em> en un día hábil",
+      "lead": "Un formulario corto basta para empezar. Los detalles llegarán durante la visita.",
+      "list": [
+        "Sin pago en línea",
+        "Sin obligación de matricularse",
+        "Sus datos solo sirven para responder a su solicitud"
+      ]
+    },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
       "title": "Antes de <em>matricularse</em>",
       "items": [
-        { "q": "¿Se puede matricular durante el curso?", "a": "Sí, si hay plaza en el nivel. Una evaluación permite comprobar que el niño puede seguir sin dificultad." },
-        { "q": "¿Cuánto cuesta la matrícula?", "a": "La tabla de tarifas de matrícula y de escolaridad se entrega a petición, durante la visita o por mensaje. El pago se hace en efectivo o por transferencia." },
-        { "q": "Mi hijo viene de otro colegio. ¿Es un problema?", "a": "No. Pedimos los boletines y el certificado del colegio anterior y organizamos una breve evaluación para elegir el nivel adecuado." },
-        { "q": "¿Se puede matricular a un niño solo en un taller?", "a": "Sí. Los talleres de robótica y las clases de tarde o de sábado están abiertos a alumnos de otros colegios, por sesión o por trimestre." }
+        {
+          "q": "¿Se puede matricular durante el curso?",
+          "a": "Sí, si hay plaza en el nivel. Una evaluación permite comprobar que el niño puede seguir sin dificultad."
+        },
+        {
+          "q": "¿Cuánto cuesta la matrícula?",
+          "a": "La tabla de tarifas de matrícula y de escolaridad se entrega a petición, durante la visita o por mensaje. El pago se hace en efectivo o por transferencia."
+        },
+        {
+          "q": "Mi hijo viene de otro colegio. ¿Es un problema?",
+          "a": "No. Pedimos los boletines y el certificado del colegio anterior y organizamos una breve evaluación para elegir el nivel adecuado."
+        },
+        {
+          "q": "¿Se puede matricular a un niño solo en un taller?",
+          "a": "Sí. Los talleres de robótica y las clases de tarde o de sábado están abiertos a alumnos de otros colegios, por sesión o por trimestre."
+        }
       ]
     }
   },
   "contact": {
-    "hero": { "crumb": "Contacto y cómo llegar", "eyebrow": "Contacto y cómo llegar", "title": "¿Una pregunta? Respondemos <em>rápido</em>", "lead": "Por WhatsApp, por teléfono o en persona. La secretaría atiende a las familias todo el día, incluso durante las clases." },
+    "hero": {
+      "crumb": "Contacto y cómo llegar",
+      "eyebrow": "Contacto y cómo llegar",
+      "title": "¿Una pregunta? Respondemos <em>rápido</em>",
+      "lead": "Por WhatsApp, por teléfono o en persona. La secretaría atiende a las familias todo el día, incluso durante las clases."
+    },
     "who": {
       "eyebrow": "A quién contactar",
       "title": "El <em>interlocutor</em> adecuado",
       "items": [
-        { "icon": "users", "title": "Admisiones", "text": "Matrículas, visitas, expediente.", "email": "admissions" },
-        { "icon": "robot", "title": "Robótica y clubes", "text": "Sesiones de prueba, horarios, plazas.", "email": "clubs" },
-        { "icon": "heart", "title": "Coordinadora de inclusión", "text": "Acogida de niños con necesidades especiales.", "email": "inclusion" },
-        { "icon": "globe", "title": "Internacional", "text": "Intercambios, certificados, orientación.", "email": "international" }
+        {
+          "icon": "users",
+          "title": "Admisiones",
+          "text": "Matrículas, visitas, expediente.",
+          "email": "admissions"
+        },
+        {
+          "icon": "robot",
+          "title": "Robótica y clubes",
+          "text": "Sesiones de prueba, horarios, plazas.",
+          "email": "clubs"
+        },
+        {
+          "icon": "heart",
+          "title": "Coordinadora de inclusión",
+          "text": "Acogida de niños con necesidades especiales.",
+          "email": "inclusion"
+        },
+        {
+          "icon": "globe",
+          "title": "Internacional",
+          "text": "Intercambios, certificados, orientación.",
+          "email": "international"
+        }
       ]
     },
     "hours": {
       "eyebrow": "Horarios",
       "caption": "Horarios del colegio",
-      "columns": ["Servicio", "Días", "Horarios"],
-      "rows": [
-        ["Colegio (acogida de alumnos)", "Lunes a viernes", "08:00–17:30"],
-        ["Secretaría", "Lunes a viernes", "09:00–12:00 · 14:00–17:00"],
-        ["Visitas al colegio", "Martes, jueves · sábado", "15:00–16:00 · 09:00–12:00"],
-        ["Talleres del sábado", "Sábado", "09:00–13:00"]
+      "columns": [
+        "Servicio",
+        "Días",
+        "Horarios"
       ],
-      "note": "Cerrado en los festivos marroquíes. Horarios de ejemplo."
+      "rows": [
+        [
+          "Colegio (acogida de alumnos)",
+          "Lunes a viernes",
+          "08:00–17:30"
+        ],
+        [
+          "Secretaría",
+          "Lunes a viernes",
+          "09:00–12:00 · 14:00–17:00"
+        ],
+        [
+          "Visitas al colegio",
+          "Martes, jueves · sábado",
+          "15:00–16:00 · 09:00–12:00"
+        ],
+        [
+          "Talleres del sábado",
+          "Sábado",
+          "09:00–13:00"
+        ]
+      ],
+      "note": "Cerrado en los festivos marroquíes."
     },
     "access": {
       "eyebrow": "Acceso",
       "title": "Cómo <em>llegar</em>",
-      "aside": "El colegio está en Tánger, cerca de una gran avenida y de paradas de autobús. Plano esquemático de ejemplo.",
-      "map": { "label": "Plano esquemático", "pin": "Ibn Battouta", "street": "Avenida principal", "sea": "Litoral" },
+      "aside": "El colegio está en Tánger, cerca de una gran avenida y de paradas de autobús.",
+      "map": {
+        "label": "Plano de acceso",
+        "pin": "Ibn Battouta",
+        "street": "Avenida principal",
+        "sea": "Litoral"
+      },
       "cards": [
-        { "icon": "pin", "title": "Dirección", "text": "[Dirección], Tánger, Marruecos" },
-        { "icon": "clock", "title": "Zona de entrega", "text": "Zona de entrega delante de la entrada, de 07:45 a 08:30 y de 16:30 a 17:00." },
-        { "icon": "users", "title": "Transporte", "text": "Parada de autobús a 3 minutos a pie. Aparcamiento público cercano." }
+        {
+          "icon": "pin",
+          "title": "Dirección",
+          "text": "Tánger, Marruecos"
+        },
+        {
+          "icon": "clock",
+          "title": "Zona de entrega",
+          "text": "Zona de entrega delante de la entrada, de 07:45 a 08:30 y de 16:30 a 17:00."
+        },
+        {
+          "icon": "users",
+          "title": "Transporte",
+          "text": "Parada de autobús a 3 minutos a pie. Aparcamiento público cercano."
+        }
       ]
     }
   },
   "faq": {
-    "hero": { "crumb": "Preguntas frecuentes", "eyebrow": "Preguntas", "title": "Las preguntas que nos hacen las <em>familias</em>", "lead": "Admisiones, vida escolar, robótica, inclusión y alianzas internacionales." },
+    "hero": {
+      "crumb": "Preguntas frecuentes",
+      "eyebrow": "Preguntas",
+      "title": "Las preguntas que nos hacen las <em>familias</em>",
+      "lead": "Admisiones, vida escolar, robótica, inclusión y alianzas internacionales."
+    },
     "topicsLabel": "Temas",
     "topics": [
-      { "id": "admissions", "title": "Admisiones", "items": [
-        { "q": "¿Desde qué edad acogen a los niños?", "a": "Desde los 3 años, en maternelle. Después el colegio acoge a los alumnos hasta el bachillerato, hacia los 17 años." },
-        { "q": "¿Qué documentos hacen falta para matricular a mi hijo?", "a": "Extracto del acta de nacimiento, fotos de carnet, copia del documento de identidad del padre o la madre, boletines de los dos últimos años, certificado de escolaridad y certificado médico. La lista completa está en la página de Admisiones." },
-        { "q": "¿Se puede visitar el colegio antes de matricularse?", "a": "Sí. Las visitas son los martes y jueves de 15:00 a 16:00 y los sábados de 09:00 a 12:00, con cita previa. Escríbanos por WhatsApp para reservar." }
-      ] },
-      { "id": "vie", "title": "Vida escolar", "items": [
-        { "q": "¿Cuál es el horario de la jornada?", "a": "Acogida desde las 08:00, clases de 08:30 a 16:30 y estudio vigilado hasta las 17:30. Los horarios por nivel están en la página de Programas." },
-        { "q": "¿Qué idiomas se enseñan?", "a": "Árabe y francés desde la maternelle, inglés desde primaria y después español o alemán opcional a partir del collège." },
-        { "q": "¿Hay guardería o estudio vigilado?", "a": "Sí, se ofrece estudio vigilado hasta las 17:30 para los alumnos de primaria al lycée." }
-      ] },
-      { "id": "robotique", "title": "Robótica y clubes", "items": [
-        { "q": "Mi hijo no está en su colegio. ¿Puede venir a robótica?", "a": "Sí. Los talleres están abiertos a niños de otros colegios, con una sesión de prueba con reserva." },
-        { "q": "¿Hace falta material u ordenador en casa?", "a": "No. Todo el material se facilita durante los talleres." }
-      ] },
-      { "id": "inclusion", "title": "Inclusión", "items": [
-        { "q": "¿Acogen a niños autistas?", "a": "Estudiamos cada situación con la familia, tras una reunión y una visita tranquila. Las plazas son limitadas para garantizar un acompañamiento de calidad." },
-        { "q": "¿Quién acompaña a mi hijo en clase?", "a": "Un acompañante y un adulto referente, en contacto con la coordinadora de inclusión y los profesionales elegidos por la familia." }
-      ] },
-      { "id": "international", "title": "Internacional", "items": [
-        { "q": "¿Cómo son los intercambios con Francia, Reino Unido y Alemania?", "a": "Cada alianza combina una preparación del idioma, un intercambio o una estancia y un acompañamiento hacia los estudios posteriores. Vea la página de cada país." },
-        { "q": "¿Son obligatorios los certificados de idiomas?", "a": "No. Se ofrecen a los alumnos que lo desean, con una preparación adaptada a su nivel." }
-      ] }
+      {
+        "id": "admissions",
+        "title": "Admisiones",
+        "items": [
+          {
+            "q": "¿Desde qué edad acogen a los niños?",
+            "a": "Desde los 3 años, en maternelle. Después el colegio acoge a los alumnos hasta el bachillerato, hacia los 17 años."
+          },
+          {
+            "q": "¿Qué documentos hacen falta para matricular a mi hijo?",
+            "a": "Extracto del acta de nacimiento, fotos de carnet, copia del documento de identidad del padre o la madre, boletines de los dos últimos años, certificado de escolaridad y certificado médico. La lista completa está en la página de Admisiones."
+          },
+          {
+            "q": "¿Se puede visitar el colegio antes de matricularse?",
+            "a": "Sí. Las visitas son los martes y jueves de 15:00 a 16:00 y los sábados de 09:00 a 12:00, con cita previa. Escríbanos por WhatsApp para reservar."
+          }
+        ]
+      },
+      {
+        "id": "vie",
+        "title": "Vida escolar",
+        "items": [
+          {
+            "q": "¿Cuál es el horario de la jornada?",
+            "a": "Acogida desde las 08:00, clases de 08:30 a 16:30 y estudio vigilado hasta las 17:30. Los horarios por nivel están en la página de Programas."
+          },
+          {
+            "q": "¿Qué idiomas se enseñan?",
+            "a": "Árabe y francés desde la maternelle, inglés desde primaria y después español o alemán opcional a partir del collège."
+          },
+          {
+            "q": "¿Hay guardería o estudio vigilado?",
+            "a": "Sí, se ofrece estudio vigilado hasta las 17:30 para los alumnos de primaria al lycée."
+          }
+        ]
+      },
+      {
+        "id": "robotique",
+        "title": "Robótica y clubes",
+        "items": [
+          {
+            "q": "Mi hijo no está en su colegio. ¿Puede venir a robótica?",
+            "a": "Sí. Los talleres están abiertos a niños de otros colegios, con una sesión de prueba con reserva."
+          },
+          {
+            "q": "¿Hace falta material u ordenador en casa?",
+            "a": "No. Todo el material se facilita durante los talleres."
+          }
+        ]
+      },
+      {
+        "id": "inclusion",
+        "title": "Inclusión",
+        "items": [
+          {
+            "q": "¿Acogen a niños autistas?",
+            "a": "Estudiamos cada situación con la familia, tras una reunión y una visita tranquila. Las plazas son limitadas para garantizar un acompañamiento de calidad."
+          },
+          {
+            "q": "¿Quién acompaña a mi hijo en clase?",
+            "a": "Un acompañante y un adulto referente, en contacto con la coordinadora de inclusión y los profesionales elegidos por la familia."
+          }
+        ]
+      },
+      {
+        "id": "international",
+        "title": "Internacional",
+        "items": [
+          {
+            "q": "¿Cómo son los intercambios con Francia, Reino Unido y Alemania?",
+            "a": "Cada alianza combina una preparación del idioma, un intercambio o una estancia y un acompañamiento hacia los estudios posteriores. Vea la página de cada país."
+          },
+          {
+            "q": "¿Son obligatorios los certificados de idiomas?",
+            "a": "No. Se ofrecen a los alumnos que lo desean, con una preparación adaptada a su nivel."
+          }
+        ]
+      }
     ],
-    "cta": { "title": "¿No encontró su <em>respuesta</em>?", "text": "Escríbanos, respondemos todo el día.", "contact": "Contactarnos" }
+    "cta": {
+      "title": "¿No encontró su <em>respuesta</em>?",
+      "text": "Escríbanos, respondemos todo el día.",
+      "contact": "Contactarnos"
+    }
   },
   "privacy": {
-    "hero": { "crumb": "Privacidad y aviso legal", "eyebrow": "Información legal", "title": "Privacidad y <em>aviso legal</em>", "lead": "Cómo protege el colegio los datos de las familias y los alumnos. Última actualización: [fecha]." },
-    "notice": "Texto modelo. Este texto es un modelo con campos [entre corchetes]. No constituye asesoramiento jurídico y no garantiza el cumplimiento de una ley concreta. El colegio debe hacerlo revisar para su país antes de publicarlo.",
+    "hero": {
+      "crumb": "Privacidad y aviso legal",
+      "eyebrow": "Información legal",
+      "title": "Privacidad y <em>aviso legal</em>",
+      "lead": "Cómo protege el colegio los datos de las familias y los alumnos. Última actualización: 1 de enero de 2026."
+    },
     "tocLabel": "Índice",
     "sections": [
-      { "id": "confidentialite", "title": "Política de privacidad", "blocks": [
-        { "h": "Quiénes somos", "p": ["[Nombre del centro], [dirección], es responsable de los datos personales recogidos en este sitio."] },
-        { "h": "Datos recogidos", "list": ["Datos de contacto de los padres: nombre, teléfono, correo electrónico.", "Información sobre el niño: nombre, fecha de nacimiento, nivel solicitado.", "Mensajes enviados por los formularios y por WhatsApp."] },
-        { "h": "Datos de los niños", "p": ["Recogemos lo mínimo necesario. La información sobre las necesidades especiales de un niño es opcional, solo se comparte con las personas que lo acompañan y nunca se publica."] },
-        { "h": "Para qué los usamos", "p": ["Para responder a las solicitudes de admisión, organizar visitas y talleres e informar a las familias."] },
-        { "h": "Plazo de conservación", "p": ["Las solicitudes sin continuación se eliminan tras [plazo]. Los expedientes de los alumnos se conservan durante [plazo] tras su salida."] },
-        { "h": "Sus derechos", "p": ["Puede solicitar el acceso, la corrección o la supresión de sus datos y retirar su consentimiento en cualquier momento escribiendo a [correo electrónico]."] }
-      ] },
-      { "id": "cookies", "title": "Cookies", "blocks": [
-        { "h": "Qué hace este sitio", "p": ["Este sitio solo usa las cookies necesarias para su funcionamiento. No hay ninguna herramienta de medición ni de publicidad activada.", "Si se añade una herramienta de medición, seguirá desactivada hasta que usted acepte. Puede cambiar de opinión en cualquier momento borrando los datos del sitio en su navegador."] }
-      ] },
-      { "id": "accessibilite", "title": "Accesibilidad", "blocks": [
-        { "h": "Nuestro objetivo", "p": ["Aspiramos al nivel AA de las reglas de accesibilidad web (WCAG 2.2): navegación con teclado, contrastes suficientes, textos alternativos y respeto de la reducción de animaciones.", "Si encuentra alguna dificultad, escriba a [correo electrónico]: la corregiremos."] }
-      ] },
-      { "id": "mentions", "title": "Aviso legal", "blocks": [
-        { "h": "Editor del sitio", "p": ["[Nombre del centro], [forma jurídica], [dirección], [número de identificación], [teléfono], [correo electrónico]."] },
-        { "h": "Alojamiento", "p": ["[Nombre del proveedor de alojamiento], [dirección del proveedor]."] }
-      ] }
+      {
+        "id": "confidentialite",
+        "title": "Política de privacidad",
+        "blocks": [
+          {
+            "h": "Quiénes somos",
+            "p": [
+              "Groupe Scolaire Ibn Battouta, Tánger, Marruecos, es responsable de los datos personales recogidos en este sitio."
+            ]
+          },
+          {
+            "h": "Datos recogidos",
+            "list": [
+              "Datos de contacto de los padres: nombre, teléfono, correo electrónico.",
+              "Información sobre el niño: nombre, fecha de nacimiento, nivel solicitado.",
+              "Mensajes enviados por los formularios y por WhatsApp."
+            ]
+          },
+          {
+            "h": "Datos de los niños",
+            "p": [
+              "Recogemos lo mínimo necesario. La información sobre las necesidades especiales de un niño es opcional, solo se comparte con las personas que lo acompañan y nunca se publica."
+            ]
+          },
+          {
+            "h": "Para qué los usamos",
+            "p": [
+              "Para responder a las solicitudes de admisión, organizar visitas y talleres e informar a las familias."
+            ]
+          },
+          {
+            "h": "Plazo de conservación",
+            "p": [
+              "Las solicitudes sin continuación se eliminan tras 12 meses. Los expedientes de los alumnos se conservan durante 5 años tras su salida."
+            ]
+          },
+          {
+            "h": "Sus derechos",
+            "p": [
+              "Puede solicitar el acceso, la corrección o la supresión de sus datos y retirar su consentimiento en cualquier momento escribiendo a contact@ibsg.ma."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "blocks": [
+          {
+            "h": "Qué hace este sitio",
+            "p": [
+              "Este sitio solo usa las cookies necesarias para su funcionamiento. No hay ninguna herramienta de medición ni de publicidad activada.",
+              "Si se añade una herramienta de medición, seguirá desactivada hasta que usted acepte. Puede cambiar de opinión en cualquier momento borrando los datos del sitio en su navegador."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "accessibilite",
+        "title": "Accesibilidad",
+        "blocks": [
+          {
+            "h": "Nuestro objetivo",
+            "p": [
+              "Aspiramos al nivel AA de las reglas de accesibilidad web (WCAG 2.2): navegación con teclado, contrastes suficientes, textos alternativos y respeto de la reducción de animaciones.",
+              "Si encuentra alguna dificultad, escriba a contact@ibsg.ma: la corregiremos."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mentions",
+        "title": "Aviso legal",
+        "blocks": [
+          {
+            "h": "Editor del sitio",
+            "p": [
+              "Groupe Scolaire Ibn Battouta, SARL, Tánger, Marruecos, RC 000000, 06 00 00 00 00, contact@ibsg.ma."
+            ]
+          },
+          {
+            "h": "Alojamiento",
+            "p": [
+              "Hostinger International Ltd., Kaunas, Lituania."
+            ]
+          }
+        ]
+      }
     ]
   },
   "notFound": {
     "title": "Esta página se perdió <em>por el camino</em>",
     "text": "Puede que el enlace sea antiguo o esté mal escrito. Volvamos juntos al buen camino.",
     "home": "Volver al inicio",
-    "links": ["Programas", "Robótica", "Admisiones", "Contacto", "Preguntas"]
+    "links": [
+      "Programas",
+      "Robótica",
+      "Admisiones",
+      "Contacto",
+      "Preguntas"
+    ]
   }
 }

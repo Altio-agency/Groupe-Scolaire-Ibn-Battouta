@@ -15,7 +15,9 @@ type SectionProps = {
 };
 
 export function Container({ narrow, className, children }: { narrow?: boolean; className?: string; children: ReactNode }) {
-  return <div className={clsx(s.container, narrow && s.narrow, className)}>{children}</div>;
+  return <div data-reveal-group className={clsx(s.container, narrow && s.narrow, className)}>
+      {children}
+    </div>;
 }
 
 export function Section({ tone = "default", id, narrow, flush, className, children, ...aria }: SectionProps) {

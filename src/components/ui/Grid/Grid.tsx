@@ -11,5 +11,7 @@ type GridProps = {
 };
 
 export function Grid({ cols, gap = "medium", className, children }: GridProps) {
-  return <div className={clsx(s.grid, s[`cols${cols}`], s[gap], className)}>{children}</div>;
+  return <div data-stagger className={clsx(s.grid, s[`cols${cols}`], s[gap], className)}>
+      {children}
+    </div>;
 }

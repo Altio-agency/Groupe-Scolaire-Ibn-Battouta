@@ -40,9 +40,3 @@
   }
 }
 
-.note {
-  @include text(small);
-  font-size: 0.75rem;
-  color: color(muted);
-  margin-top: space(5);
-}

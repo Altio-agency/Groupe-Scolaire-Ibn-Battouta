@@ -1,11 +1,10 @@
 // Intrinsic sizes of the 1600 px WebP files in /public/images (the 800 px file has the same ratio).
 // Always render photos through <Media>: it sets width/height, srcset and lazy loading.
 export const IMAGES = {
-  "hero-tangier": [1600, 2326],
   "zellige-fountain": [1600, 1066],
   courtyard: [1600, 1045],
   classroom: [1600, 996],
-  library: [1600, 1200],
+  "library-school": [1600, 1013],
   football: [1600, 1120],
   "girl-laptop": [1600, 1067],
   students: [1600, 900],
@@ -29,6 +28,7 @@ export const IMAGES = {
   "teacher-portrait": [1600, 1067],
   "reading-stairs": [1600, 2000],
   "parent-child": [1600, 1067],
+  "hero-learning": [1600, 1600],
 } as const;
 
 export type ImageName = keyof typeof IMAGES;

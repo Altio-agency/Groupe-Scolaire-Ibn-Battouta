@@ -45,7 +45,7 @@ export async function LocationBox({ locale }: { locale: Locale }) {
           <Media name="spartel" alt={t("alt")} position="50% 50%" sizes="(min-width: 1024px) 60vw, 100vw" />
           <p className={s.pin}>
             {site.shortName}
-            <small>{site.city}</small>
+            <small>{util("city")}</small>
           </p>
         </div>
       </div>

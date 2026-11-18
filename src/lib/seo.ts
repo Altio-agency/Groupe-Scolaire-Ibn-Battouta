@@ -33,7 +33,7 @@ export async function pageMetadata(locale: Locale, path: string, key: MetaKey): 
       siteName: site.name,
       locale: ogLocale[locale],
       type: "website",
-      images: [{ url: "/images/hero-tangier-1600.webp", width: 1600, height: 2326, alt: site.name }],
+      images: [{ url: "/images/students-1600.webp", width: 1600, height: 900, alt: site.name }],
     },
     twitter: { card: "summary_large_image", title, description },
   };

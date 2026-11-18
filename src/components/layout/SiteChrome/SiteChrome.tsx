@@ -8,12 +8,13 @@ import { Footer } from "../Footer/Footer";
 import { WhatsAppFloat } from "../WhatsAppFloat/WhatsAppFloat";
 import { CookieBanner } from "../CookieBanner/CookieBanner";
 import { OpenNow } from "../OpenNow/OpenNow";
+import { ScrollReveal } from "../ScrollReveal/ScrollReveal";
 import s from "./SiteChrome.module.scss";
 
-type SiteChromeProps = { locale: Locale; arabic?: boolean; children: React.ReactNode };
+type SiteChromeProps = { locale: Locale; children: React.ReactNode };
 
 // Skip link, utility bar, header, main, footer, WhatsApp button and cookie banner for every page.
-export async function SiteChrome({ locale, arabic, children }: SiteChromeProps) {
+export async function SiteChrome({ locale, children }: SiteChromeProps) {
   const nav = await getTranslations({ locale, namespace: "nav" });
   const util = await getTranslations({ locale, namespace: "util" });
 
@@ -52,7 +53,7 @@ export async function SiteChrome({ locale, arabic, children }: SiteChromeProps) 
       <div className={s.util}>
         <div className={s.utilInner}>
           <p className={s.utilInfo}>
-            <b>{site.city}</b>
+            <b>{util("city")}</b>
             <span className={s.utilMore}>
               {" · "}
               {util("hours")} <OpenNow openLabel={util("open")} closedLabel={util("closed")} />
@@ -68,7 +69,7 @@ export async function SiteChrome({ locale, arabic, children }: SiteChromeProps) 
         </div>
       </div>
       <Header
-        logo={<Logo arabic={arabic} label={`${site.name}, ${nav("home")}`} />}
+        logo={<Logo label={`${site.name}, ${nav("home")}`} />}
         items={items}
         cta={{ href: "/admissions#demande", label: nav("requestAdmission") }}
         labels={{ menu: nav("openMenu"), close: nav("closeMenu"), main: nav("main") }}
@@ -77,7 +78,8 @@ export async function SiteChrome({ locale, arabic, children }: SiteChromeProps) 
       <main id="main" tabIndex={-1}>
         {children}
       </main>
-      <Footer arabic={arabic} locale={locale} />
+      <ScrollReveal />
+      <Footer locale={locale} />
       <WhatsAppFloat locale={locale} />
       <CookieBanner />
     </>

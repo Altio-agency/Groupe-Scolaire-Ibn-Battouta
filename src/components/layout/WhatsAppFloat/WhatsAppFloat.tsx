@@ -9,7 +9,7 @@ export async function WhatsAppFloat({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "common" });
   return (
     <a className={s.float} href={whatsappUrl(t("whatsappMessage"))} target="_blank" rel="noopener noreferrer" aria-label={t("whatsappLabel")}>
-      <Icon name="whatsapp" size={30} />
+      <Icon name="whatsapp" size={38} />
     </a>
   );
 }

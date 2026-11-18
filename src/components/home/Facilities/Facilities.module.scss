@@ -60,11 +60,10 @@
 
 .mosaic {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  grid-template-rows: rem(170) rem(170);
+  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-rows: 1fr 1fr;
   gap: space(3);
   @include mq(md) {
-    grid-template-rows: rem(250) rem(250);
     gap: space(4);
   }
 
@@ -75,9 +74,12 @@
   }
 }
 
+// The illustration is a square with a white border (the photos beside it keep their own shape).
 .mosaic .m1 {
   grid-row: span 2;
-  border-radius: rem(200) rem(200) radius(card) radius(card);
+  aspect-ratio: 1 / 1;
+  border: 6px solid color(surface);
+  box-shadow: shadow(card);
 }
 
 .mosaic figcaption {
@@ -90,4 +92,9 @@
   background: color(surface);
   color: color(brand);
   border-radius: radius(pill);
+}
+
+// The school library photo is shot in a dim room: lift it a little so it reads clearly.
+.mosaic .m2 img {
+  filter: brightness(1.18) contrast(0.96);
 }

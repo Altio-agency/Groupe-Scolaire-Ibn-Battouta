@@ -8,7 +8,7 @@ export default async function HomeLayout({ children, params }: { children: React
   const locale = await resolveLocale(params);
   setRequestLocale(locale);
   return (
-    <SiteChrome locale={locale} arabic>
+    <SiteChrome locale={locale}>
       {children}
     </SiteChrome>
   );

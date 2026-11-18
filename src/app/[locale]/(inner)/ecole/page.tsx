@@ -31,7 +31,7 @@ export default async function SchoolPage({ params }: Props) {
   const common = await getTranslations({ locale, namespace: "common" });
   const photos = t.raw("spaces.photos") as { caption: string; alt: string }[];
   const strip: StripPhoto[] = [
-    { image: "library", alt: photos[0].alt, caption: photos[0].caption },
+    { image: "library-school", alt: photos[0].alt, caption: photos[0].caption },
     { image: "reading-stairs", alt: photos[1].alt, caption: photos[1].caption, position: "50% 40%" },
     { image: "mural-classroom", alt: photos[2].alt, caption: photos[2].caption },
   ];
@@ -63,7 +63,6 @@ export default async function SchoolPage({ params }: Props) {
           }
           right={<Timeline items={t.raw("story.timeline") as TimelineItem[]} />}
         />
-        <p className={s.note}>{t("story.note")}</p>
       </Section>
 
       <Section tone="white">
@@ -105,7 +104,6 @@ export default async function SchoolPage({ params }: Props) {
             </Card>
           ))}
         </Grid>
-        <p className={s.note}>{t("team.note")}</p>
       </Section>
 
       <PageCta

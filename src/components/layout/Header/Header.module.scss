@@ -8,6 +8,16 @@ $desktop: 1100px;
   z-index: z(sticky);
   background: color(page);
   border-bottom: 1px solid color(border);
+  @media (prefers-reduced-motion: no-preference) {
+    animation: slideDown 0.6s var(--ease-out) both;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
 }
 
 .bar {

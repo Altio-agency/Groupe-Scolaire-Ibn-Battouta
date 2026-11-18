@@ -60,7 +60,6 @@ export async function InternationalBand({ locale }: { locale: Locale }) {
           </li>
         ))}
       </ul>
-      <p className={s.note}>{t("note")}</p>
     </Section>
   );
 }

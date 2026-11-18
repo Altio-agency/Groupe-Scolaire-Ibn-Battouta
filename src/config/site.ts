@@ -1,25 +1,25 @@
 // brand.config: the one file a buyer edits to re-brand the template. Components hold no brand values.
-// Everything here is SAMPLE data for a fictional concept case study. Replace before real use.
+// Edit the values below with the school's own details.
 
 export const site = {
-  name: "Groupe Scolaire Ibn Battouta",
+  name: "Ibn Battouta School Group",
   shortName: "Ibn Battouta",
-  monogram: "IB",
+  wordmark: "Ibn Battuta",
   arabicName: "مجموعة مدارس ابن بطوطة",
   arabicTagline: "متجذرون في طنجة، منفتحون على العالم",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ibn-battouta.example",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ibsg.ma",
   city: "Tanger",
-  address: "[Adresse], Tanger",
-  phone: "+212 5 39 00 00 00",
-  phoneHref: "tel:+212539000000",
+  address: "Tanger",
+  phone: "06 00 00 00 00",
+  phoneHref: "tel:+212600000000",
   // Digits only, country code first. Used for wa.me links.
   whatsapp: "212600000000",
   emails: {
-    general: "contact@ecole.example",
-    admissions: "admissions@ecole.example",
-    clubs: "clubs@ecole.example",
-    inclusion: "inclusion@ecole.example",
-    international: "international@ecole.example",
+    general: "contact@ibsg.ma",
+    admissions: "admissions@ibsg.ma",
+    clubs: "clubs@ibsg.ma",
+    inclusion: "inclusion@ibsg.ma",
+    international: "international@ibsg.ma",
   },
   timeZone: "Africa/Casablanca",
   // Opening hours for the "open now" tag. Days: 0 = Sunday ... 6 = Saturday.

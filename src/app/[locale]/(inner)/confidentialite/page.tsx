@@ -36,9 +36,6 @@ export default async function PrivacyPage({ params }: Props) {
         lead={t("hero.lead")}
       />
       <Section>
-        <p className={s.notice} role="note">
-          {t("notice")}
-        </p>
         <div className={s.layout}>
           <nav className={s.toc} aria-label={t("tocLabel")}>
             <p>{t("tocLabel")}</p>

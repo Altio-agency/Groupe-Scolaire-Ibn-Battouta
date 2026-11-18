@@ -3,23 +3,51 @@
 .float {
   @include flex-center;
   position: fixed;
-  inset-inline-end: max(#{space(4)}, env(safe-area-inset-right));
-  bottom: max(#{space(4)}, env(safe-area-inset-bottom));
+  inset-inline-end: max(#{space(2.5)}, env(safe-area-inset-right));
+  bottom: max(#{space(8)}, env(safe-area-inset-bottom));
   z-index: z(raised);
-  width: rem(56);
-  height: rem(56);
+  width: rem(68);
+  height: rem(68);
+  transform-origin: 50% 60%;
+  animation: shake 5s ease-in-out infinite;
   border-radius: 50%;
   background: color(whatsapp);
   color: color(on-brand);
   box-shadow: shadow(float);
-  transition: transform var(--motion-fast) var(--ease-out);
   @include on-hover {
-    transform: scale(1.06);
+    animation-play-state: paused;
   }
   @include reduced-motion {
-    transition: none;
+    animation: none;
   }
   @media print {
     display: none;
+  }
+}
+
+// A short wiggle every 5 seconds to catch the eye, then calm.
+@keyframes shake {
+  0%,
+  14%,
+  100% {
+    transform: rotate(0) scale(1);
+  }
+  2% {
+    transform: rotate(-14deg) scale(1.08);
+  }
+  4% {
+    transform: rotate(12deg) scale(1.08);
+  }
+  6% {
+    transform: rotate(-10deg) scale(1.06);
+  }
+  8% {
+    transform: rotate(8deg) scale(1.04);
+  }
+  10% {
+    transform: rotate(-5deg);
+  }
+  12% {
+    transform: rotate(3deg);
   }
 }

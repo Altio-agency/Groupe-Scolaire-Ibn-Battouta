@@ -1,6 +1,6 @@
 # Groupe Scolaire Ibn Battouta: public website (front end)
 
-> Concept case study (Altio pack P3). Fictional school, sample content, placeholder photos. French first, with English and Spanish. Arabic appears only as small decorative text on the home page.
+> Website template for a private school in Morocco (Altio). The photos are free-licence stand-ins and the legal text is template text: replace the photos with the school's own and have the legal page reviewed before launch. French first, with English and Spanish. Arabic appears in the logo's hover card (full name) and as one tagline on the home page.
 > Design source: `../design/pages/*` (renders) and `../README.md` (scope). This repo holds the **public website only**. The private portal (schedule, announcements, attendance) comes later and needs a server.
 
 ## Stack
@@ -16,7 +16,7 @@ npm run check      # typecheck + message key parity (FR = source, EN and ES must
 Node 22 or newer. Copy `.env.example` to `.env.local` if you want to change the public URL or enable a form endpoint. Nothing needs a secret.
 
 ## Pages (each in FR, EN, ES)
-Home · School · Programmes (levels, day by the hour, languages, outside pupils) · Robotics (6–14) · Support and inclusion (autism, special needs) · International (+ France, United Kingdom, Germany) · Activities (clubs timetable) · Admissions (form) · Contact (form, hours, plan) · FAQ (FAQPage data) · Privacy and legal notice (template text) · 404. Header and footer are shared; the home page is the only one that shows the Arabic name and tagline.
+Home · School · Programmes (levels, day by the hour, languages, outside pupils) · Robotics (6–14) · Support and inclusion (autism, special needs) · International (+ France, United Kingdom, Germany) · Activities (clubs timetable) · Admissions (form) · Contact (form, hours, plan) · FAQ (FAQPage data) · Privacy and legal notice (template text) · 404. Header and footer are shared. The logo is a wordmark only, "Ibn Battuta." in Bricolage Grotesque with a saffron dot; hovering it reveals the full name in English and Arabic. Motion: slide-in on load and on scroll, an animated SVG school illustration on the home page, a shaking WhatsApp button every 5 s (all off with reduced motion).
 
 ## Where things live
 | Path | What |
@@ -34,6 +34,9 @@ Home · School · Programmes (levels, day by the hour, languages, outside pupils
 
 ## Deploying
 `npm run build` produces static files in `out/`: upload them to any static host (Hostinger Premium works) from a **Linux CI job** (GitHub Actions). Building on Windows writes some Next "RSC payload" files in nested folders instead of flat names; the site still works, but client-side prefetching of those files returns 404 until it is built on Linux. `/` redirects to `/fr/`; unknown URLs show `/404.html`. Set `NEXT_PUBLIC_SITE_URL` before building (sitemap, canonical and hreflang use it).
+
+## Security and performance (static host)
+`public/.htaccess` is copied into `out/` and sets HTTPS redirect, security headers (CSP, HSTS, nosniff, frame, referrer, permissions) and long caching for hashed files and WebP. There is no server code, no database and no secret, so the attack surface is the static files and the form fallback (WhatsApp or e-mail). Run `npm audit` before each release.
 
 ## Quality notes
 - Mobile first, no horizontal scroll at 390 px; dark mode intentionally not included.
