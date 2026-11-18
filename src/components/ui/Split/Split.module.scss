@@ -1,0 +1,39 @@
+@use "abstracts" as *;
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(10);
+  @include mq(lg) {
+    gap: space(16);
+  }
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+  min-width: 0;
+}
+
+.center {
+  align-items: center;
+}
+
+.even {
+  @include mq(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.left {
+  @include mq(lg) {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+  }
+}
+
+.right {
+  @include mq(lg) {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}

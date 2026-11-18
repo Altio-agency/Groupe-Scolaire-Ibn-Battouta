@@ -1,0 +1,200 @@
+@use "abstracts" as *;
+
+.hero {
+  padding-block: space(8) space(14);
+  @include mq(lg) {
+    padding-block: space(14) space(18);
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(12);
+  align-items: center;
+  @include mq(lg) {
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: space(14);
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(5);
+  min-width: 0;
+}
+
+.title {
+  @include text(display-1);
+  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+  margin-block: space(1);
+}
+
+.lead {
+  @include text(lead);
+  color: color(muted);
+  max-width: rem(540);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3.5);
+  margin-block: space(3) space(1);
+}
+
+.arabic {
+  @include text(heading);
+  font-family: var(--font-ar);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: color(brand);
+  text-align: start;
+  width: 100%;
+  direction: rtl;
+  text-align: left;
+}
+
+// The route: Tanger, then three stops. Used again further down the page and in the footer band.
+.route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: space(2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: color(muted);
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: space(2);
+  }
+}
+
+.origin {
+  color: color(brand);
+  margin-inline-end: space(2);
+}
+
+.dot {
+  width: rem(12);
+  height: rem(12);
+  border-radius: 50%;
+  background: color(accent);
+  box-shadow: 0 0 0 4px rgb(216 145 42 / 25%);
+}
+
+.stop i {
+  width: rem(9);
+  height: rem(9);
+  border-radius: 50%;
+  border: 2px solid color(brand);
+  background: color(page);
+}
+
+.line {
+  width: rem(28);
+  border-top: 2px dotted color(brand);
+  margin-inline: space(1);
+  @include mq(md) {
+    width: rem(44);
+  }
+}
+
+.photo {
+  position: relative;
+  height: rem(440);
+  max-width: rem(420);
+  width: 100%;
+  margin-inline: auto;
+  @include mq(md) {
+    height: rem(560);
+  }
+  @include mq(lg) {
+    height: rem(640);
+    max-width: none;
+  }
+}
+
+// A new shape for this school: the crenellated top of a Moroccan kasbah wall (stepped pointed merlons).
+// The frame carries the shadow (clip-path would cut it), the wall clips the photo.
+.frame {
+  position: absolute;
+  inset: 0;
+  filter: drop-shadow(0 10px 24px rgb(20 32 27 / 18%));
+}
+
+.wall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  clip-path: polygon(
+    0% 7%, 4.2% 7%, 8.3% 0%, 12.5% 7%, 16.7% 7%, 20.8% 0%, 25% 7%, 29.2% 7%, 33.3% 0%, 37.5% 7%,
+    41.7% 7%, 45.8% 0%, 50% 7%, 54.2% 7%, 58.3% 0%, 62.5% 7%, 66.7% 7%, 70.8% 0%, 75% 7%, 79.2% 7%,
+    83.3% 0%, 87.5% 7%, 91.7% 7%, 95.8% 0%, 100% 7%, 100% 100%, 0% 100%
+  );
+  border-radius: 0 0 rem(26) rem(26);
+}
+
+.chip {
+  @include text(label);
+  position: absolute;
+  top: space(10);
+  inset-inline-start: space(-2);
+  display: inline-flex;
+  align-items: center;
+  gap: space(2.5);
+  padding: space(3) space(5);
+  background: color(surface);
+  color: color(brand);
+  border-radius: radius(pill);
+  box-shadow: shadow(card);
+  @include mq(lg) {
+    inset-inline-start: space(-8);
+  }
+
+  &::before {
+    content: "";
+    width: rem(10);
+    height: rem(10);
+    border-radius: 50%;
+    background: color(ok);
+  }
+}
+
+.card {
+  position: absolute;
+  inset-inline-end: space(-1);
+  bottom: space(8);
+  display: flex;
+  flex-direction: column;
+  gap: space(1);
+  width: rem(200);
+  padding: space(4) space(5);
+  background: color(brand);
+  color: color(on-brand);
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+  @include mq(lg) {
+    inset-inline-end: space(-6);
+    width: rem(230);
+  }
+
+  small {
+    @include text(eyebrow);
+    font-size: 0.6875rem;
+    color: color(accent-light);
+  }
+  b {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    line-height: 1.3;
+  }
+  span {
+    font-size: 0.8125rem;
+    color: #c9dbd1;
+  }
+}

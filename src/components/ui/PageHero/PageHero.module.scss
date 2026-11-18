@@ -1,0 +1,205 @@
+@use "abstracts" as *;
+
+.hero {
+  position: relative;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(5);
+  min-width: 0;
+}
+
+.title {
+  max-width: rem(760);
+}
+
+.lead {
+  @include text(lead);
+  color: color(muted);
+  max-width: rem(600);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3);
+  margin-top: space(2);
+}
+
+.extra {
+  margin-top: space(1);
+  width: 100%;
+}
+
+.crumbs {
+  @include text(small);
+  color: color(muted);
+  margin-bottom: space(1);
+
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space(2);
+  }
+  li + li::before {
+    content: "/";
+    margin-inline-end: space(2);
+  }
+  a {
+    @include on-hover {
+      text-decoration: underline;
+    }
+  }
+  [aria-current="page"] {
+    color: color(brand);
+    font-weight: 600;
+  }
+}
+
+// split: text + photo
+.split {
+  padding-block: space(10) space(14);
+  @include mq(lg) {
+    padding-block: space(13) space(16);
+  }
+}
+
+.splitGrid {
+  display: grid;
+  gap: space(10);
+  align-items: center;
+  @include mq(lg) {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: space(14);
+  }
+}
+
+.pic {
+  position: relative;
+  height: rem(300);
+  border-radius: radius(card);
+  overflow: hidden;
+  box-shadow: shadow(card);
+  @include mq(md) {
+    height: rem(380);
+  }
+  @include mq(lg) {
+    height: rem(470);
+  }
+}
+
+.arch {
+  border-radius: rem(260) rem(260) radius(card) radius(card);
+  border: 6px solid color(surface);
+}
+
+.imageTag {
+  position: absolute;
+  inset-inline-start: space(4);
+  bottom: space(4);
+  @include text(label);
+  font-size: 0.8125rem;
+  background: color(surface);
+  color: color(brand);
+  padding: space(2.5) space(4);
+  border-radius: radius(pill);
+  box-shadow: shadow(card);
+}
+
+// band: full-width photo with a green wash so the text stays readable
+.band {
+  display: flex;
+  align-items: flex-end;
+  min-height: rem(420);
+  color: color(on-brand);
+  background: color(brand-deep);
+  @include mq(lg) {
+    min-height: rem(470);
+  }
+
+  > :not(.bandBg) {
+    position: relative;
+    padding-block: space(32) space(12);
+    @include mq(lg) {
+      padding-block: space(36) space(14);
+    }
+  }
+
+  .title,
+  .lead {
+    color: color(on-brand);
+  }
+  .lead {
+    color: color(brand-soft);
+  }
+  .crumbs,
+  .crumbs [aria-current="page"] {
+    color: #cfe0d6;
+  }
+  em {
+    background: none;
+    color: color(accent-light);
+  }
+  p:first-of-type {
+    color: color(accent-light);
+  }
+}
+
+.bandBg {
+  position: absolute;
+  inset: 0;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgb(10 44 34 / 35%) 0%, rgb(10 44 34 / 72%) 45%, rgb(10 44 34 / 93%) 100%);
+  }
+}
+
+// plain + calm
+.plain,
+.calm {
+  padding-block: space(10) space(12);
+  @include mq(lg) {
+    padding-block: space(12) space(14);
+  }
+}
+
+.plain {
+  background: color(surface-2);
+}
+
+.calm {
+  background: linear-gradient(180deg, #eaf0ea 0%, color(page) 100%);
+}
+
+.plainGrid {
+  display: grid;
+  gap: space(8);
+  align-items: end;
+  @include mq(lg) {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: space(15);
+  }
+}
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+}
+
+.calmPic {
+  position: relative;
+  height: rem(280);
+  border-radius: radius(card);
+  overflow: hidden;
+  box-shadow: shadow(card);
+  @include mq(lg) {
+    height: rem(440);
+  }
+}

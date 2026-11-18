@@ -1,0 +1,41 @@
+// Design tokens (single source of truth). Names mirror the mini brand: roadmap/02-mini-brand.md.
+:root {
+  --color-page: #f7f1e6;
+  --color-surface: #ffffff;
+  --color-surface-2: #efe5d2;
+  --color-brand: #0e3b2e;
+  --color-brand-hover: #0a2c22;
+  --color-brand-soft: #e3ede6;
+  --color-brand-deep: #0a2c22;
+  --color-accent: #d8912a;
+  --color-accent-light: #f0b556;
+  --color-accent-soft: #fff7e8;
+  --color-text: #14201b;
+  --color-muted: #5a6a62;
+  --color-border: #e2d8c4;
+  --color-on-brand: #ffffff;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-ink: #06371b;
+  --color-ok: #2e9b5b;
+  --color-danger: #b3261e;
+  --color-notice-bg: #fff4dc;
+  --color-notice-border: #f0d79b;
+  --color-notice-text: #6b4a0e;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-card: 1.125rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgb(20 32 27 / 6%), 0 8px 24px rgb(20 32 27 / 7%);
+  --shadow-float: 0 8px 24px rgb(0 0 0 / 28%);
+
+  --font-display: var(--font-jakarta), system-ui, sans-serif;
+  --font-text: var(--font-inter), system-ui, sans-serif;
+  --font-ar: var(--font-plex-arabic), var(--font-inter), sans-serif;
+
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

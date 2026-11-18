@@ -1,0 +1,91 @@
+@use "abstracts" as *;
+
+.duo {
+  display: grid;
+  gap: space(6);
+  @include mq(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: space(7);
+  }
+}
+
+.feat {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: rem(400);
+  overflow: hidden;
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+  color: color(on-brand);
+  @include mq(lg) {
+    min-height: rem(420);
+  }
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgb(10 44 34 / 0%) 25%, rgb(10 44 34 / 92%) 100%);
+  }
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(3);
+  padding: space(6);
+  @include mq(md) {
+    padding: space(8);
+  }
+
+  h3 {
+    @include text(display-3);
+    color: color(on-brand);
+  }
+  p {
+    @include text(intro);
+    color: #dce8e0;
+    max-width: rem(460);
+  }
+}
+
+.badge {
+  @include text(eyebrow);
+  background: color(accent);
+  color: color(brand);
+  padding: space(2) space(3);
+  border-radius: radius(pill);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2);
+
+  li {
+    @include text(label);
+    font-size: 0.75rem;
+    padding: space(2) space(3);
+    border-radius: radius(pill);
+    background: rgb(255 255 255 / 18%);
+  }
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: space(1.5);
+  margin-top: space(1);
+  font-weight: 600;
+  @include on-hover {
+    text-decoration: underline;
+  }
+}

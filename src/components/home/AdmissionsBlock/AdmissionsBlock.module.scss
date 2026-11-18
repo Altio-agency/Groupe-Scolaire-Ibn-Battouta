@@ -1,0 +1,22 @@
+@use "abstracts" as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(10);
+  align-items: start;
+  @include mq(lg) {
+    grid-template-columns: 1fr rem(480);
+    gap: space(18);
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: space(8);
+
+  h2 {
+    margin-top: space(4);
+  }
+}

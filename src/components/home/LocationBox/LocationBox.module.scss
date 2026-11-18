@@ -1,0 +1,85 @@
+@use "abstracts" as *;
+
+.box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+  @include mq(lg) {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(5);
+  padding: space(7) space(6);
+  @include mq(lg) {
+    padding: space(11);
+  }
+
+  h2 {
+    @include text(display-3);
+  }
+
+  dl {
+    display: flex;
+    flex-direction: column;
+    gap: space(4.5);
+  }
+  dt {
+    @include text(eyebrow);
+    letter-spacing: 0.1em;
+    color: color(muted);
+    margin-bottom: space(1.5);
+  }
+  dd b {
+    color: color(brand);
+  }
+}
+
+.photo {
+  position: relative;
+  min-height: rem(260);
+  @include mq(lg) {
+    min-height: rem(420);
+  }
+}
+
+.pin {
+  position: absolute;
+  inset-inline-start: 12%;
+  top: 30%;
+  padding: space(3.5) space(5);
+  background: color(brand);
+  color: color(on-brand);
+  border-radius: radius(md);
+  box-shadow: shadow(card);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 50%;
+    bottom: rem(-9);
+    width: rem(18);
+    height: rem(18);
+    background: color(brand);
+    transform: translateX(-50%) rotate(45deg);
+  }
+  small {
+    display: block;
+    font-family: var(--font-text);
+    font-weight: 400;
+    font-size: 0.75rem;
+    color: #c9dbd1;
+  }
+}

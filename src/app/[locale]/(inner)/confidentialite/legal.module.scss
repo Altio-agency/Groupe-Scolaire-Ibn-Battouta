@@ -1,0 +1,78 @@
+@use "abstracts" as *;
+
+.notice {
+  @include text(small);
+  background: color(notice-bg);
+  border: 1px solid color(notice-border);
+  color: color(notice-text);
+  border-radius: radius(md);
+  padding: space(4) space(5);
+  margin-bottom: space(8);
+}
+
+.layout {
+  display: grid;
+  gap: space(8);
+  align-items: start;
+  @include mq(lg) {
+    grid-template-columns: rem(260) minmax(0, 1fr);
+    gap: space(14);
+  }
+}
+
+.toc {
+  padding: space(5);
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  @include mq(lg) {
+    position: sticky;
+    top: space(28);
+  }
+
+  p {
+    @include text(eyebrow);
+    color: color(muted);
+    margin-bottom: space(3);
+  }
+  li {
+    padding-block: space(2.5);
+    border-top: 1px solid color(border);
+  }
+  a {
+    color: color(brand);
+    font-size: 0.875rem;
+    @include on-hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.prose {
+  max-width: rem(760);
+  display: flex;
+  flex-direction: column;
+  gap: space(10);
+
+  section {
+    scroll-margin-top: space(28);
+  }
+  h2 {
+    @include text(display-3);
+    margin-bottom: space(4);
+  }
+  h3 {
+    @include text(heading);
+    margin-top: space(5);
+    margin-bottom: space(2);
+  }
+  p,
+  li {
+    color: #2b3a33;
+    margin-bottom: space(2.5);
+  }
+  ul {
+    list-style: disc;
+    padding-inline-start: space(5.5);
+  }
+}

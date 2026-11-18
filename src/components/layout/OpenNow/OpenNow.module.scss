@@ -1,0 +1,17 @@
+@use "abstracts" as *;
+
+.tag {
+  @include text(label);
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: space(1.5) space(2.5);
+  border-radius: radius(pill);
+  background: color(brand-soft);
+  color: color(brand);
+  margin-inline-start: space(1.5);
+}
+
+.closed {
+  background: color(surface-2);
+  color: color(muted);
+}

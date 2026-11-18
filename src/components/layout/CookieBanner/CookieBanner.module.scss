@@ -1,0 +1,44 @@
+@use "abstracts" as *;
+
+.banner {
+  position: fixed;
+  inset-inline: space(3);
+  bottom: space(3);
+  z-index: z(toast);
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+  padding: space(5);
+  background: color(brand-deep);
+  color: color(brand-soft);
+  border-radius: radius(card);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 35%);
+  font-size: 0.875rem;
+  @include mq(lg) {
+    inset-inline: space(15);
+    bottom: space(6);
+    flex-direction: row;
+    align-items: center;
+    gap: space(7);
+    padding: space(5) space(7);
+  }
+
+  strong {
+    color: color(on-brand);
+  }
+}
+
+.text {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2.5);
+}
+
+.ghost {
+  color: color(on-brand);
+  border-color: rgb(255 255 255 / 50%);
+}

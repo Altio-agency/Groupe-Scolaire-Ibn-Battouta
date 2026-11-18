@@ -1,0 +1,186 @@
+@use "abstracts" as *;
+
+$desktop: 1100px;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: z(sticky);
+  background: color(page);
+  border-bottom: 1px solid color(border);
+}
+
+.bar {
+  @include container;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(5);
+  min-height: rem(72);
+  @media (min-width: $desktop) {
+    min-height: rem(88);
+  }
+}
+
+.nav {
+  display: none;
+  @media (min-width: $desktop) {
+    display: block;
+  }
+}
+
+.links {
+  display: flex;
+  gap: space(5);
+  @media (min-width: 1240px) {
+    gap: space(6);
+  }
+}
+
+.item {
+  position: relative;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: space(1.5);
+  min-height: rem(44);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: color(text);
+  @include on-hover {
+    color: color(brand);
+  }
+}
+
+.isActive {
+  color: color(brand);
+  font-weight: 600;
+  box-shadow: 0 2px 0 color(accent);
+}
+
+.chevron {
+  opacity: 0.7;
+}
+
+// Dropdown: opens on hover and on keyboard focus inside the item.
+.menu {
+  position: absolute;
+  inset-inline-start: calc(-1 * #{space(4)});
+  top: 100%;
+  min-width: rem(230);
+  padding: space(2);
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(md);
+  box-shadow: shadow(card);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out), visibility var(--motion-fast);
+  @include reduced-motion {
+    transition: none;
+  }
+}
+
+.hasMenu:hover .menu,
+.hasMenu:focus-within .menu {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.menuLink {
+  display: block;
+  padding: space(3) space(4);
+  border-radius: radius(sm);
+  font-size: 0.9375rem;
+  @include on-hover {
+    background: color(brand-soft);
+    color: color(brand);
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: space(2);
+}
+
+// Higher specificity than the Button's own display rule.
+.actions .cta {
+  display: none;
+  @media (min-width: $desktop) {
+    display: inline-flex;
+  }
+}
+
+.burger {
+  @include flex-center;
+  width: rem(48);
+  height: rem(48);
+  background: transparent;
+  border: 0;
+  color: color(brand);
+  @media (min-width: $desktop) {
+    display: none;
+  }
+}
+
+// Mobile drawer
+.drawer {
+  position: fixed;
+  inset: rem(72) 0 0;
+  z-index: z(overlay);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: space(6);
+  padding: space(4) space(5) space(8);
+  background: color(page);
+  overflow-y: auto;
+  @media (min-width: $desktop) {
+    display: none;
+  }
+  &[hidden] {
+    display: none;
+  }
+}
+
+.drawerList {
+  display: flex;
+  flex-direction: column;
+}
+
+.drawerLink {
+  display: block;
+  padding: space(4) 0;
+  @include text(heading);
+  border-bottom: 1px solid color(border);
+}
+
+.drawerSub {
+  display: flex;
+  flex-direction: column;
+  padding: space(2) 0 space(3) space(4);
+  border-bottom: 1px solid color(border);
+}
+
+.drawerSubLink {
+  display: block;
+  padding: space(2.5) 0;
+  color: color(muted);
+}
+
+.drawerFoot {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+}
+
+.drawerSwitch {
+  display: flex;
+  justify-content: center;
+  color: color(brand);
+}

@@ -1,0 +1,36 @@
+@use "abstracts" as *;
+
+.list {
+  display: flex;
+  gap: space(1);
+}
+
+.link {
+  @include text(label);
+  display: inline-flex;
+  align-items: center;
+  min-height: rem(32);
+  padding-inline: space(3);
+  border-radius: radius(pill);
+  font-size: 0.8125rem;
+  color: inherit;
+  @include on-hover {
+    background: rgb(255 255 255 / 12%);
+  }
+}
+
+.isActive {
+  background: color(accent);
+  color: color(brand);
+}
+
+.inverse .link {
+  border: 1px solid rgb(255 255 255 / 25%);
+  color: color(on-brand);
+}
+
+.inverse .isActive {
+  background: color(accent);
+  border-color: color(accent);
+  color: color(brand);
+}

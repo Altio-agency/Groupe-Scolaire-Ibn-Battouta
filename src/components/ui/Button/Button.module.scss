@@ -1,0 +1,77 @@
+@use "abstracts" as *;
+
+.button {
+  @include text(label);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: space(2.5);
+  min-height: rem(48);
+  padding-inline: space(6);
+  border: 2px solid transparent;
+  border-radius: radius(pill);
+  font-size: 1rem;
+  white-space: nowrap;
+  transition: background var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out);
+
+  &:focus-visible {
+    outline: 3px solid color(accent);
+    outline-offset: 3px;
+    border-radius: radius(pill);
+  }
+  @include reduced-motion {
+    transition: none;
+  }
+}
+
+.small {
+  min-height: rem(44);
+  padding-inline: space(5);
+  font-size: 0.9375rem;
+}
+
+.block {
+  display: flex;
+  width: 100%;
+}
+
+.primary {
+  background: color(brand);
+  color: color(on-brand);
+  @include on-hover {
+    background: color(brand-hover);
+  }
+}
+
+.ghost {
+  background: transparent;
+  border-color: color(brand);
+  color: color(brand);
+  @include on-hover {
+    background: color(brand-soft);
+  }
+}
+
+.whatsapp {
+  background: color(whatsapp);
+  color: color(whatsapp-ink);
+  @include on-hover {
+    transform: translateY(-1px);
+  }
+}
+
+.light {
+  background: color(surface);
+  color: color(brand);
+  @include on-hover {
+    background: color(brand-soft);
+  }
+}
+
+.accent {
+  background: color(accent);
+  color: color(brand);
+  @include on-hover {
+    background: color(accent-light);
+  }
+}

@@ -1,0 +1,67 @@
+@use "abstracts" as *;
+
+.wrap {
+  padding-block: space(5) space(14);
+  @include mq(lg) {
+    padding-block: space(5) space(24);
+  }
+}
+
+.box {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: space(8);
+  background: color(brand);
+  border-radius: radius(xl);
+  padding: space(8) space(6);
+  @include mq(lg) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: space(10);
+    padding: space(16);
+  }
+
+  // dotted circle: a quiet nod to the route motif
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: rem(-150);
+    top: rem(-150);
+    width: rem(300);
+    height: rem(300);
+    border-radius: 50%;
+    border: 2px dotted rgb(240 181 86 / 50%);
+    pointer-events: none;
+  }
+}
+
+.copy {
+  max-width: rem(560);
+}
+
+.title {
+  color: color(on-brand);
+  em {
+    background: none;
+    color: color(accent-light);
+  }
+}
+
+.text {
+  @include text(lead);
+  font-size: 1.0625rem;
+  color: #c9dbd1;
+  margin-top: space(3.5);
+}
+
+.actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: space(3.5);
+  min-width: rem(250);
+}

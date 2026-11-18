@@ -1,0 +1,137 @@
+@use "abstracts" as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+  padding: space(6);
+  @include mq(md) {
+    padding: space(9);
+  }
+  scroll-margin-top: space(28);
+}
+
+.title {
+  @include text(display-3);
+  font-size: 1.5rem;
+}
+
+.intro {
+  @include text(small);
+  font-size: 0.9375rem;
+  color: color(muted);
+  margin-bottom: space(2);
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(4);
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+
+  label {
+    @include text(label);
+    font-size: 0.875rem;
+  }
+  small {
+    font-weight: 400;
+    color: color(muted);
+  }
+
+  input:not([type="checkbox"]),
+  select,
+  textarea {
+    width: 100%;
+    min-height: rem(50);
+    padding: space(3) space(4);
+    font-size: 1rem; // 16px minimum: no zoom on iOS
+    background: color(surface);
+    border: 1.5px solid color(border);
+    border-radius: radius(sm);
+    color: color(text);
+    &::placeholder {
+      color: #8a968f;
+    }
+    &:focus-visible {
+      outline: 3px solid color(accent);
+      outline-offset: 1px;
+      border-color: color(brand);
+    }
+    &[aria-invalid="true"] {
+      border-color: color(danger);
+    }
+  }
+  textarea {
+    resize: vertical;
+    min-height: rem(104);
+  }
+}
+
+.full {
+  @include mq(md) {
+    grid-column: 1 / -1;
+  }
+}
+
+.half {
+  @include mq(md) {
+    grid-column: auto;
+  }
+}
+
+.checkRow {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: space(3);
+
+  input {
+    flex: none;
+    width: rem(22);
+    height: rem(22);
+    margin-top: space(0.5);
+    accent-color: color(brand);
+  }
+  label {
+    font-weight: 400;
+    font-size: 0.9375rem;
+  }
+}
+
+.error {
+  @include text(small);
+  color: color(danger);
+  font-weight: 600;
+}
+
+.trap {
+  position: absolute;
+  inset-inline-start: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.or {
+  text-align: center;
+  height: 0;
+}
+
+.consent {
+  @include text(small);
+  font-size: 0.75rem;
+  color: color(muted);
+  line-height: 1.5;
+  margin-top: space(1);
+}

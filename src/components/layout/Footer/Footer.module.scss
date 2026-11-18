@@ -1,0 +1,154 @@
+@use "abstracts" as *;
+
+.footer {
+  background: color(brand-deep);
+  color: #c9dbd1;
+  font-size: 0.9375rem;
+}
+
+// Tile band: an eight-point motif drawn in CSS, used here only.
+.tile {
+  height: rem(22);
+  background-color: color(brand);
+  background-image: conic-gradient(from 45deg at 50% 50%, #d8912a 0 25%, #0e3b2e 0 50%, #d8912a 0 75%, #0e3b2e 0);
+  background-size: 22px 22px;
+  border-bottom: 3px solid color(accent);
+}
+
+.grid {
+  display: grid;
+  gap: space(10);
+  padding-block: space(12) space(10);
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @include mq(lg) {
+    grid-template-columns: 1.4fr 0.8fr 0.9fr 1.2fr;
+    gap: space(11);
+    padding-block: space(16) space(11);
+  }
+}
+
+.about {
+  margin-block: space(4.5);
+  max-width: rem(320);
+  line-height: 1.6;
+}
+
+.social {
+  display: flex;
+  gap: space(2.5);
+
+  a {
+    @include flex-center;
+    width: rem(40);
+    height: rem(40);
+    border-radius: 50%;
+    border: 1px solid rgb(255 255 255 / 25%);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: color(on-brand);
+    @include on-hover {
+      background: rgb(255 255 255 / 12%);
+    }
+  }
+}
+
+.heading {
+  @include text(eyebrow);
+  letter-spacing: 0.12em;
+  color: color(on-brand);
+  margin-bottom: space(4.5);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: space(2.5);
+
+  a {
+    @include on-hover {
+      color: color(on-brand);
+      text-decoration: underline;
+    }
+  }
+}
+
+.news {
+  display: flex;
+  flex-wrap: wrap;
+
+  input {
+    flex: 1 1 rem(140);
+    min-width: 0;
+    min-height: rem(48);
+    padding-inline: space(4.5);
+    background: rgb(255 255 255 / 8%);
+    border: 1px solid rgb(255 255 255 / 18%);
+    border-inline-end: 0;
+    border-radius: radius(pill) 0 0 radius(pill);
+    color: color(on-brand);
+    &::placeholder {
+      color: #8fb0a0;
+    }
+    &:focus-visible {
+      outline: 3px solid color(accent);
+      outline-offset: 2px;
+    }
+  }
+  button {
+    min-height: rem(48);
+    padding-inline: space(5);
+    background: color(accent);
+    color: color(brand);
+    font-weight: 700;
+    border: 0;
+    border-radius: 0 radius(pill) radius(pill) 0;
+  }
+}
+
+.newsMsg {
+  flex-basis: 100%;
+  font-size: 0.8125rem;
+  min-height: 1.2em;
+  margin-top: space(2);
+  color: color(accent-light);
+}
+
+.note {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #8fb0a0;
+  margin-top: space(1);
+}
+
+.lang {
+  margin-top: space(5);
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+  padding-block: space(5) space(8);
+  border-top: 1px solid rgb(255 255 255 / 14%);
+  font-size: 0.8125rem;
+  color: #9db8ab;
+  @include mq(lg) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space(2) space(5);
+  }
+  a {
+    @include on-hover {
+      color: color(on-brand);
+      text-decoration: underline;
+    }
+  }
+}

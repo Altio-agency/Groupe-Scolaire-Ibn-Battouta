@@ -1,0 +1,93 @@
+@use "abstracts" as *;
+
+.path {
+  position: relative;
+  display: grid;
+  gap: space(5);
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @include mq(lg) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: space(5.5);
+    align-items: start;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset-inline: rem(30);
+      top: rem(36);
+      border-top: 3px dotted color(brand);
+      opacity: 0.45;
+    }
+  }
+}
+
+.stop {
+  position: relative;
+  @include mq(lg) {
+    &:nth-child(2) {
+      margin-top: space(8.5);
+    }
+    &:nth-child(3) {
+      margin-top: space(17);
+    }
+    &:nth-child(4) {
+      margin-top: space(25.5);
+    }
+  }
+}
+
+.pin {
+  @include flex-center;
+  position: relative;
+  z-index: 1;
+  width: rem(52);
+  height: rem(52);
+  margin-inline-start: space(3.5);
+  margin-bottom: rem(-10);
+  border: 5px solid color(page);
+  border-radius: 50%;
+  background: color(accent);
+  color: color(brand);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(2.5);
+  padding: space(8) space(6) space(6);
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+
+  small {
+    @include text(eyebrow);
+    letter-spacing: 0.1em;
+    color: color(muted);
+  }
+  p {
+    @include text(small);
+    font-size: 0.9375rem;
+    color: color(muted);
+    margin-bottom: space(2);
+  }
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: space(1.5);
+  margin-top: space(2);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: color(brand);
+  @include on-hover {
+    text-decoration: underline;
+  }
+}

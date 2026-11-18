@@ -1,0 +1,143 @@
+// Every .module.scss starts with:  @use "abstracts" as *;
+@use "sass:list";
+@use "sass:map";
+@use "sass:math";
+
+$breakpoints: (sm: 640px, md: 768px, lg: 1024px, xl: 1280px);
+$layers: (base: 0, raised: 10, sticky: 100, overlay: 200, modal: 300, toast: 400);
+
+@function color($name) {
+  @return var(--color-#{$name});
+}
+@function space($n) {
+  @return math.div($n * 4, 16) * 1rem;
+}
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+@function radius($name) {
+  @return var(--radius-#{$name});
+}
+@function shadow($name) {
+  @return var(--shadow-#{$name});
+}
+@function z($name) {
+  @return map.get($layers, $name);
+}
+
+// Mobile first: write the phone style, then add @include mq(lg) { ... }
+@mixin mq($bp) {
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+// Fluid type scale (phone 390 px to desktop 1440 px).
+$text-styles: (
+  display-1: (2.25rem, 3.5rem, 1.08, 800, -0.02em, display),
+  display-2: (1.75rem, 2.625rem, 1.12, 700, -0.02em, display),
+  display-3: (1.5rem, 2.125rem, 1.15, 700, -0.02em, display),
+  heading: (1.125rem, 1.375rem, 1.25, 700, -0.015em, display),
+  title-md: (1.1875rem, 1.375rem, 1.3, 700, -0.01em, display),
+  numeral: (1.75rem, 2.5rem, 1, 500, -0.02em, display),
+  lead: (1.0625rem, 1.25rem, 1.55, 400, 0, text),
+  intro: (1rem, 1.125rem, 1.55, 400, 0, text),
+  body: (1rem, 1rem, 1.55, 400, 0, text),
+  small: (0.875rem, 0.875rem, 1.5, 400, 0, text),
+  label: (0.875rem, 0.875rem, 1.2, 600, 0, text),
+  eyebrow: (0.75rem, 0.8125rem, 1.2, 600, 0.12em, text)
+);
+
+@mixin text($style) {
+  $s: map.get($text-styles, $style);
+  $min: list.nth($s, 1);
+  $max: list.nth($s, 2);
+  @if list.nth($s, 6) == display {
+    font-family: var(--font-display);
+  } @else {
+    font-family: var(--font-text);
+  }
+  font-weight: list.nth($s, 4);
+  line-height: list.nth($s, 3);
+  letter-spacing: list.nth($s, 5);
+  @if $min == $max {
+    font-size: $min;
+  } @else {
+    font-size: clamp(#{$min}, calc(#{$min} + (#{math.div($max - $min, 1rem)} * (100vw - 24.375rem) / 65.625)), #{$max});
+  }
+  @if $style == eyebrow {
+    text-transform: uppercase;
+  }
+}
+
+@mixin on-hover {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin flex-col($gap: 0) {
+  display: flex;
+  flex-direction: column;
+  @if $gap != 0 {
+    gap: $gap;
+  }
+}
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 3px solid color(accent);
+    outline-offset: 3px;
+    border-radius: radius(sm);
+  }
+}
+
+@mixin container {
+  width: 100%;
+  max-width: rem(1240);
+  margin-inline: auto;
+  padding-inline: space(5);
+  @include mq(md) {
+    padding-inline: space(8);
+  }
+  @include mq(xl) {
+    padding-inline: space(15);
+  }
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// The signature italic keyword: one word per headline, highlighted in saffron.
+@mixin keyword-highlight {
+  font-style: italic;
+  background: linear-gradient(transparent 64%, rgb(216 145 42 / 42%) 64%);
+  padding-inline: space(1);
+}

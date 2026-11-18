@@ -1,0 +1,25 @@
+@use "abstracts" as *;
+
+.float {
+  @include flex-center;
+  position: fixed;
+  inset-inline-end: max(#{space(4)}, env(safe-area-inset-right));
+  bottom: max(#{space(4)}, env(safe-area-inset-bottom));
+  z-index: z(raised);
+  width: rem(56);
+  height: rem(56);
+  border-radius: 50%;
+  background: color(whatsapp);
+  color: color(on-brand);
+  box-shadow: shadow(float);
+  transition: transform var(--motion-fast) var(--ease-out);
+  @include on-hover {
+    transform: scale(1.06);
+  }
+  @include reduced-motion {
+    transition: none;
+  }
+  @media print {
+    display: none;
+  }
+}

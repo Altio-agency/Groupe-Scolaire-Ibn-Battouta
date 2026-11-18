@@ -1,0 +1,52 @@
+@use "abstracts" as *;
+
+.container {
+  @include container;
+}
+
+.narrow {
+  max-width: rem(1000 + 120);
+}
+
+.section {
+  padding-block: space(14);
+  @include mq(lg) {
+    padding-block: space(22);
+  }
+  scroll-margin-top: space(24);
+}
+
+.flush {
+  padding-block: 0;
+}
+
+.default {
+  background: transparent;
+}
+
+.white {
+  background: color(surface);
+}
+
+.sand {
+  background: color(surface-2);
+}
+
+.dark {
+  // On the dark band the muted text and the borders switch to light values.
+  --color-muted: #c9dbd1;
+  --color-text: #ffffff;
+  background: color(brand);
+  color: color(on-brand);
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: color(on-brand);
+  }
+  em {
+    background: none;
+    color: color(accent-light);
+  }
+}

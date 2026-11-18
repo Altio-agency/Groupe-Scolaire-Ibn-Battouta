@@ -1,0 +1,89 @@
+@use "abstracts" as *;
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(8);
+  align-items: center;
+  @include mq(lg) {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: space(14);
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(4.5);
+}
+
+.lead {
+  @include text(intro);
+  color: #c9dbd1;
+  margin-bottom: space(2);
+}
+
+.map {
+  width: 100%;
+  height: auto;
+  max-height: rem(320);
+}
+
+.cards {
+  display: grid;
+  gap: space(5);
+  margin-top: space(10);
+  @include mq(md) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: space(5.5);
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(3);
+  padding: space(6) space(7);
+  background: rgb(255 255 255 / 7%);
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: radius(card);
+
+  h3 {
+    color: color(on-brand);
+  }
+}
+
+.code {
+  @include text(eyebrow);
+  letter-spacing: 0.14em;
+  background: color(accent);
+  color: color(brand);
+  padding: space(1.5) space(3);
+  border-radius: radius(pill);
+}
+
+.items li {
+  color: #d5e4db;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: space(1.5);
+  margin-top: auto;
+  padding-top: space(2);
+  font-weight: 600;
+  color: color(accent-light);
+  @include on-hover {
+    text-decoration: underline;
+  }
+}
+
+.note {
+  @include text(small);
+  font-size: 0.75rem;
+  color: #9db8ab;
+  margin-top: space(7);
+}

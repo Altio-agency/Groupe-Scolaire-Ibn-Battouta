@@ -1,0 +1,93 @@
+@use "abstracts" as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(10);
+  align-items: center;
+  @include mq(lg) {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: space(18);
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+
+  h2 {
+    margin-block: space(1);
+  }
+}
+
+.lead {
+  @include text(intro);
+  color: color(muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+  margin-top: space(4);
+
+  li {
+    display: grid;
+    grid-template-columns: rem(44) 1fr;
+    gap: space(4);
+  }
+  b {
+    display: block;
+    @include text(heading);
+    font-size: 1.0625rem;
+  }
+  div span {
+    @include text(small);
+    font-size: 0.9375rem;
+    color: color(muted);
+  }
+}
+
+.icon {
+  @include flex-center;
+  width: rem(44);
+  height: rem(44);
+  border-radius: radius(md);
+  background: color(brand-soft);
+  color: color(brand);
+}
+
+.mosaic {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-rows: rem(170) rem(170);
+  gap: space(3);
+  @include mq(md) {
+    grid-template-rows: rem(250) rem(250);
+    gap: space(4);
+  }
+
+  figure {
+    position: relative;
+    overflow: hidden;
+    border-radius: radius(card);
+  }
+}
+
+.mosaic .m1 {
+  grid-row: span 2;
+  border-radius: rem(200) rem(200) radius(card) radius(card);
+}
+
+.mosaic figcaption {
+  position: absolute;
+  inset-inline-start: space(3);
+  bottom: space(3);
+  @include text(label);
+  font-size: 0.75rem;
+  padding: space(2) space(3);
+  background: color(surface);
+  color: color(brand);
+  border-radius: radius(pill);
+}

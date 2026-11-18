@@ -1,0 +1,51 @@
+@use "abstracts" as *;
+
+.eyebrow {
+  @include text(eyebrow);
+  display: flex;
+  align-items: center;
+  gap: space(2.5);
+  color: color(brand);
+
+  &::before {
+    content: "";
+    width: space(7);
+    height: 2px;
+    background: color(accent);
+    flex: none;
+  }
+}
+
+.eyebrow.light {
+  color: color(accent-light);
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+  margin-bottom: space(8);
+  @include mq(lg) {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: space(15);
+    margin-bottom: space(12);
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+}
+
+.title {
+  max-width: rem(640);
+}
+
+.aside {
+  @include text(intro);
+  color: color(muted);
+  max-width: rem(380);
+}

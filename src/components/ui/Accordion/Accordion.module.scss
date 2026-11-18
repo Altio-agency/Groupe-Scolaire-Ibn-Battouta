@@ -1,0 +1,69 @@
+@use "abstracts" as *;
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+}
+
+.item {
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(md);
+}
+
+.heading {
+  font-size: inherit;
+}
+
+.trigger {
+  @include text(title-md);
+  font-size: 1.0625rem;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(5);
+  padding: space(5) space(6);
+  background: transparent;
+  border: 0;
+  color: color(brand);
+  text-align: start;
+  min-height: rem(56);
+  border-radius: radius(md);
+}
+
+.icon {
+  position: relative;
+  flex: none;
+  width: rem(18);
+  height: rem(18);
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    height: 2px;
+    background: color(accent);
+    transition: transform var(--motion-base) var(--ease-out);
+    @include reduced-motion {
+      transition: none;
+    }
+  }
+  &::after {
+    transform: rotate(90deg);
+  }
+}
+
+.isOpen .icon::after {
+  transform: rotate(0);
+}
+
+.panel {
+  padding: 0 space(6) space(5);
+  max-width: rem(780);
+  color: color(muted);
+  font-size: 0.9375rem;
+}

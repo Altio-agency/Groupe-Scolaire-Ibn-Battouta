@@ -1,0 +1,61 @@
+@use "abstracts" as *;
+
+.callout {
+  display: grid;
+  grid-template-columns: rem(44) 1fr;
+  gap: space(4);
+  background: color(brand-soft);
+  border-radius: radius(card);
+  padding: space(5) space(6);
+}
+
+.icon {
+  @include flex-center;
+  width: rem(44);
+  height: rem(44);
+  border-radius: radius(md);
+  background: color(surface);
+  color: color(brand);
+}
+
+.title {
+  @include text(heading);
+  font-size: 1.0625rem;
+  color: color(brand);
+  margin-bottom: space(1);
+}
+
+.text {
+  @include text(small);
+  font-size: 0.9375rem;
+  color: color(text);
+}
+
+.facts {
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  box-shadow: shadow(card);
+  padding: space(2) space(6);
+}
+
+.fact {
+  display: flex;
+  justify-content: space-between;
+  gap: space(5);
+  padding-block: space(4);
+  border-bottom: 1px solid color(border);
+  font-size: 0.9375rem;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+  dt {
+    color: color(muted);
+  }
+  dd {
+    font-weight: 600;
+    color: color(brand);
+    text-align: end;
+  }
+}

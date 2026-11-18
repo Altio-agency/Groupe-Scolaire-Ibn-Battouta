@@ -1,0 +1,103 @@
+@use "abstracts" as *;
+
+// Small helpers shared by the inner pages' own markup.
+
+.lead {
+  @include text(lead);
+  color: color(muted);
+}
+
+.muted {
+  color: color(muted);
+}
+
+.note {
+  @include text(small);
+  font-size: 0.75rem;
+  color: color(muted);
+  margin-top: space(6);
+}
+
+.gap {
+  margin-top: space(6);
+}
+
+.initial {
+  @include flex-center;
+  width: rem(64);
+  height: rem(64);
+  border-radius: 50%;
+  background: color(brand-soft);
+  color: color(brand);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2.5);
+
+  li {
+    @include text(label);
+    padding: space(3) space(4);
+    border-radius: radius(pill);
+    background: color(surface);
+    color: color(brand);
+    box-shadow: shadow(card);
+  }
+}
+
+.liveChip::before {
+  content: "";
+  display: inline-block;
+  width: rem(10);
+  height: rem(10);
+  margin-inline-end: space(2);
+  border-radius: 50%;
+  background: color(ok);
+}
+
+.topGap {
+  margin-top: space(8);
+}
+
+.cards2 {
+  display: grid;
+  gap: space(4);
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.email {
+  font-weight: 600;
+  color: color(brand);
+  overflow-wrap: anywhere;
+}
+
+.link {
+  font-weight: 600;
+  color: color(brand);
+  text-decoration: underline;
+}
+
+.sticky {
+  @include mq(lg) {
+    position: sticky;
+    top: space(28);
+  }
+}

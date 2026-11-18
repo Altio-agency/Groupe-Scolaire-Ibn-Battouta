@@ -1,0 +1,63 @@
+@use "abstracts" as *;
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+
+  li {
+    position: relative;
+    padding-inline-start: space(8);
+  }
+}
+
+.check li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.25em;
+  width: rem(18);
+  height: rem(18);
+  border-radius: 50%;
+  background: color(brand-soft)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%230E3B2E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")
+    center / 12px no-repeat;
+}
+
+.dots {
+  gap: space(2);
+
+  li {
+    @include text(small);
+    font-size: 0.9375rem;
+    padding-inline-start: space(6);
+  }
+  li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0.7em;
+    width: rem(11);
+    border-top: 2px dotted color(accent);
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(2);
+
+  li {
+    @include text(eyebrow);
+    letter-spacing: 0.02em;
+    text-transform: none;
+    padding: space(2) space(3);
+    border-radius: radius(pill);
+    background: color(brand-soft);
+    color: color(brand);
+  }
+
+  .tagHl {
+    background: color(accent);
+  }
+}

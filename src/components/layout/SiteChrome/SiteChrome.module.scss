@@ -1,0 +1,53 @@
+@use "abstracts" as *;
+
+.util {
+  background: color(brand-deep);
+  color: #d9e6de;
+  font-size: 0.8125rem;
+}
+
+.utilInner {
+  @include container;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(4);
+  min-height: rem(40);
+  padding-block: space(1.5);
+}
+
+.utilInfo {
+  b {
+    color: color(on-brand);
+    font-weight: 600;
+  }
+}
+
+// Keep the phone bar short on small screens: city + language only.
+.utilMore {
+  display: none;
+  @include mq(md) {
+    display: inline;
+  }
+}
+
+.utilRight {
+  display: flex;
+  align-items: center;
+  gap: space(5);
+  margin-inline-start: auto;
+  color: #d9e6de;
+
+  a:not([hreflang]) {
+    display: none;
+    @include mq(lg) {
+      display: inline;
+    }
+  }
+}
+
+.utilPhone {
+  @include on-hover {
+    text-decoration: underline;
+  }
+}

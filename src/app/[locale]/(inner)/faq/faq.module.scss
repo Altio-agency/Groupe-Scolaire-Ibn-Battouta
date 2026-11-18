@@ -1,0 +1,72 @@
+@use "abstracts" as *;
+
+.layout {
+  display: grid;
+  gap: space(8);
+  align-items: start;
+  @include mq(lg) {
+    grid-template-columns: rem(240) minmax(0, 1fr);
+    gap: space(16);
+  }
+}
+
+.toc {
+  padding: space(5);
+  background: color(surface);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  @include mq(lg) {
+    position: sticky;
+    top: space(28);
+  }
+
+  p {
+    @include text(eyebrow);
+    color: color(muted);
+    margin-bottom: space(3);
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space(2);
+    @include mq(lg) {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+  a {
+    display: block;
+    padding: space(2.5) space(3);
+    border-radius: radius(pill);
+    background: color(brand-soft);
+    color: color(brand);
+    font-size: 0.875rem;
+    font-weight: 600;
+    @include mq(lg) {
+      padding: space(2.5) 0;
+      border-radius: 0;
+      background: transparent;
+      border-top: 1px solid color(border);
+      font-weight: 500;
+    }
+    @include on-hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.topics {
+  display: flex;
+  flex-direction: column;
+  gap: space(10);
+}
+
+.topic {
+  scroll-margin-top: space(28);
+
+  h2 {
+    @include text(display-3);
+    font-size: 1.625rem;
+    margin-bottom: space(4);
+  }
+}

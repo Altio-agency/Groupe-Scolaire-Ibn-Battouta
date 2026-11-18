@@ -1,0 +1,35 @@
+{
+  "name": "groupe-scolaire-ibn-battouta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public website of Groupe Scolaire Ibn Battouta (concept case study). French first, English and Spanish.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run check:messages && next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "check:messages": "node scripts/check-messages.mjs",
+    "check": "npm run typecheck && npm run check:messages"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.8.0",
+    "next": "16.4.6",
+    "next-intl": "^4.15.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "sass": "^1.108.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

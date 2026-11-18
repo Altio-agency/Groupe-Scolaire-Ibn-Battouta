@@ -1,0 +1,91 @@
+@use "abstracts" as *;
+
+.wrap {
+  @include container;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: space(5);
+  padding-block: space(16) space(20);
+  text-align: center;
+}
+
+.big {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(5rem, 3rem + 10vw, 9.5rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: color(brand);
+
+  i {
+    font-style: normal;
+    color: color(accent);
+  }
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  gap: space(2);
+}
+
+.dot {
+  width: rem(14);
+  height: rem(14);
+  border-radius: 50%;
+  background: color(accent);
+}
+.dotFaded {
+  width: rem(14);
+  height: rem(14);
+  border-radius: 50%;
+  background: color(border);
+}
+.line {
+  width: rem(80);
+  border-top: 3px dotted color(brand);
+}
+.lineFaded {
+  width: rem(80);
+  border-top: 3px dotted color(brand);
+  opacity: 0.35;
+}
+.cross {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.375rem;
+  color: color(brand);
+  margin-inline: space(1);
+}
+
+.text {
+  @include text(lead);
+  color: color(muted);
+  max-width: rem(520);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: space(3.5);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: space(2.5);
+  margin-top: space(4);
+
+  a {
+    @include text(label);
+    display: inline-block;
+    padding: space(3) space(4.5);
+    border-radius: radius(pill);
+    background: color(surface);
+    border: 1px solid color(border);
+    color: color(brand);
+  }
+}
