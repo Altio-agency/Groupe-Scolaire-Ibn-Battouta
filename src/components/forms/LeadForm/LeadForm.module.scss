@@ -1,81 +1,159 @@
 @use "abstracts" as *;
 
+// Moroccan-feel form: a green header with a zellige pattern and an arch badge, then soft cream fields with
+// floating labels. The same component serves admission, trial session and contact.
 .form {
   display: flex;
   flex-direction: column;
-  gap: space(3);
   background: color(surface);
-  border: 1px solid color(border);
-  border-radius: radius(card);
+  border-radius: rem(26);
   box-shadow: shadow(card);
-  padding: space(6);
-  @include mq(md) {
-    padding: space(9);
-  }
+  overflow: hidden;
   scroll-margin-top: space(28);
+}
+
+.head {
+  position: relative;
+  display: grid;
+  gap: space(1.5);
+  padding: space(7) space(6) space(9);
+  background-color: color(brand);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 4 52 28 28 52 4 28Z' fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.5'/%3E%3Cpath d='M28 16 40 28 28 40 16 28Z' fill='none' stroke='%23d8912a' stroke-opacity='.22' stroke-width='1.5'/%3E%3C/svg%3E");
+  color: color(on-brand);
+  @include mq(md) {
+    padding: space(8) space(9) space(10);
+  }
+  // scalloped edge into the body
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -1px;
+    height: rem(14);
+    background: radial-gradient(circle at 14px 14px, transparent 13px, #fff 14px) 0 0 / 28px 14px repeat-x;
+  }
+}
+
+.arch {
+  display: grid;
+  place-items: center;
+  width: rem(44);
+  height: rem(52);
+  margin-bottom: space(2);
+  color: color(accent);
+  svg {
+    width: 100%;
+    height: 100%;
+  }
 }
 
 .title {
   @include text(display-3);
   font-size: 1.5rem;
+  color: #fff;
 }
 
 .intro {
-  @include text(small);
   font-size: 0.9375rem;
-  color: color(muted);
-  margin-bottom: space(2);
+  color: #c9dbd1;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+  padding: space(6);
+  @include mq(md) {
+    padding: space(8) space(9) space(9);
+  }
 }
 
 .fields {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: space(4);
+  margin-bottom: space(2);
   @include mq(md) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 .field {
-  display: flex;
-  flex-direction: column;
-  gap: space(2);
-
-  label {
-    @include text(label);
-    font-size: 0.875rem;
-  }
-  small {
-    font-weight: 400;
-    color: color(muted);
-  }
+  position: relative;
 
   input:not([type="checkbox"]),
   select,
   textarea {
     width: 100%;
-    min-height: rem(50);
-    padding: space(3) space(4);
+    min-height: rem(58);
+    padding: space(6) space(4) space(2);
     font-size: 1rem; // 16px minimum: no zoom on iOS
-    background: color(surface);
-    border: 1.5px solid color(border);
-    border-radius: radius(sm);
+    background: color(page);
+    border: 2px solid transparent;
+    border-radius: rem(14);
     color: color(text);
+    transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     &::placeholder {
-      color: #8a968f;
+      color: transparent;
     }
-    &:focus-visible {
-      outline: 3px solid color(accent);
-      outline-offset: 1px;
+    &:focus {
+      outline: none;
+      background: #fff;
       border-color: color(brand);
+      box-shadow: 0 0 0 4px rgb(216 145 42 / 25%);
+      &::placeholder {
+        color: #8a968f;
+      }
     }
     &[aria-invalid="true"] {
       border-color: color(danger);
+      background: #fff;
+    }
+  }
+  select {
+    appearance: none;
+    padding-inline-end: space(10);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%230e3b2e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5 7 7.5 13 1.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right space(4) center;
+    cursor: pointer;
+    &:has(option[value=""]:checked) {
+      color: #8a968f;
     }
   }
   textarea {
     resize: vertical;
-    min-height: rem(104);
+    min-height: rem(120);
+    padding-top: space(7);
+  }
+
+  // The label sits inside the field and floats up on focus or when the field has a value.
+  label {
+    position: absolute;
+    inset-inline-start: space(4);
+    top: rem(18);
+    max-width: calc(100% - #{space(8)});
+    font-size: 1rem;
+    color: color(muted);
+    pointer-events: none;
+    transform-origin: left top;
+    transition: transform 0.18s ease, color 0.18s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  small {
+    font-weight: 400;
+  }
+  input:not([type="checkbox"]):focus ~ label,
+  input:not([type="checkbox"]):not(:placeholder-shown) ~ label,
+  textarea:focus ~ label,
+  textarea:not(:placeholder-shown) ~ label,
+  select ~ label,
+  input[type="date"] ~ label {
+    transform: translateY(-11px) scale(0.78);
+    font-weight: 700;
+    color: color(brand);
   }
 }
 
@@ -92,7 +170,7 @@
 }
 
 .checkRow {
-  flex-direction: row;
+  display: flex;
   align-items: flex-start;
   gap: space(3);
 
@@ -104,13 +182,21 @@
     accent-color: color(brand);
   }
   label {
+    position: static;
+    transform: none;
+    pointer-events: auto;
+    white-space: normal;
     font-weight: 400;
     font-size: 0.9375rem;
+    color: color(text);
+    max-width: none;
   }
 }
 
 .error {
   @include text(small);
+  margin-top: space(1.5);
+  padding-inline-start: space(1);
   color: color(danger);
   font-weight: 600;
 }
@@ -129,9 +215,59 @@
 }
 
 .consent {
-  @include text(small);
   font-size: 0.75rem;
   color: color(muted);
   line-height: 1.5;
   margin-top: space(1);
+  padding-top: space(3);
+  border-top: 1px dashed color(border);
+}
+
+// Success state
+.done {
+  align-items: center;
+  text-align: center;
+  gap: space(3);
+  padding: space(10) space(6);
+  .title {
+    color: color(brand);
+  }
+  .intro {
+    color: color(muted);
+    max-width: rem(380);
+  }
+}
+
+.tick {
+  width: rem(72);
+  height: rem(72);
+  circle {
+    fill: color(brand);
+  }
+  path {
+    fill: none;
+    stroke: color(accent-light);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tick circle {
+    transform-origin: center;
+    animation: pop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  }
+  .tick path {
+    stroke-dasharray: 40;
+    stroke-dashoffset: 40;
+    animation: draw 0.45s ease 0.35s forwards;
+  }
+}
+
+@keyframes pop {
+  from { transform: scale(0.4); opacity: 0; }
+}
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
 }

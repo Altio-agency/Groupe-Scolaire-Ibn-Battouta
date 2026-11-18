@@ -102,7 +102,11 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
 
   if (status === "done") {
     return (
-      <div className={s.form} id={id} role="status">
+      <div className={clsx(s.form, s.done)} id={id} role="status">
+        <svg className={s.tick} viewBox="0 0 52 52" aria-hidden="true">
+          <circle cx="26" cy="26" r="24" />
+          <path d="M15 27l7.5 7.5L37 19" />
+        </svg>
         <h3 className={s.title}>{text.successTitle}</h3>
         <p className={s.intro}>{via === "endpoint" ? text.successEndpoint : text.successWhatsapp}</p>
       </div>
@@ -111,8 +115,17 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
 
   return (
     <form ref={formRef} className={s.form} id={id} onSubmit={onSubmit} noValidate>
-      <h3 className={s.title}>{text.title}</h3>
-      {text.intro ? <p className={s.intro}>{text.intro}</p> : null}
+      <header className={s.head}>
+        <span className={s.arch} aria-hidden="true">
+          <svg viewBox="0 0 40 48" fill="none">
+            <path d="M6 46V24C0 16 6 6 16 4c3-1 4-3 4-4 0 1 1 3 4 4 10 2 16 12 10 20v22z" fill="currentColor" />
+            <path d="M13 46V26c-3-4 0-9 5-10 1-.3 2-1 2-2 0 1 1 1.7 2 2 5 1 8 6 5 10v20z" fill="#0e3b2e" />
+          </svg>
+        </span>
+        <h3 className={s.title}>{text.title}</h3>
+        {text.intro ? <p className={s.intro}>{text.intro}</p> : null}
+      </header>
+      <div className={s.body}>
       <div className={s.fields}>
         {fields.map((f) => {
           const fid = `${uid}-${f.name}`;
@@ -128,11 +141,6 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
           }
           return (
             <div key={f.name} className={clsx(s.field, f.half ? s.half : s.full)}>
-              <label htmlFor={fid}>
-                {f.label}
-                {f.required ? <span aria-hidden="true"> *</span> : null}
-                {f.hint ? <small> {f.hint}</small> : null}
-              </label>
               {f.type === "select" ? (
                 <select {...common} defaultValue="" required={f.required}>
                   <option value="" disabled>
@@ -145,16 +153,21 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
                   ))}
                 </select>
               ) : f.type === "textarea" ? (
-                <textarea {...common} rows={4} placeholder={f.placeholder} />
+                <textarea {...common} rows={4} placeholder={f.placeholder ?? " "} />
               ) : (
                 <input
                   {...common}
                   type={f.type}
-                  placeholder={f.placeholder}
+                  placeholder={f.placeholder ?? " "}
                   autoComplete={f.type === "tel" ? "tel" : f.type === "email" ? "email" : undefined}
                   inputMode={f.type === "tel" ? "tel" : undefined}
                 />
               )}
+              <label htmlFor={fid}>
+                {f.label}
+                {f.required ? <span aria-hidden="true"> *</span> : null}
+                {f.hint ? <small> {f.hint}</small> : null}
+              </label>
               {err ? (
                 <p id={`${fid}-err`} className={s.error}>
                   {err}
@@ -176,7 +189,7 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
           {text.error}
         </p>
       ) : null}
-      <Button type="submit" block disabled={status === "sending"}>
+      <Button type="submit" block arrow disabled={status === "sending"}>
         {text.submit}
       </Button>
       {text.whatsapp ? (
@@ -188,6 +201,7 @@ export function LeadForm({ id, kind, fields, text, whatsappMessage }: LeadFormPr
         </>
       ) : null}
       <p className={s.consent}>{text.consent}</p>
+      </div>
     </form>
   );
 }
