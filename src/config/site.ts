@@ -15,11 +15,11 @@ export const site = {
   // Digits only, country code first. Used for wa.me links.
   whatsapp: "212000000000",
   emails: {
-    general: "contact@ibnbattouta.com",
-    admissions: "contact@ibnbattouta.com",
-    clubs: "contact@ibnbattouta.com",
-    inclusion: "contact@ibnbattouta.com",
-    international: "contact@ibnbattouta.com",
+    general: "contact@ibnbattouta-demo.com",
+    admissions: "contact@ibnbattouta-demo.com",
+    clubs: "contact@ibnbattouta-demo.com",
+    inclusion: "contact@ibnbattouta-demo.com",
+    international: "contact@ibnbattouta-demo.com",
   },
   timeZone: "Africa/Casablanca",
   // Opening hours for the "open now" tag. Days: 0 = Sunday ... 6 = Saturday.
