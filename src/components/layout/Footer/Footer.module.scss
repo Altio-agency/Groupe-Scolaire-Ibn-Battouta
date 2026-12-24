@@ -174,3 +174,18 @@
     }
   }
 }
+
+.credit {
+  padding-block: space(4) space(6);
+  border-top: 1px solid rgb(255 255 255 / 14%);
+  text-align: center;
+  font-size: 0.8125rem;
+  color: #9db8ab;
+
+  a {
+    display: inline-block;
+    padding-block: space(2);
+    color: color(on-brand);
+    text-decoration: underline;
+  }
+}

@@ -98,6 +98,12 @@ export async function Footer({ locale }: { locale: Locale }) {
             </ul>
           </nav>
         </div>
+        <p className={s.credit}>
+          {t("demoCredit")}{" "}
+          <a href="https://altioagency.com" target="_blank" rel="noopener">
+            Altio
+          </a>
+        </p>
       </Container>
     </footer>
   );
